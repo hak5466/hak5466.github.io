@@ -331,8 +331,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 <div class="wrap">
   <header class="masthead">
-    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-08 · 동사 Level Up · 중1</span></h1>
-    <p class="sub">be동사 · 일반동사 · 조동사 구별 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 넓히기와 함정, 3단계 중1 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
+    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-08 · 동사 Level Up · 초등</span></h1>
+    <p class="sub">동사는 하는 일과 어떠한지 · be동사와 일반동사 가리기 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 쉬운 영어로, 3단계 초등 눈높이 문제, 4단계에서 조동사와 자주 틀리는 자리까지 아울러 마무리합니다</p>
   </header>
 
   <div class="rail" id="rail" aria-hidden="true">
@@ -438,702 +438,668 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 /* ===================== 문제 은행 ===================== */
 
-/* ---------- LEVEL 1 : 한글로 이해 + 쉬운 영어 20 ---------- */
+/* ---------- LEVEL 1 : 동사가 뭐예요? (한글로만) ---------- */
 var L1 = [
-  {type:"n", tag:"한글로 이해", q:"<b>동사[움직임·상태]</b>는 문장에서 무엇을 말해 줄까요?",
-   opts:["무엇을 하는지, 어떠한지를 말해 준다","누구인지 이름을 말해 준다","몇 개인지 수를 말해 준다","언제인지 때만 말해 준다","어디인지 장소만 말해 준다"], a:0,
-   exp:"동사[움직임·상태]는 <b>움직임이나 상태</b>를 말해 주는 말입니다. ‘먹는다, 달린다’처럼 하는 일을 말하기도 하고, ‘~이다, ~있다’처럼 어떤 상태인지를 말하기도 합니다."},
+  {type:"n", tag:"개념", q:"<b>동사[움직임·상태]</b>는 문장에서 무엇을 말해 줄까요?",
+   opts:["무엇을 하는지, 어떠한지를 말해 준다","누구인지 이름을 말해 준다","몇 개인지 수를 말해 준다","언제인지 때만 말해 준다","어디인지 자리만 말해 준다"], a:0,
+   exp:"동사[움직임·상태]는 <b>하는 일</b>이나 <b>어떠한지</b>를 말해 주는 말입니다. ‘먹는다’처럼 움직임을 말하기도 하고, ‘~이다·~있다’처럼 상태를 말하기도 합니다."},
 
-  {type:"n", tag:"한글로 이해", q:"동사[움직임·상태]는 크게 <b>세 가족</b>으로 나뉩니다. 바르게 묶은 것은?",
-   opts:["be동사 · 일반동사 · 조동사","명사 · 동사 · 형용사","현재 · 과거 · 미래","주어 · 동사 · 목적어","단수 · 복수 · 소유"], a:0,
-   exp:"동사[움직임·상태]는 <b>be동사</b>, <b>일반동사</b>, <b>조동사[동사를 돕는 말]</b> 세 가족입니다. 이 세 가족만 구별할 수 있으면 영어 문장의 절반은 읽힙니다."},
+  {type:"n", tag:"개념", q:"‘나는’ 에서 말을 멈추면 어떻게 될까요?",
+   opts:["동사가 없어서 말이 끝나지 않는다","뜻이 다 전해진다","명사가 없어서 말이 안 된다","묻는 말이 된다","지난 일이 된다"], a:0,
+   exp:"‘나는’ 뒤에 <b>달린다 · 학생이다</b> 같은 동사가 붙어야 말이 끝납니다. 그래서 <b>문장에는 동사가 꼭 있어야 합니다.</b>"},
 
-  {type:"n", tag:"한글로 이해", q:"<b>be동사[움직임·상태]</b>는 우리말로 어떤 뜻일까요?",
-   opts:["~이다, ~있다","먹다, 마시다","~할 수 있다","빠르게, 천천히","그리고, 그러나"], a:0,
-   exp:"be동사[움직임·상태]는 <b>‘~이다’</b>와 <b>‘~있다’</b> 두 가지 뜻입니다. ‘나는 학생<u>이다</u>’, ‘고양이가 상자 안에 <u>있다</u>’ — 둘 다 be동사입니다."},
+  {type:"n", tag:"개념", q:"동사는 크게 <b>두 가족</b>으로 나뉩니다. 바르게 묶은 것은?",
+   opts:["be동사 · 일반동사","명사 · 형용사","현재 · 과거","주어 · 목적어","단수 · 복수"], a:0,
+   exp:"동사는 <b>be동사</b>와 <b>일반동사</b> 두 가족입니다. 이 둘만 가릴 수 있으면 영어 문장의 절반이 읽힙니다. (동사를 돕는 <b>조동사</b>는 4단계에서 만납니다.)"},
 
-  {type:"n", tag:"한글로 이해", q:"<b>일반동사</b>는 어떤 것을 말할 때 쓸까요?",
-   opts:["먹다, 달리다처럼 움직임이나 행동","~이다처럼 무엇인지를 말할 때","동사 앞에서 뜻을 더해 줄 때","사람의 이름을 부를 때","물건의 개수를 셀 때"], a:0,
-   exp:"일반동사[움직임·상태]는 <b>몸으로 하는 일</b>이나 <b>마음으로 하는 일</b>을 말합니다. 먹다(eat), 달리다(run), 좋아하다(like)처럼 종류가 가장 많은 가족입니다."},
+  {type:"n", tag:"개념", q:"<b>be동사</b>는 우리말로 어떤 뜻일까요?",
+   opts:["~이다, ~있다","먹다, 마시다","빠르게, 천천히","그리고, 그러나","하나, 둘"], a:0,
+   exp:"be동사는 <b>‘~이다’</b>와 <b>‘~있다’</b> 두 가지 뜻입니다. ‘나는 학생<u>이다</u>’, ‘고양이가 상자 안에 <u>있다</u>’ — 둘 다 be동사입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"<b>조동사[동사를 돕는 말]</b>가 하는 일을 가장 잘 설명한 것은?",
-   opts:["혼자 쓰지 못하고 동사 앞에서 뜻을 더해 준다","혼자서 문장을 완성한다","명사를 꾸며 준다","문장 맨 뒤에 붙어 마무리한다","두 문장을 이어 준다"], a:0,
-   exp:"조동사[동사를 돕는 말]는 <b>도울 조(助)</b> 자를 씁니다. 혼자서는 쓰지 못하고 다른 동사 <b>앞</b>에 붙어서 ‘~할 수 있다, ~할 것이다, ~해야만 한다’ 같은 뜻을 더해 줍니다."},
+  {type:"n", tag:"개념", q:"<b>일반동사</b>는 어떤 것을 말할 때 쓸까요?",
+   opts:["먹다, 달리다처럼 하는 일","~이다처럼 무엇인지","사람의 이름","물건의 개수","말하는 사람의 기분만"], a:0,
+   exp:"일반동사는 <b>몸으로 하는 일</b>이나 <b>마음으로 하는 일</b>을 말합니다. 먹다·달리다·좋아하다처럼 식구가 가장 많습니다."},
 
-  {type:"n", tag:"한글로 이해", q:"조동사[동사를 돕는 말] <b>뒤</b>에 오는 동사는 어떤 모양일까요?",
-   opts:["아무것도 붙지 않은 그대로의 동사","-s가 붙은 동사","-ing가 붙은 동사","-ed가 붙은 동사","to가 앞에 붙은 동사"], a:0,
-   exp:"조동사[동사를 돕는 말] 뒤에는 <b>동사원형</b>, 곧 아무것도 붙지 않은 그대로의 동사가 옵니다. 이 규칙 하나가 시험에 가장 많이 나옵니다."},
+  {type:"n", tag:"개념", multi:true, q:"<b>be동사</b>로 말하는 뜻을 모두 고르세요. (여러 개)",
+   opts:["~이다","~있다","먹다","달리다","읽다"], ans:[0,1],
+   exp:"be동사는 <b>~이다</b>와 <b>~있다</b> 둘뿐입니다. 먹다·달리다·읽다는 일반동사입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>be동사[움직임·상태]</b>의 뜻을 모두 고르세요. (여러 개)",
-   opts:["~이다","~있다","먹다","~할 수 있다","달리다"], ans:[0,1],
-   exp:"be동사[움직임·상태]의 뜻은 <b>‘~이다’</b>와 <b>‘~있다’</b> 두 개뿐입니다. 먹다·달리다는 일반동사, ‘~할 수 있다’는 조동사[동사를 돕는 말]입니다."},
+  {type:"n", tag:"개념", multi:true, q:"<b>일반동사</b>인 우리말을 모두 고르세요. (여러 개)",
+   opts:["마신다","뛴다","좋아한다","~이다","~있다"], ans:[0,1,2],
+   exp:"마신다·뛴다·좋아한다는 하는 일을 말하므로 <b>일반동사</b>입니다. ‘~이다·~있다’는 be동사입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>일반동사[움직임·상태]</b>를 모두 고르세요. (여러 개)",
-   opts:["먹다","달리다","좋아하다","~있다","~해야만 한다"], ans:[0,1,2],
-   exp:"먹다·달리다·좋아하다는 모두 <b>일반동사[움직임·상태]</b>입니다. ‘~있다’는 be동사, ‘~해야만 한다’는 조동사[동사를 돕는 말]입니다."},
+  {type:"n", tag:"개념", q:"‘꽃이 <b>예쁘다</b>’를 영어로 말할 때 꼭 필요한 동사는?",
+   opts:["be동사","일반동사","명사","부사","전치사"], a:0,
+   exp:"‘예쁘다’처럼 어떠한지를 말할 때 영어는 <b>be동사 + 예쁜(pretty)</b>으로 말합니다. The flower <u>is</u> pretty."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 학생**이다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0,
-   exp:"‘~이다’이므로 <b>be동사[움직임·상태]</b>입니다. 영어로는 I <b>am</b> a student. 가 됩니다."},
+  {type:"n", tag:"개념", q:"한 문장에서 주인 노릇을 하는 동사는 보통 몇 개일까요?",
+   opts:["하나","둘","셋","넷","없어도 된다"], a:0,
+   exp:"한 문장에 동사는 <b>하나</b>입니다. 그래서 be동사와 일반동사를 나란히 쓰지 않습니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 밥을 **먹는다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["일반동사","be동사","조동사","명사","형용사"], a:0,
-   exp:"‘먹다’는 몸으로 하는 행동이므로 <b>일반동사[움직임·상태]</b>입니다. 영어로는 I <b>eat</b> rice. 가 됩니다."},
+  {type:"n", tag:"개념", q:"‘나는 밥을 <b>먹었다</b>’는 언제의 일일까요?",
+   opts:["지난 일","지금 하는 일","앞으로 할 일","해마다 하는 일","남이 하는 일"], a:0,
+   exp:"동사의 모양이 <b>때</b>를 알려 줍니다. 먹는다(지금) · 먹었다(지난 일) · 먹을 것이다(앞으로)"},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 피아노를 **칠 수 있다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["조동사가 들어 있다","be동사만 있다","조동사가 없다","명사이다","형용사이다"], a:0,
-   exp:"‘~할 수 있다’는 <b>조동사[동사를 돕는 말] can</b>의 뜻입니다. 영어로는 I <b>can</b> play the piano. 가 됩니다. can 뒤의 play는 그대로의 동사입니다."},
+  {type:"n", tag:"개념", q:"‘나는 사과를 좋아한다’를 <b>아니라고</b> 말하면?",
+   opts:["나는 사과를 좋아하지 않는다","나는 사과를 좋아하니?","나는 사과를 좋아했다","사과는 맛있다","나는 사과를 먹는다"], a:0,
+   exp:"아니라고 말하는 문장을 <b>부정문</b>이라고 합니다. 동사에 ‘않는다’를 붙입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"다음 설명 중 <b>틀린</b> 것은?",
-   opts:["조동사는 혼자서도 문장을 완성할 수 있다.","be동사는 ‘~이다, ~있다’로 해석한다.","일반동사는 움직임이나 행동을 말한다.","조동사 뒤에는 그대로의 동사가 온다.","동사는 문장에 꼭 있어야 한다."], a:0,
-   exp:"조동사[동사를 돕는 말]는 <b>혼자 쓰지 못합니다.</b> 반드시 뒤에 다른 동사가 따라와야 합니다. I can.(✕) · I can swim.(○)"},
+  {type:"n", tag:"개념", q:"‘너는 우유를 마신다’를 <b>묻는 말</b>로 바꾸면?",
+   opts:["너는 우유를 마시니?","너는 우유를 마셨다.","나는 우유를 마신다.","우유는 하얗다.","우유를 마셔라."], a:0,
+   exp:"묻는 문장을 <b>의문문</b>이라고 합니다. 끝에 물음표가 붙습니다."},
 
-  {type:"a", tag:"쉬운 영어", q:"<b>am · is · are</b>는 어느 동사[움직임·상태] 가족일까요?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0,
-   exp:"am · is · are는 ‘~이다, ~있다’라는 <b>be동사[움직임·상태]</b>입니다."},
+  {type:"a", tag:"가려내기", q:"‘나는 <b>학생이다</b>’의 동사는 어느 가족일까요?",
+   opts:["be동사","일반동사","명사","형용사","부사"], a:0,
+   exp:"‘~이다’로 끝나므로 <b>be동사</b>입니다. I am a student."},
 
-  {type:"a", tag:"쉬운 영어", sent:"I ___ a student.", q:"빈칸에 알맞은 말은?",
-   opts:["am","is","are","be","can"], a:0, eng:true,
-   ko:"나는 학생이다.",
-   exp:"I 뒤에는 <b>am</b>입니다. I am · You are · He is"},
+  {type:"a", tag:"가려내기", q:"‘나는 밥을 <b>먹는다</b>’의 동사는 어느 가족일까요?",
+   opts:["일반동사","be동사","명사","형용사","부사"], a:0,
+   exp:"하는 일을 말하므로 <b>일반동사</b>입니다. I eat rice."},
 
-  {type:"a", tag:"쉬운 영어", sent:"She ___ happy.", q:"빈칸에 알맞은 말은?",
-   opts:["is","am","are","be","do"], a:0, eng:true,
-   ko:"그녀는 행복하다.",
-   exp:"She 뒤에는 <b>is</b>입니다."},
+  {type:"a", tag:"가려내기", q:"‘고양이가 상자 안에 <b>있다</b>’의 동사는?",
+   opts:["be동사","일반동사","명사","형용사","부사"], a:0,
+   exp:"‘~있다’도 <b>be동사</b>로 말합니다. The cat is in the box."},
 
-  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>일반동사[움직임·상태]</b>를 모두 고르세요. (여러 개)",
-   opts:["eat","run","like","is","can"], ans:[0,1,2],
-   exp:"먹다 · 달리다 · 좋아하다는 일반동사[움직임·상태]입니다. is는 be동사, can은 조동사[동사를 돕는 말]입니다."},
+  {type:"a", tag:"가려내기", q:"‘그는 축구를 <b>좋아한다</b>’의 동사는?",
+   opts:["일반동사","be동사","명사","형용사","부사"], a:0,
+   exp:"마음으로 하는 일도 <b>일반동사</b>입니다. He likes soccer."},
 
-  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>조동사[동사를 돕는 말]</b>를 모두 고르세요. (여러 개)",
-   opts:["can","will","must","am","play"], ans:[0,1,2],
-   exp:"can(~할 수 있다) · will(~할 것이다) · must(~해야 한다)가 조동사[동사를 돕는 말]입니다."},
+  {type:"a", tag:"가려내기", q:"‘하늘이 <b>파랗다</b>’를 영어로 말하면 어느 동사를 쓸까요?",
+   opts:["be동사","일반동사","명사","접속사","감탄사"], a:0,
+   exp:"어떠한지를 말하므로 <b>be동사</b>입니다. The sky <u>is</u> blue."},
 
-  {type:"a", tag:"쉬운 영어", q:"‘<b>~할 수 있다</b>’를 영어로 하면?",
-   opts:["can","will","must","is","are"], a:0, eng:true,
-   exp:"<b>can</b> = ~할 수 있다. I can swim."},
+  {type:"a", tag:"가려내기", q:"‘우리는 공원에 <b>있었다</b>’의 동사는?",
+   opts:["be동사","일반동사","명사","형용사","부사"], a:0,
+   exp:"‘~있었다’는 be동사의 <b>지난 일</b>입니다. We were in the park."},
 
-  {type:"a", tag:"쉬운 영어", sent:"I can ___ .", q:"‘나는 수영할 수 있다’가 되도록 알맞은 것은?",
-   opts:["swim","swims","swimming","to swim","swam"], a:0, eng:true,
-   ko:"나는 수영할 수 있다.",
-   exp:"조동사[동사를 돕는 말] 뒤에는 <b>그대로의 동사</b>(동사원형)가 옵니다. can swim"},
+  {type:"a", tag:"가려내기", q:"‘동생이 <b>운다</b>’의 동사는?",
+   opts:["일반동사","be동사","명사","형용사","전치사"], a:0,
+   exp:"우는 것은 하는 일이므로 <b>일반동사</b>입니다. My brother cries."},
 
-  {type:"a", tag:"쉬운 영어", sent:"I **play** soccer.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["일반동사","be동사","조동사","명사","형용사"], a:0,
-   ko:"나는 축구를 한다.",
-   exp:"play(하다, 놀다)는 행동을 나타내는 <b>일반동사[움직임·상태]</b>입니다."}
+  {type:"a", tag:"가려내기", multi:true, q:"<b>be동사</b>로 말하는 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 열 살이다.","책이 책상 위에 있다.","나는 책을 읽는다.","나는 학교에 간다.","나는 공을 던진다."], ans:[0,1],
+   exp:"‘~이다·~있다’로 끝나면 <b>be동사</b>입니다. 읽는다·간다·던진다는 일반동사입니다."}
 ];
 
-/* ---------- LEVEL 2 : 영어로 구별 20 (모두 고르기 5 · 뜻과 모양 7 · 문장 속 구별 8) ---------- */
-var L2 = [
-  {type:"n", tag:"모두 고르기", multi:true, eng:true, q:"다음 중 <b>be동사</b>를 모두 고르세요. (여러 개)",
-   opts:["am","is","are","eat","can"], ans:[0,1,2],
-   exp:"be동사의 현재형은 <b>am · is · are</b> 세 개입니다. eat은 일반동사, can은 조동사입니다."},
-
-  {type:"n", tag:"모두 고르기", multi:true, eng:true, q:"다음 중 be동사의 <b>과거형</b>을 모두 고르세요. (여러 개)",
-   opts:["was","were","is","are","went"], ans:[0,1],
-   exp:"be동사의 과거형은 <b>was</b>와 <b>were</b> 두 개뿐입니다. am·is의 과거는 was, are의 과거는 were입니다."},
-
-  {type:"n", tag:"모두 고르기", multi:true, eng:true, q:"다음 중 <b>조동사</b>를 모두 고르세요. (여러 개)",
-   opts:["can","must","will","play","are"], ans:[0,1,2],
-   exp:"can(~할 수 있다) · must(~해야만 한다) · will(~할 것이다)은 조동사입니다. play는 일반동사, are는 be동사입니다."},
-
-  {type:"n", tag:"모두 고르기", multi:true, eng:true, q:"다음 중 <b>조동사</b>를 모두 고르세요. (여러 개)",
-   opts:["may","should","can","was","study"], ans:[0,1,2],
-   exp:"may(~해도 된다) · should(~하는 게 좋다) · can(~할 수 있다)은 조동사입니다. 조동사는 <b>can, will, must, may, should</b> 다섯 개를 먼저 외워 두세요."},
-
-  {type:"n", tag:"모두 고르기", multi:true, eng:true, q:"다음 중 <b>일반동사</b>를 모두 고르세요. (여러 개)",
-   opts:["eat","play","study","were","should"], ans:[0,1,2],
-   exp:"eat(먹다) · play(놀다, 하다) · study(공부하다)는 일반동사입니다. were는 be동사, should는 조동사입니다."},
-
-  {type:"a", tag:"뜻", word:"can", q:"<b>can</b>의 뜻으로 알맞은 것은?",
-   opts:["~할 수 있다","~할 것이다","~해야만 한다","~이다","~해도 된다"], a:0,
-   exp:"can은 <b>‘~할 수 있다’</b>입니다. I can swim. (나는 수영할 수 있다.)"},
-
-  {type:"a", tag:"뜻", word:"will", q:"<b>will</b>의 뜻으로 알맞은 것은?",
-   opts:["~할 것이다","~할 수 있다","~해야만 한다","~있다","~하는 게 좋다"], a:0,
-   exp:"will은 앞으로 할 일을 말하는 <b>‘~할 것이다’</b>입니다. I will go. (나는 갈 것이다.)"},
-
-  {type:"a", tag:"뜻", word:"must", q:"<b>must</b>의 뜻으로 알맞은 것은?",
-   opts:["~해야만 한다","~할 수 있다","~할 것이다","~이다","~일지도 모른다"], a:0,
-   exp:"must는 꼭 해야 하는 일을 말하는 <b>‘~해야만 한다’</b>입니다. You must stop. (너는 멈춰야만 한다.)"},
-
-  {type:"a", tag:"뜻", word:"may", q:"<b>may</b>의 뜻으로 알맞은 것은?",
-   opts:["~해도 된다, ~일지도 모른다","~해야만 한다","~할 수 있다","~할 것이다","~있다"], a:0,
-   exp:"may는 허락을 뜻하는 <b>‘~해도 된다’</b>와, 짐작을 뜻하는 <b>‘~일지도 모른다’</b>로 씁니다. You may go. (너는 가도 된다.)"},
-
-  {type:"a", tag:"뜻", word:"should", q:"<b>should</b>의 뜻으로 알맞은 것은?",
-   opts:["~하는 게 좋다","~할 수 있다","~이다","~할 것이다","~해도 된다"], a:0,
-   exp:"should는 권하는 말인 <b>‘~하는 게 좋다, ~해야 한다’</b>입니다. must보다 부드럽습니다. You should rest. (너는 쉬는 게 좋다.)"},
-
-  {type:"a", tag:"모양", sent:"I ___ a teacher.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["am","is","are","was not","can"], a:0, eng:true,
-   ko:"나는 선생님이다.",
-   exp:"주어가 I이면 be동사는 <b>am</b>입니다. I am · You are · He/She/It is 로 묶어서 외우세요."},
-
-  {type:"a", tag:"모양", sent:"He ___ soccer every day.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["plays","play","is play","can plays","are play"], a:0, eng:true,
-   ko:"그는 날마다 축구를 한다.",
-   exp:"He는 3인칭 단수이므로 일반동사에 -s를 붙여 <b>plays</b>가 됩니다. be동사와 함께 쓰지 않도록 조심하세요."},
-
-  {type:"v", tag:"문장 속 구별", sent:"I **am** a student.", q:"밑줄 친 동사의 종류는?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0, eng:true,
-   ko:"나는 학생이다.",
-   exp:"am은 <b>be동사</b>입니다. ‘~이다’로 해석합니다."},
-
-  {type:"v", tag:"문장 속 구별", sent:"She **likes** apples.", q:"밑줄 친 동사의 종류는?",
-   opts:["일반동사","be동사","조동사","명사","형용사"], a:0, eng:true,
-   ko:"그녀는 사과를 좋아한다.",
-   exp:"like는 <b>일반동사</b>입니다. 주어가 She라서 -s가 붙어 likes가 되었습니다."},
-
-  {type:"v", tag:"문장 속 구별", sent:"We **can** swim well.", q:"밑줄 친 동사의 종류는?",
-   opts:["조동사","be동사","일반동사","명사","형용사"], a:0, eng:true,
-   ko:"우리는 수영을 잘할 수 있다.",
-   exp:"can은 <b>조동사</b>입니다. 뒤에 그대로의 동사 swim이 따라옵니다."},
-
-  {type:"v", tag:"문장 속 구별", sent:"They **were** in the park.", q:"밑줄 친 동사의 종류는?",
-   opts:["be동사 (과거)","일반동사 (과거)","조동사","명사","형용사"], a:0, eng:true,
-   ko:"그들은 공원에 있었다.",
-   exp:"were는 are의 과거형이므로 <b>be동사</b>입니다. ‘~있었다’로 해석합니다."},
-
-  {type:"v", tag:"문장 속 구별", sent:"You ___ go now.", q:"빈칸에 알맞은 것을 고르세요.<br><span class=\"eng\">‘너는 지금 가도 된다.’</span>",
-   opts:["may","must","are","do","were"], a:0, eng:true,
-   exp:"‘~해도 된다’는 허락이므로 <b>may</b>입니다. must는 ‘~해야만 한다’라서 뜻이 달라집니다."},
-
-  {type:"v", tag:"문장 속 구별", sent:"She can ___ very well.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["sing","sings","singing","sang","to sing"], a:0, eng:true,
-   ko:"그녀는 노래를 아주 잘할 수 있다.",
-   exp:"조동사 뒤에는 <b>그대로의 동사</b>가 옵니다. 주어가 She라도 can 뒤에는 -s를 붙이지 않습니다. can sings(✕)"},
-
-  {type:"v", tag:"문장 속 구별", sent:"They ___ happy yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["were","was","are","is","will"], a:0, eng:true,
-   ko:"그들은 어제 행복했다.",
-   exp:"주어가 복수(They)이고 지난 일이므로 <b>were</b>입니다. I·He·She·It은 was, You·We·They는 were입니다."},
-
-  {type:"v", tag:"정리", eng:true, q:"다음 중 동사의 종류가 <b>나머지와 다른</b> 것은?",
-   opts:["eat","am","is","are","was"], a:0,
-   exp:"eat만 <b>일반동사</b>이고 나머지 am·is·are·was는 모두 be동사입니다."}
-];
-
-/* ---------- LEVEL 3 : 조동사의 다른 옷 20 (짝 찾기 7 · 모양 맞추기 7 · 판별 6) ---------- */
-var L3 = [
-  {type:"n", tag:"짝 찾기", word:"be going to", q:"<b>be going to</b>의 뜻으로 알맞은 것은?",
-   opts:["~할 것이다","~할 수 있다","~해야만 한다","~해도 된다","~이었다"], a:0,
-   exp:"be going to는 <b>will</b>과 같은 뜻인 ‘~할 것이다’입니다. 이미 마음먹은 일에 자주 씁니다."},
-
-  {type:"n", tag:"짝 찾기", word:"be able to", q:"<b>be able to</b>의 뜻으로 알맞은 것은?",
-   opts:["~할 수 있다","~할 것이다","~해야만 한다","~하는 게 좋다","~있다"], a:0,
-   exp:"be able to는 <b>can</b>과 같은 뜻인 ‘~할 수 있다’입니다. able은 ‘할 수 있는’이라는 뜻의 말입니다."},
-
-  {type:"n", tag:"짝 찾기", word:"have to", q:"<b>have to</b>의 뜻으로 알맞은 것은?",
-   opts:["~해야만 한다","~할 수 있다","~할 것이다","~해도 된다","가지고 있다"], a:0,
-   exp:"have to는 <b>must</b>와 같은 뜻인 ‘~해야만 한다’입니다. have가 들어 있지만 ‘가지다’로 해석하지 않습니다."},
-
-  {type:"n", tag:"짝 찾기", q:"<b>can</b>과 바꿔 쓸 수 있는 말은?",
-   opts:["be able to","be going to","have to","would like to","used to"], a:0, eng:true,
-   exp:"can = <b>be able to</b> (~할 수 있다). I can swim. = I am able to swim."},
-
-  {type:"n", tag:"짝 찾기", q:"<b>will</b>과 바꿔 쓸 수 있는 말은?",
-   opts:["be going to","be able to","have to","had better","used to"], a:0, eng:true,
-   exp:"will = <b>be going to</b> (~할 것이다). I will go. = I am going to go."},
-
-  {type:"n", tag:"짝 찾기", q:"<b>must</b>와 바꿔 쓸 수 있는 말은?",
-   opts:["have to","be able to","be going to","may","should not"], a:0, eng:true,
-   exp:"must = <b>have to</b> (~해야만 한다). We must leave. = We have to leave."},
-
-  {type:"n", tag:"짝 찾기", q:"세 표현을 바르게 짝지은 것은?<br><span class=\"eng\">ⓐ be able to&nbsp;ⓑ be going to&nbsp;ⓒ have to</span>",
-   opts:["ⓐ can – ⓑ will – ⓒ must","ⓐ will – ⓑ can – ⓒ must","ⓐ must – ⓑ can – ⓒ will","ⓐ can – ⓑ must – ⓒ will","셋 다 can과 같다"], a:0, eng:true,
-   exp:"able은 can, going은 will, have to는 must와 짝입니다. 이 세 짝만 외우면 3단계는 끝입니다."},
-
-  {type:"a", tag:"모양", sent:"He ___ study for the test.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["has to","have to","having to","is have to","to have"], a:0, eng:true,
-   ko:"그는 시험공부를 해야만 한다.",
-   exp:"주어가 3인칭 단수(He)이면 have to가 <b>has to</b>로 바뀝니다. I·You·We·They는 have to입니다."},
-
-  {type:"a", tag:"모양", sent:"I ___ go home now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have to","has to","am have to","having to","to have"], a:0, eng:true,
-   ko:"나는 지금 집에 가야만 한다.",
-   exp:"주어가 I이므로 <b>have to</b>입니다. has to는 He·She·It일 때만 씁니다."},
-
-  {type:"a", tag:"모양", sent:"She ___ going to visit us.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is","are","am","be","do"], a:0, eng:true,
-   ko:"그녀는 우리를 방문할 것이다.",
-   exp:"be going to의 <b>be 자리</b>에는 주어에 맞는 be동사가 들어갑니다. She이므로 is입니다."},
-
-  {type:"a", tag:"모양", sent:"They ___ able to swim.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["are","is","am","be","do"], a:0, eng:true,
-   ko:"그들은 수영할 수 있다.",
-   exp:"be able to의 be 자리도 주어에 맞춥니다. They이므로 <b>are</b>입니다."},
-
-  {type:"a", tag:"모양", sent:"We are going to ___ a movie.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["watch","watches","watching","watched","to watch"], a:0, eng:true,
-   ko:"우리는 영화를 볼 것이다.",
-   exp:"be going to 뒤에도 <b>그대로의 동사</b>가 옵니다. to 뒤라고 해서 -ing를 쓰지 않도록 조심하세요."},
-
-  {type:"a", tag:"모양", q:"다음 두 문장이 같은 뜻이 되도록 할 때 빈칸에 알맞은 것은?<br><span class=\"eng\">I can play the guitar.<br>= I ___ play the guitar.</span>",
-   opts:["am able to","am going to","have to","are able to","is able to"], a:0, eng:true,
-   exp:"can = be able to이고, 주어가 I이므로 <b>am able to</b>입니다."},
-
-  {type:"a", tag:"모양", q:"다음 두 문장이 같은 뜻이 되도록 할 때 빈칸에 알맞은 것은?<br><span class=\"eng\">He will come tomorrow.<br>= He ___ come tomorrow.</span>",
-   opts:["is going to","are going to","is able to","have to","will going to"], a:0, eng:true,
-   exp:"will = be going to이고, 주어가 He이므로 <b>is going to</b>입니다."},
-
-  {type:"v", tag:"판별", word:"don't have to", q:"<b>don’t have to</b>의 뜻으로 알맞은 것은?",
-   opts:["~할 필요가 없다","~하면 안 된다","~할 수 없다","~하지 않을 것이다","~이지 않다"], a:0,
-   exp:"don’t have to는 <b>‘안 해도 된다, 할 필요가 없다’</b>입니다. ‘하면 안 된다’가 아니라는 점이 가장 큰 함정입니다."},
-
-  {type:"v", tag:"판별", word:"must not", q:"<b>must not</b>의 뜻으로 알맞은 것은?",
-   opts:["~하면 안 된다","~할 필요가 없다","~할 수 없다","~하지 않아도 좋다","~일 리가 없다"], a:0,
-   exp:"must not은 <b>금지</b>를 뜻하는 ‘~하면 안 된다’입니다. don’t have to(안 해도 된다)와 뜻이 전혀 다릅니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["He have to go now.","He has to go now.","I have to go now.","They have to go now.","She has to go now."], a:0, eng:true,
-   exp:"He는 3인칭 단수이므로 <b>has to</b>를 써야 합니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["She is able to swims.","She is able to swim.","She can swim.","They are able to swim.","I am able to swim."], a:0, eng:true,
-   exp:"be able to 뒤에도 <b>그대로의 동사</b>가 옵니다. swims처럼 -s를 붙이지 않습니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>알맞은</b> 문장은?",
-   opts:["We are going to meet at six.","We are going to meeting at six.","We are go to meet at six.","We is going to meet at six.","We going to meet at six."], a:0, eng:true,
-   exp:"be동사(are) + going to + <b>동사원형</b>(meet)이 바른 차례입니다. be동사를 빠뜨리지 않도록 조심하세요."},
-
-  {type:"v", tag:"판별", q:"밑줄 친 부분의 쓰임이 <b>나머지와 다른</b> 것은?",
-   opts:["I **have** a new bike.","I **have to** wash my hands.","She **has to** leave now.","We **have to** study hard.","You **have to** wait here."], a:0, eng:true,
-   exp:"첫 번째의 have는 ‘가지고 있다’라는 <b>일반동사</b>이고, 나머지 have to·has to는 ‘~해야만 한다’라는 조동사 뜻입니다. 뒤에 to가 붙었는지를 보면 바로 가려집니다."}
-];
-
-/* ---------- LEVEL 4 : 동사 총정리 20 (동사의 역할 6 · 한글·영어 짝 7 · 판별·고난도 7) ---------- */
-var L4 = [
-  {type:"n", tag:"동사의 역할", q:"영어 문장에 <b>동사</b>가 꼭 있어야 하는 까닭은?",
-   opts:["동사가 있어야 무엇을 하는지, 어떠한지가 정해지기 때문","문장이 길어 보이게 하려고","이름을 부르기 위해서","개수를 세기 위해서","문장을 이어 주기 위해서"], a:0,
-   exp:"주어만 있으면 ‘나는’에서 끝나 버립니다. <b>동사</b>가 붙어야 ‘나는 <u>달린다</u>’, ‘나는 <u>학생이다</u>’처럼 말이 완성됩니다."},
-
-  {type:"n", tag:"동사의 역할", q:"한 문장에서 주인 노릇을 하는 <b>동사</b>는 보통 몇 개일까요?",
-   opts:["한 개","두 개","세 개","없어도 된다","셀 수 없다"], a:0,
-   exp:"한 문장의 주된 동사는 <b>하나</b>입니다. 조동사가 붙으면 ‘조동사 + 동사’가 한 덩어리로 그 자리를 맡습니다."},
-
-  {type:"n", tag:"동사의 역할", q:"‘조동사 + 동사’는 문장에서 어떻게 볼까요?",
-   opts:["둘이 한 덩어리로 동사 노릇을 한다","서로 다른 문장이 된다","조동사만 동사이다","뒤의 동사만 남는다","둘 다 명사가 된다"], a:0,
-   exp:"can swim, will go, must stop처럼 <b>한 덩어리</b>로 움직입니다. 그래서 조동사가 있어도 동사는 여전히 하나인 셈입니다."},
-
-  {type:"n", tag:"동사의 역할", sent:"I **am** happy.", q:"이 문장의 be동사를 우리말로 어떻게 옮길까요?",
-   opts:["~이다 (행복하다)","~있다 (행복에 있다)","~할 수 있다","~할 것이다","해석하지 않는다"], a:0, eng:true,
-   exp:"뒤에 상태를 말하는 말(happy)이 오면 be동사는 <b>‘~이다’</b>로 옮깁니다. ‘나는 행복하다’가 자연스럽습니다."},
-
-  {type:"n", tag:"동사의 역할", sent:"The cat **is** under the table.", q:"이 문장의 be동사를 우리말로 어떻게 옮길까요?",
-   opts:["~있다 (탁자 아래에 있다)","~이다 (탁자 아래이다)","~할 수 있다","~해야만 한다","해석하지 않는다"], a:0, eng:true,
-   exp:"뒤에 장소를 말하는 말이 오면 be동사는 <b>‘~있다’</b>로 옮깁니다. 같은 is라도 뒤에 무엇이 오는지를 보고 뜻을 정합니다."},
-
-  {type:"n", tag:"동사의 역할", q:"다음 중 문장이 <b>완성되지 않은</b> 것은?",
-   opts:["I can.","I can swim.","I swim.","I am tall.","I will go."], a:0, eng:true,
-   exp:"조동사 can은 혼자 설 수 없습니다. 뒤에 동사가 있어야 <b>I can swim.</b>처럼 문장이 됩니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘나는 열세 살이다.’</span>",
-   opts:["I am thirteen years old.","I have thirteen years old.","I thirteen years old.","I can thirteen years old.","I do thirteen years old."], a:0, eng:true,
-   exp:"나이를 말할 때도 ‘~이다’이므로 <b>be동사</b>를 씁니다. 우리말로 ‘살이다’라고 해서 일반동사를 쓰지 않습니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘그는 날마다 우유를 마신다.’</span>",
-   opts:["He drinks milk every day.","He is drink milk every day.","He drink milk every day.","He can drinks milk every day.","He is drinking milk every day."], a:0, eng:true,
-   exp:"‘마시다’는 일반동사이고 주어가 He이므로 <b>drinks</b>입니다. be동사와 함께 쓰지 않습니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘너는 지금 자야만 한다.’</span>",
-   opts:["You must sleep now.","You must sleeps now.","You are must sleep now.","You must to sleep now.","You must sleeping now."], a:0, eng:true,
-   exp:"조동사 must 뒤에는 <b>그대로의 동사</b>가 옵니다. -s, to, -ing를 붙이지 않습니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘우리는 어제 도서관에 있었다.’</span>",
-   opts:["We were in the library yesterday.","We was in the library yesterday.","We are in the library yesterday.","We have in the library yesterday.","We did in the library yesterday."], a:0, eng:true,
-   exp:"‘~있었다’는 be동사의 과거입니다. 주어가 We이므로 <b>were</b>를 씁니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘그녀는 기타를 칠 수 있다.’</span>",
-   opts:["She can play the guitar.","She cans play the guitar.","She can plays the guitar.","She is can play the guitar.","She can to play the guitar."], a:0, eng:true,
-   exp:"조동사는 주어가 3인칭 단수여도 <b>모양이 바뀌지 않습니다.</b> cans(✕) · can plays(✕)"},
-
-  {type:"a", tag:"한글·영어 짝", q:"다음 문장의 우리말 해석으로 알맞은 것은?<br><span class=\"eng\">You don't have to come early.</span>",
-   opts:["너는 일찍 올 필요가 없다.","너는 일찍 오면 안 된다.","너는 일찍 올 수 없다.","너는 일찍 오지 않을 것이다.","너는 일찍 와야만 한다."], a:0,
-   exp:"don’t have to는 <b>‘안 해도 된다’</b>입니다. ‘오면 안 된다’는 must not come입니다."},
-
-  {type:"a", tag:"한글·영어 짝", q:"다음 문장의 우리말 해석으로 알맞은 것은?<br><span class=\"eng\">It may rain this afternoon.</span>",
-   opts:["오늘 오후에 비가 올지도 모른다.","오늘 오후에 비가 와야만 한다.","오늘 오후에 비가 왔다.","오늘 오후에 비가 오면 안 된다.","오늘 오후에 비가 올 수 있다고 허락했다."], a:0,
-   exp:"may는 짐작을 뜻하는 <b>‘~일지도 모른다’</b>로도 씁니다. 날씨 이야기에 자주 나옵니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["He can swims fast.","He can swim fast.","He swims fast.","He is fast.","He will swim fast."], a:0, eng:true,
-   exp:"조동사 can 뒤에는 -s를 붙이지 않습니다. <b>can swim</b>이 맞습니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>알맞은</b> 문장은?",
-   opts:["She doesn't like carrots.","She don't like carrots.","She isn't like carrots.","She not like carrots.","She doesn't likes carrots."], a:0, eng:true,
-   exp:"일반동사의 부정은 <b>doesn’t + 동사원형</b>입니다. be동사(isn’t)로 부정하지 않습니다."},
-
-  {type:"v", tag:"판별", q:"밑줄 친 동사의 종류가 <b>나머지와 다른</b> 것은?",
-   opts:["I **have** two dogs.","She **is** kind.","They **are** students.","He **was** busy.","We **were** late."], a:0, eng:true,
-   exp:"have만 <b>일반동사</b>(가지고 있다)이고 나머지는 모두 be동사입니다."},
-
-  {type:"v", tag:"판별", q:"다음 중 <b>조동사</b>가 들어 있지 <b>않은</b> 문장은?",
-   opts:["She studies English every day.","She can study English.","She will study English.","She has to study English.","She should study English."], a:0, eng:true,
-   exp:"첫 번째만 일반동사 studies 하나로 이루어진 문장입니다. 나머지에는 can·will·has to·should가 들어 있습니다."},
-
-  {type:"v", tag:"고난도", hard:true, q:"빈칸 ⓐ와 ⓑ에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">My brother ⓐ ten years old. He ⓑ ride a bike.</span>",
-   opts:["ⓐ is – ⓑ can","ⓐ has – ⓑ can","ⓐ is – ⓑ cans","ⓐ are – ⓑ can","ⓐ is – ⓑ can to"], a:0,
-   exp:"나이는 be동사(is), ‘탈 수 있다’는 조동사(can)입니다. 조동사에는 -s를 붙이지 않습니다."},
-
-  {type:"v", tag:"고난도", hard:true, q:"다음 중 어법상 알맞은 문장은 모두 몇 개인가요?<br><span class=\"eng\">ⓐ I am go to school.&nbsp;ⓑ I go to school.&nbsp;ⓒ I can go to school.&nbsp;ⓓ I have to go to school.</span>",
-   opts:["3개","2개","1개","4개","0개"], a:0,
-   exp:"ⓑ·ⓒ·ⓓ가 맞습니다. ⓐ는 be동사와 일반동사를 나란히 쓴 틀린 문장입니다. am go(✕)"},
-
-  {type:"v", tag:"고난도", hard:true, q:"다음 글의 빈칸에 들어갈 말로 가장 알맞은 것은?<br><span class=\"eng\">Minji is in the library now. She ___ finish her homework today, so she can't go out.</span>",
-   opts:["has to","is going to be","don't have to","is able","may not"], a:0, eng:true,
-   exp:"밖에 나갈 수 없다고 했으므로 ‘꼭 끝내야만 한다’는 뜻이 알맞습니다. 주어가 She이므로 <b>has to</b>입니다."}
-];
-
-/* ---------- 문제 늘리기 : 단계마다 20문제를 더 두고, 게임이 시작할 때마다 20문제를 뽑습니다 ---------- */
+/* ---------- LEVEL 1 늘린 문제 ---------- */
 var X1 = [
-  {type:"n", tag:"한글로 이해", q:"‘책이 가방 안에 있다’의 ‘있다’는 어느 동사[움직임·상태] 가족일까요?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0,
-   exp:"‘~에 있다’도 <b>be동사[움직임·상태]</b>로 말합니다. The book is in the bag."},
+  {type:"n", tag:"개념", q:"‘가방 안에 책이 <b>있다</b>’와 ‘나는 책을 <b>가지고 있다</b>’ — 두 동사는 같은 가족일까요?",
+   opts:["다르다 · 앞은 be동사, 뒤는 일반동사","같다 · 둘 다 be동사","같다 · 둘 다 일반동사","둘 다 조동사","둘 다 동사가 아니다"], a:0,
+   exp:"‘있다’는 be동사(is), ‘가지고 있다’는 일반동사(have)입니다. 우리말이 비슷해도 가족이 다릅니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘~해야 한다, ~할 것이다, ~해도 된다’처럼 뜻을 더해 주는 말은 어느 가족일까요?",
-   opts:["조동사","be동사","일반동사","명사","형용사"], a:0,
-   exp:"동사[움직임·상태] 앞에서 뜻을 보태 주는 말 → <b>조동사[동사를 돕는 말]</b>"},
+  {type:"n", tag:"개념", q:"‘나는 학교에 간다’에서 동사는 어느 말일까요?",
+   opts:["간다","나는","학교에","학교","나"], a:0,
+   exp:"하는 일을 말하는 <b>간다</b>가 동사입니다. 우리말은 동사가 문장 끝에 옵니다."},
 
-  {type:"n", tag:"한글로 이해", q:"동사[움직임·상태]를 돕는 말을 <b>조동사</b>라고 부르는 까닭은?",
-   opts:["다른 동사를 도와 뜻을 더해 주기 때문","문장 끝에 오기 때문","이름을 나타내기 때문","혼자 문장을 만들기 때문","모든 문장에 꼭 있어야 하기 때문"], a:0,
-   exp:"조동사[동사를 돕는 말]는 뒤에 오는 동사를 <b>돕는</b> 말입니다. can swim, will go"},
+  {type:"n", tag:"개념", q:"‘안다 · 좋아한다 · 원한다’처럼 <b>마음</b>을 말하는 말도 동사일까요?",
+   opts:["그렇다 · 일반동사이다","아니다 · 형용사이다","아니다 · 명사이다","아니다 · 부사이다","아니다 · 동사가 아니다"], a:0,
+   exp:"몸을 움직이지 않아도 <b>마음으로 하는 일</b>은 일반동사입니다. know · like · want"},
 
-  {type:"n", tag:"한글로 이해", q:"be동사[움직임·상태]와 일반동사를 한 동사 자리에 함께 쓸 수 있을까요?",
-   opts:["함께 쓰지 않는다","언제나 함께 쓴다","과거에만 함께 쓴다","질문할 때만 함께 쓴다","부정할 때만 함께 쓴다"], a:0,
-   exp:"I am like it.(✕) → I like it.(○) 동사[움직임·상태] 자리에는 하나만 씁니다."},
+  {type:"n", tag:"개념", q:"동사 두 가족을 가리는 가장 쉬운 방법은?",
+   opts:["우리말 끝이 ‘~이다·~있다’인지 보기","낱말의 글자 수를 세기","문장의 길이를 보기","맨 앞 글자를 보기","물음표가 있는지 보기"], a:0,
+   exp:"<b>‘~이다·~있다’로 끝나면 be동사</b>, 그 밖에 하는 일을 말하면 <b>일반동사</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘나는 수영할 수 있다’에서 조동사[동사를 돕는 말]가 더해 주는 뜻은?",
-   opts:["할 수 있다(능력)","해야 한다(의무)","할 것이다(미래)","해도 된다(허락)","했다(과거)"], a:0,
-   exp:"‘~할 수 있다’ → 능력의 조동사[동사를 돕는 말] <b>can</b>"},
+  {type:"n", tag:"개념", q:"우리말과 영어에서 <b>동사가 서는 자리</b>는 어떻게 다를까요?",
+   opts:["우리말은 끝, 영어는 주어 바로 뒤","둘 다 문장 끝","둘 다 문장 맨 앞","우리말은 맨 앞, 영어는 끝","자리가 정해져 있지 않다"], a:0,
+   exp:"나는 사과를 <u>먹는다</u>. / I <u>eat</u> an apple. 영어는 <b>주어 다음에 바로 동사</b>가 옵니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘나는 내일 영화를 볼 것이다’에서 조동사[동사를 돕는 말]가 더해 주는 뜻은?",
-   opts:["할 것이다(미래)","할 수 있다(능력)","해야 한다(의무)","해도 된다(허락)","하는 중이다"], a:0,
-   exp:"앞으로의 일 → <b>will</b>"},
+  {type:"n", tag:"개념", multi:true, q:"다음 우리말 가운데 <b>동사</b>를 모두 고르세요. (여러 개)",
+   opts:["달린다","읽는다","~있다","빠른","노란"], ans:[0,1,2],
+   exp:"달린다·읽는다는 일반동사, ‘~있다’는 be동사입니다. ‘빠른·노란’은 꾸며 주는 말(형용사)입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"be동사[움직임·상태]로 말하는 우리말을 모두 고르세요. (여러 개)",
-   opts:["나는 배고프다.","그는 선생님이다.","고양이가 방에 있다.","나는 노래한다.","그는 걷는다."], ans:[0,1,2],
-   exp:"상태 · ~이다 · ~있다 → be동사[움직임·상태]"},
+  {type:"n", tag:"개념", q:"‘나는 <b>학생이다</b>’에서 ‘학생’은 무엇일까요?",
+   opts:["이름을 나타내는 말(명사)","동사","부사","접속사","감탄사"], a:0,
+   exp:"‘학생’은 이름을 나타내는 <b>명사</b>이고, 그것을 ‘~이다’로 이어 주는 말이 <b>be동사</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"조동사[동사를 돕는 말]가 들어 있는 우리말을 모두 고르세요. (여러 개)",
-   opts:["나는 달릴 수 있다.","너는 숙제를 해야 한다.","나는 내일 갈 것이다.","나는 달린다.","그는 키가 크다."], ans:[0,1,2],
-   exp:"~할 수 있다 · ~해야 한다 · ~할 것이다 → 조동사[동사를 돕는 말]"},
+  {type:"n", tag:"개념", q:"‘나는 춤을 춘다’와 ‘나는 춤을 췄다’의 다른 점은?",
+   opts:["때가 다르다","뜻이 반대이다","주어가 다르다","묻는 말이다","동사가 없다"], a:0,
+   exp:"동사의 <b>모양</b>이 바뀌면 때가 바뀝니다. 춘다(지금) · 췄다(지난 일)"},
 
-  {type:"n", tag:"한글로 이해", sent:"그들은 공원에 **있었다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0,
-   exp:"‘~에 있었다’ → be동사[움직임·상태] 과거. They were in the park."},
+  {type:"n", tag:"개념", q:"동사가 없으면 문장은 어떻게 될까요?",
+   opts:["무엇을 하는지 알 수 없어 문장이 되지 못한다","더 짧아서 좋다","뜻이 더 또렷해진다","묻는 말이 된다","명사만 있으면 된다"], a:0,
+   exp:"‘나는 사과를’ 에서 멈추면 먹는지, 좋아하는지 알 수 없습니다. 그래서 <b>동사가 문장의 기둥</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"그녀는 영어를 **공부한다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["일반동사","be동사","조동사","명사","부사"], a:0,
-   exp:"‘공부한다’는 행동 → <b>일반동사[움직임·상태]</b>. She studies English."},
+  {type:"n", tag:"개념", multi:true, q:"<b>일반동사</b>로 말하는 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 노래를 부른다.","우리는 공을 찬다.","그녀는 간호사이다.","책이 가방에 있다.","하늘이 맑다."], ans:[0,1],
+   exp:"부른다·찬다는 하는 일이므로 일반동사입니다. 나머지는 ‘~이다·~있다·어떠하다’이므로 be동사로 말합니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"너는 지금 집에 **가야 한다**.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["조동사가 들어 있다","be동사","명사","형용사","부사"], a:0,
-   exp:"‘~해야 한다’ → 조동사[동사를 돕는 말] must + go"},
+  {type:"n", tag:"개념", q:"‘그는 빠르다’와 ‘그는 빠르게 달린다’ — 동사인 말은 각각 무엇일까요?",
+   opts:["빠르다(be동사로 말함) · 달린다(일반동사)","빠르다 · 빠르게","그는 · 그는","빠르게 · 빠르다","둘 다 동사가 없다"], a:0,
+   exp:"‘빠르다’는 어떠한지 → be동사로 말하고(He is fast), ‘달린다’는 하는 일 → 일반동사입니다(He runs fast)."},
 
-  {type:"n", tag:"한글로 이해", q:"다음 설명 중 <b>맞는</b> 것은?",
-   opts:["조동사 뒤에는 동사원형이 온다.","조동사 뒤 동사에는 s를 붙인다.","be동사는 행동을 나타낸다.","일반동사는 ‘~이다’라는 뜻이다.","조동사는 혼자 쓴다."], a:0,
-   exp:"can swim, will go → 조동사[동사를 돕는 말] 뒤는 <b>동사원형</b>"},
+  {type:"n", tag:"개념", q:"동사를 배우면 가장 먼저 좋아지는 것은?",
+   opts:["문장에서 무슨 일이 일어나는지 바로 보인다","낱말의 개수를 셀 수 있다","글씨를 예쁘게 쓴다","책을 빨리 넘긴다","이름을 잘 외운다"], a:0,
+   exp:"동사를 찾으면 문장의 뼈대가 보입니다. 그래서 <b>문장을 만나면 동사부터 찾으세요.</b>"},
 
-  {type:"a", tag:"쉬운 영어", q:"eat · run · sing은 어느 동사[움직임·상태] 가족일까요?",
-   opts:["일반동사","be동사","조동사","명사","형용사"], a:0,
-   exp:"행동을 나타내는 <b>일반동사[움직임·상태]</b>"},
+  {type:"a", tag:"가려내기", q:"‘그녀는 선생님<b>이다</b>’의 동사는?",
+   opts:["be동사","일반동사","명사","부사","접속사"], a:0,
+   exp:"‘~이다’ → <b>be동사</b>. She is a teacher."},
 
-  {type:"a", tag:"쉬운 영어", q:"can · will · must는 어느 동사[움직임·상태] 가족일까요?",
-   opts:["조동사","be동사","일반동사","명사","형용사"], a:0,
-   exp:"뜻을 더해 주는 <b>조동사[동사를 돕는 말]</b>"},
+  {type:"a", tag:"가려내기", q:"‘아기가 <b>잔다</b>’의 동사는?",
+   opts:["일반동사","be동사","형용사","부사","명사"], a:0,
+   exp:"자는 것은 하는 일 → <b>일반동사</b>. The baby sleeps."},
 
-  {type:"a", tag:"쉬운 영어", sent:"They ___ my friends.", q:"빈칸에 알맞은 말은?",
-   opts:["are","am","is","be","can"], a:0, eng:true,
-   ko:"그들은 내 친구들이다.",
-   exp:"They → <b>are</b>"},
+  {type:"a", tag:"가려내기", q:"‘우리 집은 학교 옆에 <b>있다</b>’의 동사는?",
+   opts:["be동사","일반동사","전치사","명사","형용사"], a:0,
+   exp:"어디에 있는지 → <b>be동사</b>. My house is next to the school."},
 
-  {type:"a", tag:"쉬운 영어", sent:"He ___ run fast.", q:"‘그는 빨리 달릴 수 있다’가 되도록 알맞은 것은?",
-   opts:["can","is","does","am","runs"], a:0, eng:true,
-   ko:"그는 빨리 달릴 수 있다.",
-   exp:"~할 수 있다 → <b>can</b>"},
+  {type:"a", tag:"가려내기", q:"‘나는 영어를 <b>공부한다</b>’의 동사는?",
+   opts:["일반동사","be동사","명사","부사","감탄사"], a:0,
+   exp:"하는 일 → <b>일반동사</b>. I study English."},
 
-  {type:"a", tag:"쉬운 영어", sent:"I will ___ you tomorrow.", q:"‘나는 내일 너를 만날 것이다’가 되도록 알맞은 것은?",
-   opts:["meet","meets","meeting","met","to meet"], a:0, eng:true,
-   ko:"나는 내일 너를 만날 것이다.",
-   exp:"will 뒤에는 동사[움직임·상태]원형 <b>meet</b>"},
+  {type:"a", tag:"가려내기", q:"‘날씨가 <b>춥다</b>’를 영어로 말하면?",
+   opts:["be동사를 쓴다","일반동사를 쓴다","동사를 쓰지 않는다","명사만 쓴다","접속사를 쓴다"], a:0,
+   exp:"어떠한지 → <b>be동사</b>. It is cold."},
 
-  {type:"a", tag:"쉬운 영어", q:"‘~해야 한다’를 영어로 하면?",
-   opts:["must","can","will","may","is"], a:0,
-   exp:"~해야 한다 = <b>must</b>"},
+  {type:"a", tag:"가려내기", q:"‘그들은 어제 집에 <b>있었다</b>’의 동사는?",
+   opts:["be동사의 지난 일","일반동사의 지난 일","조동사","명사","부사"], a:0,
+   exp:"‘있었다’는 be동사의 지난 일입니다. They were at home."},
 
-  {type:"a", tag:"쉬운 영어", sent:"She **is** my sister.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["be동사","일반동사","조동사","명사","형용사"], a:0,
-   ko:"그녀는 내 여동생이다.",
-   exp:"is는 <b>be동사[움직임·상태]</b>입니다."},
+  {type:"a", tag:"가려내기", multi:true, q:"동사가 들어 있는 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 달린다.","너는 친절하다.","예쁜 꽃","아주 빠르게","우리 학교"], ans:[0,1],
+   exp:"‘달린다’는 일반동사, ‘친절하다’는 be동사로 말합니다. 나머지는 동사가 없어 문장이 되지 못합니다."},
 
-  {type:"a", tag:"쉬운 영어", sent:"We **will** go camping.", q:"밑줄 친 말은 어느 동사[움직임·상태]일까요?",
-   opts:["조동사","be동사","일반동사","명사","형용사"], a:0,
-   ko:"우리는 캠핑하러 갈 것이다.",
-   exp:"will은 <b>조동사[동사를 돕는 말]</b>입니다."}
+  {type:"a", tag:"가려내기", q:"‘나는 피아노를 친다’와 ‘나는 피아노 앞에 있다’ — 동사 가족이 같을까요?",
+   opts:["다르다 · 일반동사와 be동사","같다 · 둘 다 일반동사","같다 · 둘 다 be동사","둘 다 동사가 없다","가릴 수 없다"], a:0,
+   exp:"친다(하는 일) → 일반동사, 있다 → be동사입니다."}
 ];
 
+/* ---------- LEVEL 2 : 쉬운 영어로 (be동사와 일반동사) ---------- */
+var L2 = [
+  {type:"n", tag:"모양 만들기", eng:true, q:"I ___ a student. 빈칸에 알맞은 말은?",
+   opts:["am","is","are","be","do"], a:0,
+   exp:"주어가 <b>I</b>이면 be동사는 <b>am</b>입니다. I am a student."},
+
+  {type:"n", tag:"모양 만들기", eng:true, q:"She ___ my sister. 빈칸에 알맞은 말은?",
+   opts:["is","am","are","be","do"], a:0,
+   exp:"주어가 He · She · It이면 <b>is</b>입니다."},
+
+  {type:"n", tag:"모양 만들기", eng:true, q:"We ___ happy. 빈칸에 알맞은 말은?",
+   opts:["are","am","is","be","does"], a:0,
+   exp:"주어가 You · We · They이면 <b>are</b>입니다."},
+
+  {type:"n", tag:"모양 만들기", multi:true, eng:true, q:"다음 중 <b>be동사</b>를 모두 고르세요. (여러 개)",
+   opts:["am","is","are","eat","run"], ans:[0,1,2],
+   exp:"be동사의 지금 모양은 <b>am · is · are</b> 셋입니다. eat과 run은 일반동사입니다."},
+
+  {type:"n", tag:"모양 만들기", multi:true, eng:true, q:"다음 중 <b>일반동사</b>를 모두 고르세요. (여러 개)",
+   opts:["eat","play","study","am","are"], ans:[0,1,2],
+   exp:"eat(먹다) · play(놀다, 하다) · study(공부하다)는 일반동사입니다."},
+
+  {type:"n", tag:"모양 만들기", eng:true, q:"I am a boy.를 줄여 쓰면?",
+   opts:["I’m a boy.","Im a boy.","I’am a boy.","I is a boy.","Am I a boy."], a:0,
+   exp:"I am은 <b>I’m</b>으로 줄입니다. 빠진 자리에 작은 따옴표를 찍습니다."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>eat</b>의 뜻은?",
+   opts:["먹다","달리다","읽다","자다","놀다"], a:0,
+   exp:"eat은 <b>먹다</b>입니다. I eat an apple."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>run</b>의 뜻은?",
+   opts:["달리다","먹다","쓰다","보다","앉다"], a:0,
+   exp:"run은 <b>달리다</b>입니다. I run fast."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>like</b>의 뜻은?",
+   opts:["좋아하다","싫어하다","만들다","찾다","울다"], a:0,
+   exp:"like는 <b>좋아하다</b>입니다. 마음으로 하는 일도 일반동사입니다."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"‘나는 학교에 간다’를 영어로 바르게 쓴 것은?",
+   opts:["I go to school.","I am go to school.","I school go.","I am school.","Go I school."], a:0,
+   exp:"일반동사 문장은 <b>주어 + 일반동사</b>입니다. be동사를 함께 쓰지 않습니다."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"‘그는 의사이다’를 영어로 바르게 쓴 것은?",
+   opts:["He is a doctor.","He a doctor.","He does a doctor.","He is doctor is.","Is he a doctor."], a:0,
+   exp:"‘~이다’는 <b>be동사</b>로 말합니다. He is a doctor."},
+
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>read</b>와 짝이 되는 우리말은?",
+   opts:["읽다","쓰다","듣다","말하다","묻다"], a:0,
+   exp:"read는 <b>읽다</b>입니다. I read a book."},
+
+  {type:"a", tag:"뜻과 짝", multi:true, eng:true, q:"뜻이 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
+   opts:["play — 놀다","swim — 헤엄치다","sing — 노래하다","sleep — 먹다","write — 달리다"], ans:[0,1,2],
+   exp:"sleep은 자다, write는 쓰다입니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"I am happy. 이 문장의 동사는 어느 가족일까요?",
+   opts:["be동사","일반동사","명사","형용사","부사"], a:0,
+   exp:"am이 <b>be동사</b>입니다. happy는 어떠한지를 말하는 형용사입니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"She plays the piano. 이 문장의 동사는?",
+   opts:["plays","She","the","piano","없다"], a:0,
+   exp:"<b>plays</b>가 동사입니다. 주어가 She이므로 -s가 붙었습니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"The cat is under the chair. 이 문장의 be동사 뜻은?",
+   opts:["~있다","~이다","~하다","~되다","~보다"], a:0,
+   exp:"뒤에 자리를 나타내는 말이 오면 be동사는 <b>~있다</b>로 풀이합니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"They are my friends. 이 문장의 be동사 뜻은?",
+   opts:["~이다","~있다","~가다","~오다","~주다"], a:0,
+   exp:"뒤에 이름을 나타내는 말이 오면 be동사는 <b>~이다</b>로 풀이합니다."},
+
+  {type:"v", tag:"문장 속 구별", multi:true, eng:true, q:"<b>be동사</b>가 들어 있는 문장을 모두 고르세요. (여러 개)",
+   opts:["I am ten years old.","You are kind.","He eats bread.","We play soccer.","She studies math."], ans:[0,1],
+   exp:"am · are가 be동사입니다. eats · play · studies는 일반동사입니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["I am eat lunch.","I eat lunch.","I am hungry.","She is my friend.","They are at home."], a:0,
+   exp:"be동사와 일반동사를 나란히 쓰지 않습니다. <b>I eat lunch.</b>가 바릅니다."},
+
+  {type:"v", tag:"문장 속 구별", eng:true, q:"He ___ a soccer player. 빈칸에 알맞은 말은?",
+   opts:["is","am","are","do","does"], a:0,
+   exp:"He는 <b>is</b>와 짝입니다."}
+];
+
+/* ---------- LEVEL 2 늘린 문제 ---------- */
 var X2 = [
-  {type:"n", tag:"모두 고르기", multi:true, q:"다음 중 be동사를 모두 고르세요. (여러 개)",
-   opts:["was","were","is","do","can"], ans:[0,1,2],
-   exp:"do는 일반동사 또는 조동사, can은 조동사입니다."},
+  {type:"n", tag:"모양 만들기", eng:true, q:"You ___ my best friend. 빈칸에 알맞은 말은?",
+   opts:["are","am","is","be","does"], a:0,
+   exp:"You는 한 사람이라도 <b>are</b>를 씁니다."},
 
-  {type:"n", tag:"모두 고르기", multi:true, q:"다음 중 일반동사를 모두 고르세요. (여러 개)",
-   opts:["read","sleep","have","will","are"], ans:[0,1,2],
-   exp:"will은 조동사, are는 be동사입니다."},
+  {type:"n", tag:"모양 만들기", eng:true, q:"It ___ a big dog. 빈칸에 알맞은 말은?",
+   opts:["is","am","are","be","do"], a:0,
+   exp:"It은 <b>is</b>와 짝입니다."},
 
-  {type:"n", tag:"모두 고르기", multi:true, q:"다음 중 조동사를 모두 고르세요. (여러 개)",
-   opts:["will","should","must","eat","am"], ans:[0,1,2],
-   exp:"eat은 일반동사, am은 be동사입니다."},
+  {type:"n", tag:"모양 만들기", eng:true, q:"Tom and I ___ in the same class. 빈칸에 알맞은 말은?",
+   opts:["are","am","is","be","does"], a:0,
+   exp:"‘톰과 나’는 두 사람이므로 <b>are</b>입니다."},
 
-  {type:"n", tag:"모두 고르기", multi:true, q:"다음 중 be동사의 현재형을 모두 고르세요. (여러 개)",
-   opts:["am","is","are","was","were"], ans:[0,1,2],
-   exp:"was · were는 과거형입니다."},
+  {type:"n", tag:"모양 만들기", eng:true, q:"It is는 줄여 쓰면 어떤 모양일까요?",
+   opts:["It’s","Its","It’is","Is’t","It is’"], a:0,
+   exp:"It is → <b>It’s</b>. 소유를 말하는 its와 헷갈리지 않게 조심합니다."},
 
-  {type:"n", tag:"모두 고르기", multi:true, q:"다음 중 일반동사의 과거형을 모두 고르세요. (여러 개)",
-   opts:["played","went","ate","were","could"], ans:[0,1,2],
-   exp:"were는 be동사 과거, could는 조동사 과거입니다."},
+  {type:"n", tag:"모양 만들기", multi:true, eng:true, q:"주어와 be동사의 짝이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["I — am","He — is","They — are","You — am","She — are"], ans:[0,1,2],
+   exp:"I는 am, He·She·It은 is, You·We·They는 are입니다."},
 
-  {type:"a", tag:"뜻", word:"could", q:"<b>could</b>의 뜻으로 알맞은 것은? (can의 과거)",
-   opts:["~할 수 있었다","~할 것이다","~해야 했다","~해도 된다","~하는 게 좋다"], a:0,
-   exp:"can의 과거 → <b>could</b>: ~할 수 있었다"},
+  {type:"n", tag:"모양 만들기", eng:true, q:"My books ___ on the desk. 빈칸에 알맞은 말은?",
+   opts:["are","am","is","be","does"], a:0,
+   exp:"books는 여럿이므로 <b>are</b>입니다."},
 
-  {type:"a", tag:"뜻", word:"would", q:"<b>would</b>는 어느 조동사의 과거형일까요?",
-   opts:["will","can","must","may","should"], a:0,
-   exp:"will → <b>would</b>"},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>study</b>의 뜻은?",
+   opts:["공부하다","노래하다","씻다","웃다","사다"], a:0,
+   exp:"study는 <b>공부하다</b>입니다."},
 
-  {type:"a", tag:"뜻", q:"‘~해도 된다’를 뜻하는 조동사를 모두 담은 것은?",
-   opts:["may, can","must, should","will, would","do, does","am, is"], a:0,
-   exp:"허락 → <b>may</b>, <b>can</b> (May I ~? / Can I ~?)"},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>have</b>의 뜻으로 가장 알맞은 것은?",
+   opts:["가지고 있다","~이다","~있다(자리)","가다","오다"], a:0,
+   exp:"have는 <b>가지고 있다</b>라는 일반동사입니다. 자리를 말하는 ‘있다’는 be동사입니다."},
 
-  {type:"a", tag:"뜻", q:"다음 중 조동사와 뜻이 바르게 짝지어지지 <b>않은</b> 것은?",
-   opts:["must – ~할 수 있다","will – ~할 것이다","can – ~할 수 있다","should – ~하는 게 좋다","may – ~해도 된다"], a:0,
-   exp:"must는 ‘~해야만 한다’입니다."},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"‘나는 강아지를 가지고 있다’를 영어로 바르게 쓴 것은?",
+   opts:["I have a dog.","I am a dog.","I is a dog.","I have am a dog.","A dog have I."], a:0,
+   exp:"‘가지고 있다’는 일반동사 <b>have</b>입니다."},
 
-  {type:"a", tag:"모양", sent:"We ___ in the same class last year.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["were","was","are","is","be"], a:0, eng:true,
-   ko:"우리는 작년에 같은 반이었다.",
-   exp:"last year, 주어 We → <b>were</b>"},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"‘우리는 교실에 있다’를 영어로 바르게 쓴 것은?",
+   opts:["We are in the classroom.","We have in the classroom.","We do in the classroom.","We in the classroom.","Are we classroom."], a:0,
+   exp:"자리를 말하는 ‘있다’는 <b>be동사</b>입니다."},
 
-  {type:"a", tag:"모양", sent:"She ___ to music every night.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["listens","listen","is listen","can listens","listening"], a:0, eng:true,
-   ko:"그녀는 매일 밤 음악을 듣는다.",
-   exp:"She, 현재 → <b>listens</b>"},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"<b>drink</b>와 짝이 되는 우리말은?",
+   opts:["마시다","먹다","끓이다","붓다","담다"], a:0,
+   exp:"drink는 <b>마시다</b>입니다."},
 
-  {type:"a", tag:"모양", sent:"He will ___ busy tomorrow.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["be","is","am","are","being"], a:0, eng:true,
-   ko:"그는 내일 바쁠 것이다.",
-   exp:"조동사 뒤 be동사는 원형 <b>be</b>"},
+  {type:"a", tag:"뜻과 짝", multi:true, eng:true, q:"<b>일반동사</b>인 낱말을 모두 고르세요. (여러 개)",
+   opts:["go","write","sing","was","were"], ans:[0,1,2],
+   exp:"was · were는 be동사의 지난 일 모양입니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"He **was** tired yesterday.", q:"밑줄 친 동사의 종류는?",
-   opts:["be동사 (과거)","일반동사","조동사","be동사 (현재)","명사"], a:0, eng:true,
-   ko:"그는 어제 피곤했다.",
-   exp:"was는 be동사의 <b>과거</b>입니다."},
+  {type:"a", tag:"뜻과 짝", eng:true, q:"‘그녀는 예쁘다’를 영어로 바르게 쓴 것은?",
+   opts:["She is pretty.","She pretty.","She does pretty.","She have pretty.","Pretty is she."], a:0,
+   exp:"어떠한지를 말할 때는 <b>be동사 + 형용사</b>입니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"You **should** eat vegetables.", q:"밑줄 친 동사의 종류는?",
-   opts:["조동사","일반동사","be동사","명사","형용사"], a:0, eng:true,
-   ko:"너는 채소를 먹는 게 좋다.",
-   exp:"should는 <b>조동사</b>입니다."},
+  {type:"v", tag:"문장 속 구별", eng:true, q:"We are in the park. 이 문장의 동사를 찾으면?",
+   opts:["are","We","in","park","the"], a:0,
+   exp:"<b>are</b>가 be동사입니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"My dad **cooks** on Sundays.", q:"밑줄 친 동사의 종류는?",
-   opts:["일반동사","be동사","조동사","명사","형용사"], a:0, eng:true,
-   ko:"우리 아빠는 일요일마다 요리한다.",
-   exp:"cooks는 <b>일반동사</b>입니다. (여기서는 ‘요리하다’)"},
+  {type:"v", tag:"문장 속 구별", eng:true, q:"He reads a book every day. 이 문장의 동사는 어느 가족일까요?",
+   opts:["일반동사","be동사","명사","형용사","부사"], a:0,
+   exp:"reads는 하는 일을 말하는 <b>일반동사</b>입니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"It **may** snow tonight.", q:"밑줄 친 동사의 종류는?",
-   opts:["조동사","be동사","일반동사","명사","부사"], a:0, eng:true,
-   ko:"오늘 밤 눈이 올지도 모른다.",
-   exp:"may는 <b>조동사</b>입니다."},
+  {type:"v", tag:"문장 속 구별", multi:true, eng:true, q:"<b>일반동사</b>가 들어 있는 문장을 모두 고르세요. (여러 개)",
+   opts:["I like music.","She runs fast.","We eat lunch.","They are students.","It is cold."], ans:[0,1,2],
+   exp:"like · runs · eat이 일반동사입니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"You ___ be quiet in the library.", q:"빈칸에 알맞은 것을 고르세요.<br>‘도서관에서는 조용히 해야만 한다.’",
-   opts:["must","may","can","will","are"], a:0, eng:true,
-   ko:"도서관에서는 조용히 해야만 한다.",
-   exp:"~해야만 한다 → <b>must</b>"},
+  {type:"v", tag:"문장 속 구별", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["She is likes pizza.","She likes pizza.","She is a cook.","They are busy.","He plays tennis."], a:0,
+   exp:"be동사와 일반동사를 함께 쓰지 않습니다. <b>She likes pizza.</b>가 바릅니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"He will ___ a doctor someday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["be","is","being","am","becomes"], a:0, eng:true,
-   ko:"그는 언젠가 의사가 될 것이다.",
-   exp:"will 뒤에는 원형 <b>be</b>"},
+  {type:"v", tag:"문장 속 구별", eng:true, q:"The boys ___ soccer after school. 빈칸에 알맞은 말은?",
+   opts:["play","plays","is","are play","am"], a:0,
+   exp:"주어가 여럿이면 일반동사에 -s를 붙이지 않습니다."},
 
-  {type:"v", tag:"문장 속 구별", sent:"I ___ at home last night.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was","were","am","is","be"], a:0, eng:true,
-   ko:"나는 어젯밤 집에 있었다.",
-   exp:"I, 과거 → <b>was</b>"},
+  {type:"v", tag:"문장 속 구별", eng:true, q:"I ___ milk every morning. 빈칸에 알맞은 말은?",
+   opts:["drink","drinks","am drink","is","are"], a:0,
+   exp:"주어가 I이므로 <b>drink</b> 그대로 씁니다."},
 
-  {type:"v", tag:"정리", q:"다음 중 동사의 종류가 나머지와 <b>다른</b> 것은?",
-   opts:["can","am","is","are","were"], a:0,
-   exp:"can은 조동사, 나머지는 be동사입니다."}
+  {type:"v", tag:"문장 속 구별", eng:true, q:"Ann ___ a cute cat. 빈칸에 알맞은 말은?",
+   opts:["has","have","is have","am","are"], a:0,
+   exp:"주어가 한 사람(3인칭 단수)이면 have는 <b>has</b>로 바뀝니다."}
 ];
 
+/* ---------- LEVEL 3 : 초등 눈높이 문제 ---------- */
+var L3 = [
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"My father ___ a teacher. 빈칸에 알맞은 말은?",
+   opts:["is","am","are","be","do"], a:0,
+   exp:"My father는 한 사람(he)과 같으므로 <b>is</b>입니다."},
+
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"The flowers ___ beautiful. 빈칸에 알맞은 말은?",
+   opts:["are","is","am","be","does"], a:0,
+   exp:"flowers는 여럿이므로 <b>are</b>입니다."},
+
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"My sister ___ English every day. 빈칸에 알맞은 말은?",
+   opts:["studies","study","is study","are","am"], a:0,
+   exp:"주어가 한 사람이면 일반동사에 <b>-s</b>를 붙입니다. study는 y를 i로 바꾸고 -es."},
+
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"He ___ to school by bus. 빈칸에 알맞은 말은?",
+   opts:["goes","go","is go","going","gos"], a:0,
+   exp:"go는 <b>goes</b>가 됩니다. -o로 끝나면 -es를 붙입니다."},
+
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"We ___ a big garden. 빈칸에 알맞은 말은?",
+   opts:["have","has","is","are have","am"], a:0,
+   exp:"주어가 We이면 <b>have</b> 그대로입니다."},
+
+  {type:"n", tag:"빈칸 채우기", multi:true, eng:true, q:"-s를 붙여 쓴 모양이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["plays","watches","cries","gos","studys"], ans:[0,1,2],
+   exp:"go → goes, study → studies로 바뀝니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"I am a student.를 아니라고 말하면?",
+   opts:["I am not a student.","I not am a student.","I don’t am a student.","I doesn’t student.","Am I not student."], a:0,
+   exp:"be동사 문장은 뒤에 <b>not</b>을 붙입니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"I like carrots.를 아니라고 말하면?",
+   opts:["I don’t like carrots.","I am not like carrots.","I not like carrots.","I doesn’t like carrots.","Don’t I carrots."], a:0,
+   exp:"일반동사 문장은 앞에 <b>don’t</b>를 씁니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"She likes milk.를 아니라고 말하면?",
+   opts:["She doesn’t like milk.","She don’t like milk.","She isn’t like milk.","She not likes milk.","She doesn’t likes milk."], a:0,
+   exp:"주어가 한 사람이면 <b>doesn’t</b>를 쓰고, 뒤의 동사는 -s를 뗍니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"‘너는 행복하니?’를 영어로 바르게 쓴 것은?",
+   opts:["Are you happy?","Do you happy?","You are happy?","Is you happy?","Are you happy."], a:0,
+   exp:"be동사 문장은 <b>be동사를 맨 앞</b>으로 보냅니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"‘너는 우유를 좋아하니?’를 영어로 바르게 쓴 것은?",
+   opts:["Do you like milk?","Are you like milk?","You like milk?","Does you like milk?","Do you likes milk?"], a:0,
+   exp:"일반동사 문장은 앞에 <b>Do</b>를 세웁니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"Does he play the guitar? 에 알맞은 대답은?",
+   opts:["Yes, he does.","Yes, he is.","Yes, he do.","Yes, he plays do.","Yes, is he."], a:0,
+   exp:"Does로 물으면 <b>does</b>로 답합니다."},
+
+  {type:"a", tag:"아니라고 말하기·묻기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He isn’t tall.","They don’t swim.","She doesn’t cry.","He doesn’t is tall.","They aren’t swim."], ans:[0,1,2],
+   exp:"be동사에는 not, 일반동사에는 don’t·doesn’t를 씁니다. 둘을 섞어 쓰지 않습니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"I ___ in the park yesterday. 빈칸에 알맞은 말은?",
+   opts:["was","were","am","is","are"], a:0,
+   exp:"지난 일이고 주어가 I이므로 <b>was</b>입니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"They ___ very tired last night. 빈칸에 알맞은 말은?",
+   opts:["were","was","are","am","is"], a:0,
+   exp:"지난 일이고 주어가 여럿이므로 <b>were</b>입니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"어제 한 일로 바르게 쓴 것은?",
+   opts:["I went to the zoo.","I go to the zoo yesterday.","I am go to the zoo.","I was go to the zoo.","I goed to the zoo."], a:0,
+   exp:"go의 지난 일 모양은 <b>went</b>입니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"eat의 지난 일 모양은?",
+   opts:["ate","eated","eats","eating","eat"], a:0,
+   exp:"eat → <b>ate</b>. 모양이 통째로 바뀌는 동사도 있습니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She are my teacher.</span>",
+   opts:["are → is","She → Her","my → me","teacher → teachers","틀린 곳이 없다"], a:0,
+   exp:"주어가 She이므로 <b>is</b>입니다."},
+
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">He play soccer every Sunday.</span>",
+   opts:["play → plays","He → Him","soccer → soccers","every → all","틀린 곳이 없다"], a:0,
+   exp:"주어가 한 사람이므로 <b>plays</b>입니다."},
+
+  {type:"v", tag:"지난 일과 고치기", multi:true, eng:true, q:"지난 일을 말한 문장을 모두 고르세요. (여러 개)",
+   opts:["I was sick.","We were at home.","She ate bread.","I am sick.","They are at home."], ans:[0,1,2],
+   exp:"was · were · ate는 지난 일 모양입니다."}
+];
+
+/* ---------- LEVEL 3 늘린 문제 ---------- */
 var X3 = [
-  {type:"n", tag:"짝 찾기", q:"‘I am going to visit my aunt.’의 뜻으로 알맞은 것은?",
-   opts:["나는 이모 댁을 방문할 것이다.","나는 이모 댁에 가는 중이다.","나는 이모 댁을 방문해야 한다.","나는 이모 댁을 방문할 수 있다.","나는 이모 댁을 방문했다."], a:0,
-   exp:"be going to + 동사원형 = ~할 것이다"},
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"This ___ my room. 빈칸에 알맞은 말은?",
+   opts:["is","am","are","be","does"], a:0,
+   exp:"This는 하나를 가리키므로 <b>is</b>입니다."},
 
-  {type:"n", tag:"짝 찾기", q:"‘~해야 했다’를 영어로 바르게 쓴 것은?",
-   opts:["had to","must to","have to","musted","has to"], a:0,
-   exp:"must는 과거형이 없어서 <b>had to</b>를 씁니다."},
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"Those ___ my shoes. 빈칸에 알맞은 말은?",
+   opts:["are","is","am","be","do"], a:0,
+   exp:"Those는 여럿을 가리키므로 <b>are</b>입니다."},
 
-  {type:"n", tag:"짝 찾기", q:"‘~할 수 있었다’와 바꿔 쓸 수 있는 말은?",
-   opts:["was able to","is able to","will be able to","has to","is going to"], a:0,
-   exp:"could = <b>was/were able to</b>"},
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"My brother ___ TV after dinner. 빈칸에 알맞은 말은?",
+   opts:["watches","watch","is watch","watchs","are"], a:0,
+   exp:"-ch로 끝나면 <b>-es</b>를 붙입니다."},
 
-  {type:"n", tag:"짝 찾기", q:"‘~할 수 있을 것이다’를 영어로 바르게 쓴 것은?",
-   opts:["will be able to","will can","can will","will able to","be will able to"], a:0,
-   exp:"조동사 두 개를 겹쳐 쓸 수 없으므로 <b>will be able to</b>"},
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"Mina and Suho ___ in the library. 빈칸에 알맞은 말은?",
+   opts:["are","is","am","was","be"], a:0,
+   exp:"두 사람이므로 <b>are</b>입니다."},
 
-  {type:"n", tag:"짝 찾기", q:"have to의 부정 don't have to와 뜻이 같은 것은?",
-   opts:["need not","must not","cannot","should","will not"], a:0,
-   exp:"don't have to = need not: ~할 필요가 없다"},
+  {type:"n", tag:"빈칸 채우기", eng:true, q:"The baby ___ a lot at night. 빈칸에 알맞은 말은?",
+   opts:["cries","cry","is cry","crys","are"], a:0,
+   exp:"자음 + y로 끝나면 y를 i로 바꾸고 <b>-es</b>를 붙입니다."},
 
-  {type:"n", tag:"짝 찾기", q:"다음 중 뜻이 나머지와 <b>다른</b> 것은?",
-   opts:["be going to","must","have to","has to","had to"], a:0,
-   exp:"be going to는 ‘~할 것이다’, 나머지는 ‘~해야 한다(했다)’입니다."},
+  {type:"n", tag:"빈칸 채우기", multi:true, eng:true, q:"주어와 동사가 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
+   opts:["He has a bike.","They have bikes.","She goes home.","He have a bike.","She go home."], ans:[0,1,2],
+   exp:"주어가 한 사람이면 has · goes처럼 모양이 바뀝니다."},
 
-  {type:"n", tag:"짝 찾기", q:"세 표현의 과거를 바르게 짝지은 것은?<br><span class=\"eng\">ⓐ can&nbsp;ⓑ will&nbsp;ⓒ must</span>",
-   opts:["ⓐ could – ⓑ would – ⓒ had to","ⓐ could – ⓑ would – ⓒ musted","ⓐ can – ⓑ would – ⓒ had to","ⓐ could – ⓑ will – ⓒ must","ⓐ was can – ⓑ was will – ⓒ had to"], a:0,
-   exp:"can → could, will → would, must → had to"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"We are late.를 아니라고 말하면?",
+   opts:["We aren’t late.","We don’t late.","We not are late.","We doesn’t late.","Aren’t we late."], a:0,
+   exp:"are + not은 <b>aren’t</b>로 줄입니다."},
 
-  {type:"a", tag:"모양", sent:"She ___ wear a uniform at school.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["has to","have to","having to","is have to","has"], a:0, eng:true,
-   ko:"그녀는 학교에서 교복을 입어야 한다.",
-   exp:"She → <b>has to</b>"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"He goes to bed early.를 아니라고 말하면?",
+   opts:["He doesn’t go to bed early.","He doesn’t goes to bed early.","He don’t go to bed early.","He isn’t go to bed early.","He not go to bed early."], a:0,
+   exp:"doesn’t 뒤의 동사는 <b>그대로의 모양</b>으로 돌아갑니다."},
 
-  {type:"a", tag:"모양", sent:"I ___ able to solve the problem yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was","am","were","be","is"], a:0, eng:true,
-   ko:"나는 어제 그 문제를 풀 수 있었다.",
-   exp:"yesterday, I → <b>was</b> able to"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"‘그는 학생이니?’를 영어로 바르게 쓴 것은?",
+   opts:["Is he a student?","Does he a student?","He is a student?","Do he student?","Is he student."], a:0,
+   exp:"be동사 문장은 be동사를 앞으로 보냅니다."},
 
-  {type:"a", tag:"모양", sent:"They ___ going to travel to Jeju.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["are","is","am","be","do"], a:0, eng:true,
-   ko:"그들은 제주도로 여행을 갈 것이다.",
-   exp:"They → <b>are</b> going to"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"Are you hungry? 에 알맞은 대답은?",
+   opts:["Yes, I am.","Yes, I do.","Yes, you are.","Yes, I is.","Yes, am I."], a:0,
+   exp:"be동사로 물으면 <b>be동사로</b> 답합니다."},
 
-  {type:"a", tag:"모양", sent:"He doesn't ___ to get up early on Sundays.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have","has","had","having","to have"], a:0, eng:true,
-   ko:"그는 일요일에는 일찍 일어날 필요가 없다.",
-   exp:"doesn't 뒤에는 원형 → doesn't <b>have</b> to"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"Do they live here? 에 알맞은 대답은?",
+   opts:["No, they don’t.","No, they aren’t.","No, they doesn’t.","No, they not.","No, don’t they."], a:0,
+   exp:"Do로 물으면 <b>don’t</b>로 답합니다."},
 
-  {type:"a", tag:"모양", sent:"We had to ___ for an hour.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["wait","waited","waits","waiting","to wait"], a:0, eng:true,
-   ko:"우리는 한 시간 동안 기다려야 했다.",
-   exp:"had to 뒤에는 동사원형 <b>wait</b>"},
+  {type:"a", tag:"아니라고 말하기·묻기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">___ your mom like flowers?</span>",
+   opts:["Does","Do","Is","Are","Am"], a:0,
+   exp:"주어가 한 사람이고 일반동사 문장이므로 <b>Does</b>입니다."},
 
-  {type:"a", tag:"모양", q:"다음 두 문장이 같은 뜻이 되도록 할 때 빈칸에 알맞은 것은?<br><span class=\"eng\">She must finish it today. = She ___ finish it today.</span>",
-   opts:["has to","have to","is going to","is able to","had to"], a:0,
-   exp:"must = have to, 주어 She → <b>has to</b>"},
+  {type:"a", tag:"아니라고 말하기·묻기", multi:true, eng:true, q:"바르게 물은 문장을 모두 고르세요. (여러 개)",
+   opts:["Are you a singer?","Do you sing well?","Does she sing well?","Do you are a singer?","Is she sings well?"], ans:[0,1,2],
+   exp:"be동사 문장과 일반동사 문장을 섞어 쓰지 않습니다."},
 
-  {type:"a", tag:"모양", q:"다음 두 문장이 같은 뜻이 되도록 할 때 빈칸에 알맞은 것은?<br><span class=\"eng\">He could swim when he was five. = He ___ swim when he was five.</span>",
-   opts:["was able to","is able to","were able to","can able to","had to"], a:0,
-   exp:"could = <b>was able to</b>"},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"She ___ at home last Sunday. 빈칸에 알맞은 말은?",
+   opts:["was","were","is","are","am"], a:0,
+   exp:"지난 일이고 주어가 한 사람이므로 <b>was</b>입니다."},
 
-  {type:"v", tag:"판별", q:"두 문장의 뜻 차이를 바르게 말한 것은?<br><span class=\"eng\">ⓐ You must not run here.&nbsp;ⓑ You don't have to run here.</span>",
-   opts:["ⓐ 뛰면 안 된다 – ⓑ 뛸 필요가 없다","ⓐ 뛸 필요가 없다 – ⓑ 뛰면 안 된다","둘 다 뛰면 안 된다","둘 다 뛸 필요가 없다","ⓐ 뛰어야 한다 – ⓑ 뛰면 안 된다"], a:0,
-   exp:"must not = 금지, don't have to = 필요 없음"},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"play의 지난 일 모양은?",
+   opts:["played","plaied","playd","plays","playing"], a:0,
+   exp:"그대로 <b>-ed</b>를 붙입니다."},
 
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["She will can drive next year.","She will be able to drive next year.","She can drive.","She was able to drive.","She is going to drive."], a:0,
-   exp:"조동사 두 개를 겹쳐 쓸 수 없습니다 → will <b>be able to</b>"},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"have의 지난 일 모양은?",
+   opts:["had","haved","has","having","have"], a:0,
+   exp:"have → <b>had</b>입니다."},
 
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["We are going to visiting him.","We are going to visit him.","We have to visit him.","We were able to visit him.","We will visit him."], a:0,
-   exp:"be going to 뒤에는 동사원형 → visit"},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">They was in the gym.</span>",
+   opts:["was → were","They → Them","in → on","gym → gyms","틀린 곳이 없다"], a:0,
+   exp:"주어가 여럿이므로 <b>were</b>입니다."},
 
-  {type:"v", tag:"판별", q:"다음 중 어법상 알맞은 문장은?",
-   opts:["He had to go to the dentist yesterday.","He must went to the dentist yesterday.","He has to went to the dentist yesterday.","He musted go yesterday.","He had to went yesterday."], a:0,
-   exp:"과거의 의무 → <b>had to</b> + 동사원형"},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I am have two pencils.</span>",
+   opts:["am have → have","I → Me","two → second","pencils → pencil","틀린 곳이 없다"], a:0,
+   exp:"be동사와 일반동사를 나란히 쓰지 않습니다."},
 
-  {type:"v", tag:"판별", multi:true, q:"어법상 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["I don't have to hurry.","Are you going to join us?","Does she have to go?","He have to study.","They is able to swim."], ans:[0,1,2],
-   exp:"He has to, They are able to가 맞습니다."},
+  {type:"v", tag:"지난 일과 고치기", eng:true, q:"어제의 일로 바르게 바꾼 것은?<br><span class=\"eng\">I am happy. → ?</span>",
+   opts:["I was happy.","I were happy.","I am happied.","I did happy.","I happy was."], a:0,
+   exp:"am의 지난 일 모양은 <b>was</b>입니다."},
 
-  {type:"v", tag:"판별", q:"밑줄 친 부분의 쓰임이 나머지와 <b>다른</b> 것은?",
-   opts:["I **am going to** the park now.","I **am going to** meet her.","She **is going to** buy a bag.","We **are going to** play soccer.","They **are going to** sing."], a:0,
-   exp:"정답은 ‘공원에 가는 중이다’(진행), 나머지는 ‘~할 것이다’입니다."}
+  {type:"v", tag:"지난 일과 고치기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He went home.","We ate pizza.","She had a cold.","He goed home.","We eated pizza."], ans:[0,1,2],
+   exp:"go → went, eat → ate, have → had로 모양이 통째로 바뀝니다."}
 ];
 
+/* ---------- LEVEL 4 : 어려운 것까지 (조동사와 함정) ---------- */
+var L4 = [
+  {type:"n", tag:"조동사 익히기", q:"<b>조동사[동사를 돕는 말]</b>가 하는 일을 가장 잘 설명한 것은?",
+   opts:["혼자 쓰지 못하고 동사 앞에서 뜻을 더해 준다","혼자서 문장을 완성한다","명사를 꾸며 준다","문장 맨 뒤에 붙는다","두 문장을 이어 준다"], a:0,
+   exp:"조동사는 <b>도울 조(助)</b> 자를 씁니다. 동사 <b>앞</b>에 붙어 ‘~할 수 있다·~할 것이다·~해야만 한다’ 같은 뜻을 더해 줍니다."},
+
+  {type:"n", tag:"조동사 익히기", eng:true, q:"<b>can</b>의 뜻은?",
+   opts:["~할 수 있다","~해야만 한다","~할 것이다","~하는 게 좋다","~해도 된다"], a:0,
+   exp:"can은 <b>~할 수 있다</b>입니다. I can swim."},
+
+  {type:"n", tag:"조동사 익히기", eng:true, q:"<b>will</b>의 뜻은?",
+   opts:["~할 것이다","~할 수 있다","~해야만 한다","~하는 게 좋다","~한 적이 있다"], a:0,
+   exp:"will은 앞으로의 일을 말합니다. I will go tomorrow."},
+
+  {type:"n", tag:"조동사 익히기", eng:true, q:"<b>must</b>의 뜻은?",
+   opts:["~해야만 한다","~할 수 있다","~해도 된다","~하지 않는다","~한 적이 있다"], a:0,
+   exp:"must는 꼭 해야 하는 일을 말합니다."},
+
+  {type:"n", tag:"조동사 익히기", eng:true, q:"조동사 뒤에 오는 동사는 어떤 모양일까요?",
+   opts:["아무것도 붙지 않은 그대로의 동사","-s가 붙은 동사","-ing가 붙은 동사","-ed가 붙은 동사","to가 앞에 붙은 동사"], a:0,
+   exp:"조동사 뒤에는 <b>동사원형</b>이 옵니다. She can <u>sing</u>.(○) She can sings.(✕)"},
+
+  {type:"n", tag:"조동사 익히기", multi:true, eng:true, q:"<b>조동사</b>를 모두 고르세요. (여러 개)",
+   opts:["can","will","must","play","are"], ans:[0,1,2],
+   exp:"play는 일반동사, are는 be동사입니다. 조동사는 can·will·must·may·should 다섯 개를 먼저 외웁니다."},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"can과 뜻이 같은 표현은?",
+   opts:["be able to","be going to","have to","used to","would like"], a:0,
+   exp:"can = <b>be able to</b> (~할 수 있다)"},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"will과 뜻이 같은 표현은?",
+   opts:["be going to","be able to","have to","had better","would rather"], a:0,
+   exp:"will = <b>be going to</b> (~할 것이다)"},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"must와 뜻이 같은 표현은?",
+   opts:["have to","be able to","be going to","used to","may"], a:0,
+   exp:"must = <b>have to</b> (~해야만 한다)"},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"He ___ study tonight. (그는 오늘 밤 공부해야만 한다)",
+   opts:["has to","have to","is to","does to","are to"], a:0,
+   exp:"주어가 한 사람이면 <b>has to</b>입니다."},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"She ___ going to visit her uncle. 빈칸에 알맞은 말은?",
+   opts:["is","are","am","be","does"], a:0,
+   exp:"be going to의 be 자리에 주어에 맞는 be동사를 넣습니다."},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"뜻이 다른 하나는?",
+   opts:["You don’t have to run.","You must not run.","Running is not allowed.","Don’t run here.","Never run here."], a:0,
+   exp:"<b>don’t have to</b>는 ‘안 해도 된다’, <b>must not</b>은 ‘하면 안 된다’입니다. 뜻이 완전히 다릅니다."},
+
+  {type:"a", tag:"다른 옷으로 바꾸기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["I can swim.","She will come.","He must go.","She can sings.","He wills go."], ans:[0,1,2],
+   exp:"조동사 뒤에는 그대로의 동사가 오고, 조동사 자체에는 -s를 붙이지 않습니다."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 중 <b>바른</b> 문장은?",
+   opts:["I go to school.","I am go to school.","I am goes to school.","I do go am school.","I am going school to."], a:0,
+   exp:"be동사와 일반동사를 나란히 쓰지 않습니다."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["He can swims.","He can swim.","He swims well.","He is a swimmer.","He will swim."], a:0,
+   exp:"조동사 뒤에는 -s를 붙이지 않습니다. He can <b>swim</b>."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She isn’t like carrots.</span>",
+   opts:["isn’t → doesn’t","She → Her","like → likes","carrots → carrot","틀린 곳이 없다"], a:0,
+   exp:"일반동사를 아니라고 말할 때는 <b>doesn’t</b>를 씁니다."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"I am happy. / The cat is under the desk. 두 be동사의 뜻 차이는?",
+   opts:["앞은 ~이다, 뒤는 ~있다","앞은 ~있다, 뒤는 ~이다","둘 다 ~이다","둘 다 ~있다","뜻이 없다"], a:0,
+   exp:"be동사 뒤에 <b>상태</b>가 오면 ‘~이다’, <b>자리</b>가 오면 ‘~있다’입니다."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">Jiho has a test tomorrow. He ___ study tonight.</span>",
+   opts:["has to","doesn’t have to","may not","is able","will not"], a:0,
+   exp:"시험이 있으니 공부해야 합니다 → <b>has to</b>"},
+
+  {type:"v", tag:"판별·고난도", multi:true, eng:true, q:"조동사가 들어 있는 문장을 모두 고르세요. (여러 개)",
+   opts:["I can ride a bike.","You should sleep now.","We will meet again.","She is my friend.","He runs every day."], ans:[0,1,2],
+   exp:"can · should · will이 조동사입니다."},
+
+  {type:"v", tag:"판별·고난도", eng:true, q:"한 문장에서 주인 노릇을 하는 동사가 하나라면, ‘can swim’은 어떻게 볼까요?",
+   opts:["조동사와 동사가 한 덩어리로 그 자리를 맡는다","동사가 둘이라 틀린 문장이다","can만 동사이다","swim만 명사이다","둘 다 명사이다"], a:0,
+   exp:"조동사가 붙으면 <b>조동사 + 동사</b>가 한 덩어리로 동사 자리를 맡습니다."}
+];
+
+/* ---------- LEVEL 4 늘린 문제 ---------- */
 var X4 = [
-  {type:"n", tag:"동사의 역할", q:"다음 중 동사가 <b>없어서</b> 문장이 되지 않는 것은?",
-   opts:["My brother very tall.","My brother is very tall.","My brother runs.","My brother can swim.","My brother was sick."], a:0,
-   exp:"‘~이다’의 be동사가 빠졌습니다 → My brother <b>is</b> very tall."},
+  {type:"n", tag:"조동사 익히기", eng:true, q:"<b>may</b>의 뜻으로 알맞은 것은?",
+   opts:["~해도 된다","~해야만 한다","~할 수 없다","~한 적이 있다","~하는 중이다"], a:0,
+   exp:"may는 ‘~해도 된다’, ‘~일지도 모른다’입니다."},
 
-  {type:"n", tag:"동사의 역할", q:"‘He can swim.’에서 동사 노릇을 하는 부분은?",
-   opts:["can swim","He","can","swim","He can"], a:0,
-   exp:"조동사 + 동사원형이 <b>한 덩어리</b>로 동사 노릇을 합니다."},
+  {type:"n", tag:"조동사 익히기", eng:true, q:"<b>should</b>의 뜻으로 알맞은 것은?",
+   opts:["~하는 게 좋다","~할 수 있다","~할 것이다","~해도 된다","~하지 않는다"], a:0,
+   exp:"should는 가볍게 권하는 말입니다."},
 
-  {type:"n", tag:"동사의 역할", sent:"My keys **are** on the desk.", q:"이 문장의 be동사를 우리말로 어떻게 옮길까요?",
-   opts:["~있다 (책상 위에 있다)","~이다 (책상이다)","~하다","~할 수 있다","~해야 한다"], a:0,
-   exp:"장소 앞의 be동사 → ‘<b>있다</b>’"},
+  {type:"n", tag:"조동사 익히기", eng:true, q:"주어가 She일 때 조동사 can은 어떻게 바뀔까요?",
+   opts:["바뀌지 않는다","cans가 된다","canes가 된다","is can이 된다","does can이 된다"], a:0,
+   exp:"조동사는 주어가 무엇이든 <b>모양이 바뀌지 않습니다.</b>"},
 
-  {type:"n", tag:"동사의 역할", sent:"She **is** a nurse.", q:"이 문장의 be동사를 우리말로 어떻게 옮길까요?",
-   opts:["~이다 (간호사이다)","~있다 (간호사에 있다)","~한다","~할 것이다","~할 수 있다"], a:0,
-   exp:"명사 앞의 be동사 → ‘<b>이다</b>’"},
+  {type:"n", tag:"조동사 익히기", eng:true, q:"I can swim.을 아니라고 말하면?",
+   opts:["I can’t swim.","I don’t can swim.","I am not can swim.","I can not swims.","I doesn’t swim can."], a:0,
+   exp:"조동사 뒤에 <b>not</b>을 붙입니다. cannot = can’t"},
 
-  {type:"n", tag:"동사의 역할", q:"다음 중 동사 자리에 동사가 <b>두 개</b> 들어가 틀린 문장은?",
-   opts:["She is plays tennis.","She plays tennis.","She can play tennis.","She is a tennis player.","She will play tennis."], a:0,
-   exp:"be동사 is와 일반동사 plays를 함께 쓸 수 없습니다."},
+  {type:"n", tag:"조동사 익히기", eng:true, q:"‘너는 피아노를 칠 수 있니?’를 영어로 바르게 쓴 것은?",
+   opts:["Can you play the piano?","Do you can play the piano?","You can play the piano?","Are you can play?","Can you plays the piano?"], a:0,
+   exp:"조동사 문장은 <b>조동사를 맨 앞</b>으로 보냅니다."},
 
-  {type:"n", tag:"동사의 역할", q:"조동사가 있는 문장을 ‘아니다’로 바꿀 때 not의 자리는?",
-   opts:["조동사 바로 뒤","문장 맨 앞","문장 맨 끝","주어 앞","동사 뒤"], a:0,
-   exp:"can not(cannot), will not(won't), must not"},
+  {type:"n", tag:"조동사 익히기", multi:true, eng:true, q:"조동사 뒤의 모양이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["can go","will eat","must study","should goes","may eating"], ans:[0,1,2],
+   exp:"조동사 뒤에는 그대로의 동사가 옵니다."},
 
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘그들은 지금 교실에 있다.’</span>",
-   opts:["They are in the classroom now.","They is in the classroom now.","They do in the classroom now.","They are the classroom now.","They in the classroom now."], a:0,
-   exp:"~에 있다 → <b>are</b> in"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"I am able to ride a bike.와 뜻이 같은 문장은?",
+   opts:["I can ride a bike.","I must ride a bike.","I will ride a bike.","I may ride a bike.","I should ride a bike."], a:0,
+   exp:"be able to = <b>can</b>"},
 
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘나는 어제 그 영화를 보았다.’</span>",
-   opts:["I watched the movie yesterday.","I watch the movie yesterday.","I was watch the movie yesterday.","I did watched the movie yesterday.","I watching the movie yesterday."], a:0,
-   exp:"과거 → <b>watched</b>"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"We are going to watch a movie.와 뜻이 같은 문장은?",
+   opts:["We will watch a movie.","We can watch a movie.","We must watch a movie.","We should watch a movie.","We may watch a movie."], a:0,
+   exp:"be going to = <b>will</b>"},
 
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘너는 이 버튼을 누르면 안 된다.’</span>",
-   opts:["You must not push this button.","You don't have to push this button.","You must push this button.","You can push this button.","You will push this button."], a:0,
-   exp:"금지 → <b>must not</b>"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"They ___ to clean the room. (그들은 방을 치워야만 한다)",
+   opts:["have","has","are","is","does"], a:0,
+   exp:"주어가 여럿이므로 <b>have to</b>입니다."},
 
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘그는 내일 바쁠 것이다.’</span>",
-   opts:["He will be busy tomorrow.","He will is busy tomorrow.","He will busy tomorrow.","He is will busy tomorrow.","He wills be busy tomorrow."], a:0,
-   exp:"will + 원형 <b>be</b>"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"I ___ able to finish it today. 빈칸에 알맞은 말은?",
+   opts:["am","is","are","be","do"], a:0,
+   exp:"be able to의 be 자리에 주어에 맞는 be동사를 넣습니다."},
 
-  {type:"a", tag:"한글·영어 짝", q:"우리말과 뜻이 같도록 바르게 쓴 것은?<br><span class=\"eng\">‘창문을 열어도 될까요?’</span>",
-   opts:["May I open the window?","Must I open the window?","Will I open the window?","Am I open the window?","Do I may open the window?"], a:0,
-   exp:"허락을 구할 때 → <b>May I</b> ~?"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"‘너는 서두를 필요가 없다’를 영어로 바르게 쓴 것은?",
+   opts:["You don’t have to hurry.","You must not hurry.","You can’t hurry.","You aren’t hurry.","You don’t must hurry."], a:0,
+   exp:"‘안 해도 된다’는 <b>don’t have to</b>입니다."},
 
-  {type:"a", tag:"한글·영어 짝", q:"다음 문장의 우리말 해석으로 알맞은 것은?<br><span class=\"eng\">You should go to bed early.</span>",
-   opts:["너는 일찍 자는 게 좋다.","너는 일찍 잘 수 있다.","너는 일찍 잤다.","너는 일찍 자면 안 된다.","너는 일찍 잘 필요가 없다."], a:0,
-   exp:"should = ~하는 게 좋다(충고)"},
+  {type:"a", tag:"다른 옷으로 바꾸기", eng:true, q:"‘여기서 사진을 찍으면 안 된다’를 영어로 바르게 쓴 것은?",
+   opts:["You must not take pictures here.","You don’t have to take pictures here.","You can take pictures here.","You should take pictures here.","You may take pictures here."], a:0,
+   exp:"하면 안 되는 일은 <b>must not</b>입니다."},
 
-  {type:"a", tag:"한글·영어 짝", q:"다음 문장의 우리말 해석으로 알맞은 것은?<br><span class=\"eng\">I couldn't sleep last night.</span>",
-   opts:["나는 어젯밤 잠을 잘 수 없었다.","나는 어젯밤 자지 말아야 했다.","나는 어젯밤 잘 것이다.","나는 어젯밤 잠을 잘 잤다.","나는 어젯밤 자도 되었다."], a:0,
-   exp:"couldn't = ~할 수 없었다"},
+  {type:"a", tag:"다른 옷으로 바꾸기", multi:true, eng:true, q:"뜻이 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
+   opts:["can — be able to","will — be going to","must — have to","can — have to","must — be able to"], ans:[0,1,2],
+   exp:"able은 can, going은 will, have to는 must와 짝입니다."},
 
-  {type:"v", tag:"판별", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["She musts study hard.","She must study hard.","She has to study hard.","She should study hard.","She will study hard."], a:0,
-   exp:"조동사에는 s를 붙이지 않습니다 → She <b>must</b> study."},
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["She is have a car.","She has a car.","She is a driver.","She can drive.","She drives well."], a:0,
+   exp:"be동사와 일반동사를 함께 쓰지 않습니다. <b>She has a car.</b>"},
 
-  {type:"v", tag:"판별", q:"다음 중 어법상 알맞은 문장은?",
-   opts:["Can you help me?","Do you can help me?","Are you can help me?","You can helps me?","Can you helping me?"], a:0,
-   exp:"조동사 의문문 → <b>조동사 + 주어 + 동사원형</b>?"},
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">He doesn’t goes to the club.</span>",
+   opts:["goes → go","doesn’t → isn’t","He → Him","the → a","틀린 곳이 없다"], a:0,
+   exp:"doesn’t 뒤에는 <b>그대로의 동사</b>가 옵니다."},
 
-  {type:"v", tag:"판별", q:"밑줄 친 동사의 종류가 나머지와 <b>다른</b> 것은?",
-   opts:["She **is** a singer.","We **can** dance.","They **will** come.","You **must** stop.","I **may** be late."], a:0,
-   exp:"is는 be동사, 나머지는 조동사입니다."},
+  {type:"v", tag:"판별·고난도", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">They will going to the park.</span>",
+   opts:["will going → will go","They → Them","to → at","park → parks","틀린 곳이 없다"], a:0,
+   exp:"조동사 will 뒤에는 그대로의 동사가 옵니다. will go 또는 are going to go."},
 
-  {type:"v", tag:"판별", q:"다음 중 be동사가 들어 있지 <b>않은</b> 문장은?",
-   opts:["He goes to school by bike.","He is at school.","They were happy.","I am going to eat.","We will be there."], a:0,
-   exp:"goes는 일반동사만 쓰였습니다."},
+  {type:"v", tag:"판별·고난도", eng:true, q:"밑줄 친 be동사의 뜻이 <b>다른</b> 하나는?",
+   opts:["My dog is in the yard.","She is a nurse.","He is my cousin.","It is a nice day.","They are good students."], a:0,
+   exp:"첫 문장만 자리를 말하므로 <b>~있다</b>, 나머지는 <b>~이다</b>입니다."},
 
-  {type:"v", tag:"고난도", q:"빈칸 ⓐ와 ⓑ에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">Yesterday I ⓐ sick, so I ⓑ go to school.</span>",
-   opts:["ⓐ was – ⓑ couldn't","ⓐ am – ⓑ can't","ⓐ was – ⓑ can't","ⓐ were – ⓑ couldn't","ⓐ is – ⓑ couldn't"], a:0,
-   exp:"yesterday → 과거 was, couldn't"},
+  {type:"v", tag:"판별·고난도", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">It is raining. You ___ take an umbrella.</span>",
+   opts:["should","don’t have to","must not","can’t","아무것도 넣지 않는다"], a:0,
+   exp:"비가 오니 우산을 가져가는 게 좋겠지요 → <b>should</b>"},
 
-  {type:"v", tag:"고난도", q:"다음 중 어법상 알맞은 문장은 모두 몇 개인가요?<br><span class=\"eng\">ⓐ He will be a pilot.&nbsp;ⓑ She can speaks French.&nbsp;ⓒ We had to leave.&nbsp;ⓓ They are like pizza.&nbsp;ⓔ I don't have to wait.</span>",
-   opts:["3개","1개","2개","4개","5개"], a:0,
-   exp:"ⓑ can speak, ⓓ They like pizza. ⓐ ⓒ ⓔ가 맞습니다."},
+  {type:"v", tag:"판별·고난도", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["I have to leave now.","He has to leave now.","We are going to leave now.","He have to leave now.","We will to leave now."], ans:[0,1,2],
+   exp:"주어가 한 사람이면 has to, will 뒤에는 to를 쓰지 않습니다."},
 
-  {type:"v", tag:"고난도", q:"다음 글의 빈칸에 들어갈 말로 가장 알맞은 것은?<br><span class=\"eng\">Jiho has a big test tomorrow. He ___ study tonight. He can't play games.</span>",
-   opts:["has to","doesn't have to","may","can't","is able to"], a:0,
-   exp:"시험이 있어 공부해야 함 → <b>has to</b>"}
+  {type:"v", tag:"판별·고난도", eng:true, q:"문장을 만나면 가장 먼저 할 일은?",
+   opts:["동사를 찾아 어느 가족인지 가린다","가장 긴 낱말을 찾는다","맨 끝 낱말을 본다","낱말의 개수를 센다","물음표를 찾는다"], a:0,
+   exp:"<b>동사부터 찾기</b> — be동사인지 일반동사인지, 조동사가 붙었는지만 보면 문장의 뼈대가 보입니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1141,22 +1107,22 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 동사 세 가족", desc:"한글로 이해 24 · 쉬운 영어 16 · be동사 · 일반동사 · 조동사 · 초등도 가능", qs:L1, typeLabels:{n:"한글로 이해",a:"쉬운 영어"}},
-  2:{name:"Level 2 · 영어로 가리기", desc:"am·is·are·was·were / 일반동사 / can·will·must·may·should · 중1", qs:L2, typeLabels:{n:"모두 고르기",a:"뜻과 모양",v:"문장 속 구별"}},
-  3:{name:"Level 3 · 조동사의 다른 옷", desc:"be going to · be able to · have to · has to", qs:L3, typeLabels:{n:"짝 찾기",a:"모양 맞추기",v:"판별"}},
-  4:{name:"Level 4 · 동사 총정리", desc:"동사가 무엇인지 · 한글과 영어를 합쳐 아우르기", qs:L4, typeLabels:{n:"동사의 역할",a:"한글·영어 짝",v:"판별·고난도"}}
+  1:{name:"Level 1 · 동사가 뭐예요?", desc:"한글로만 · 개념 24 · 가려내기 16 · 동사는 하는 일과 어떠한지를 말한다 · be동사[~이다·~있다]와 일반동사 두 가족 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  2:{name:"Level 2 · 쉬운 영어로", desc:"am·is·are와 eat·run·like처럼 쉬운 낱말만 · 주어에 맞는 be동사 · 문장 속에서 동사 찾기 · 초등도 가능", qs:L2, typeLabels:{n:"모양 만들기",a:"뜻과 짝",v:"문장 속 구별"}},
+  3:{name:"Level 3 · 초등 눈높이 문제", desc:"빈칸 채우기 · 3인칭 단수 -s · 아니라고 말하기(not·don’t·doesn’t)와 묻기 · was·were와 went·ate", qs:L3, typeLabels:{n:"빈칸 채우기",a:"아니라고 말하기·묻기",v:"지난 일과 고치기"}},
+  4:{name:"Level 4 · 어려운 것까지", desc:"조동사 can·will·must·may·should와 동사원형 · be going to · be able to · have to·has to · must not과 don’t have to · 자주 틀리는 자리", qs:L4, typeLabels:{n:"조동사 익히기",a:"다른 옷으로 바꾸기",v:"판별·고난도"}}
 };
 
 /* ===================== 개념 화면 ===================== */
-function figThree(){
-  var items=[["be동사","~이다 · ~있다",96],["일반동사","먹다 · 달리다",280],["조동사","~할 수 있다",464]];
-  return '<svg class="fig" viewBox="0 0 560 120" role="img" aria-label="동사가 be동사 일반동사 조동사 세 가족으로 나뉘는 그림">'+
-    '<defs><marker id="ar3" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">'+
+function figTwo(){
+  var items=[["be동사","~이다 · ~있다",150],["일반동사","먹다 · 달리다 · 좋아하다",410]];
+  return '<svg class="fig" viewBox="0 0 560 120" role="img" aria-label="동사가 be동사와 일반동사 두 가족으로 나뉘는 그림">'+
+    '<defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">'+
     '<path d="M0,0 L9,4.5 L0,9 z" fill="var(--rn)"/></marker></defs>'+
     '<rect x="238" y="2" width="84" height="30" rx="15" fill="var(--ink)"/>'+
     '<text x="280" y="23" text-anchor="middle" font-size="17" font-weight="700" fill="var(--paper)">동사</text>'+
     items.map(function(x){
-      return '<line x1="280" y1="34" x2="'+x[2]+'" y2="62" stroke="var(--rn)" stroke-width="2" marker-end="url(#ar3)" opacity="0.7"/>'+
+      return '<line x1="280" y1="34" x2="'+x[2]+'" y2="62" stroke="var(--rn)" stroke-width="2" marker-end="url(#ar2)" opacity="0.7"/>'+
              '<text x="'+x[2]+'" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="var(--rn)">'+x[0]+'</text>'+
              '<text x="'+x[2]+'" y="106" text-anchor="middle" font-size="13" fill="var(--muted)">'+x[1]+'</text>';
     }).join('')+
@@ -1165,125 +1131,125 @@ function figThree(){
 
 function learn1(){
   return ''+
-  '<h2>LEVEL 1 · 동사 세 가족</h2>'+
-  '<p class="lead">문장에는 <b>동사</b>가 반드시 있어야 합니다. ‘나는’에서 멈추면 말이 되지 않지요. ‘나는 <b>달린다</b>’, ‘나는 <b>학생이다</b>’처럼 동사가 붙어야 말이 완성됩니다. 그 동사가 <b>세 가족</b>으로 나뉩니다.</p>'+
-  figThree()+
+  '<h2>LEVEL 1 · 동사가 뭐예요?</h2>'+
+  '<p class="lead">‘나는’ 에서 멈추면 말이 끝나지 않습니다. ‘나는 <b>달린다</b>’, ‘나는 <b>학생이다</b>’처럼 <b>동사[움직임·상태]</b>가 붙어야 말이 완성됩니다. 동사는 <b>두 가족</b>뿐입니다.</p>'+
+  figTwo()+
   '<div class="trio">'+
     '<div class="role r-n"><span class="t">be동사</span><span class="m">~이다 · ~있다</span><span class="e">나는 학생<b>이다</b><br>책이 책상 위에 <b>있다</b></span></div>'+
-    '<div class="role r-a"><span class="t">일반동사</span><span class="m">움직임 · 행동</span><span class="e">밥을 <b>먹는다</b><br>축구를 <b>좋아한다</b></span></div>'+
-    '<div class="role r-v"><span class="t">조동사</span><span class="m">동사를 돕는 말</span><span class="e"><b>~할 수 있다</b><br><b>~할 것이다</b><br><b>~해야만 한다</b></span></div>'+
+    '<div class="role r-a"><span class="t">일반동사</span><span class="m">하는 일</span><span class="e">밥을 <b>먹는다</b><br>축구를 <b>좋아한다</b></span></div>'+
   '</div>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-n"></i>be동사 — 두 가지 뜻뿐입니다</span>'+
     '<div class="ex">나는 열세 살<u class="hl">이다</u>.<span class="k">무엇인지, 어떠한지를 말할 때</span></div>'+
     '<div class="ex">고양이가 상자 안에 <u class="hl">있다</u>.<span class="k">어디에 있는지를 말할 때</span></div>'+
-    '<p>be동사는 <b>‘~이다’</b> 아니면 <b>‘~있다’</b>, 둘 중 하나입니다. 이것만 기억하면 됩니다.</p>'+
+    '<p>be동사는 <b>‘~이다’</b> 아니면 <b>‘~있다’</b>, 둘 중 하나입니다. ‘꽃이 예쁘다’처럼 어떠한지를 말할 때도 영어는 be동사를 씁니다.</p>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>일반동사 — 가장 식구가 많습니다</span>'+
+    '<span class="bh"><i class="dot d-a"></i>일반동사 — 식구가 가장 많습니다</span>'+
     '<div class="ex">나는 우유를 <u class="hl a">마신다</u>.<span class="k">몸으로 하는 일</span></div>'+
     '<div class="ex">나는 강아지를 <u class="hl a">좋아한다</u>.<span class="k">마음으로 하는 일</span></div>'+
-    '<p>먹다, 달리다, 읽다, 좋아하다 … 셀 수 없이 많습니다. be동사도 조동사도 아니면 <b>거의 일반동사</b>입니다.</p>'+
+    '<p>먹다, 달리다, 읽다, 좋아하다 … 셀 수 없이 많습니다. ‘~이다·~있다’가 아니면 <b>거의 일반동사</b>입니다.</p>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>조동사 — 혼자서는 못 섭니다</span>'+
-    '<div class="ex">나는 피아노를 <u class="hl v">칠 수 있다</u>.<span class="k">~할 수 있다</span></div>'+
-    '<div class="ex">나는 내일 <u class="hl v">갈 것이다</u>.<span class="k">~할 것이다</span></div>'+
-    '<div class="ex">너는 일찍 <u class="hl v">자야만 한다</u>.<span class="k">~해야만 한다</span></div>'+
-    '<p>조동사는 <b>도울 조(助)</b> 자를 씁니다. 반드시 다른 동사 앞에 붙어서 뜻을 더해 줍니다.</p>'+
+    '<span class="bh"><i class="dot d-v"></i>동사는 한 문장에 하나</span>'+
+    '<div class="ex">나는 학교에 <u class="hl v">간다</u>.<span class="k">동사 하나로 끝</span></div>'+
+    '<p>그래서 be동사와 일반동사를 <b>나란히 쓰지 않습니다.</b> 둘 중 하나만 고르면 됩니다.</p>'+
   '</div>'+
-  '<div class="block" data-en="1"><span class="bh"><i class="dot d-a"></i>쉬운 영어로 해 보기</span><div class="ex">I <u class="hl a">am</u> a student.<span class="k">be동사 — ~이다</span></div><div class="ex">I <u class="hl a">play</u> soccer.<span class="k">일반동사 — 행동</span></div><div class="ex">I <u class="hl a">can</u> swim.<span class="k">조동사 + 동사원형</span></div></div>'+
-  '<div class="tip"><span class="h">가리는 방법</span>우리말 끝을 보세요. <b>‘~이다 · ~있다’</b>로 끝나면 be동사, <b>‘~할 수 있다 · ~할 것이다 · ~해야만 한다’</b>로 끝나면 조동사, 그 밖에 행동을 말하면 <b>일반동사</b>입니다.</div>';
+  '<div class="tip"><span class="h">가리는 방법</span>우리말 끝을 보세요. <b>‘~이다 · ~있다’</b>로 끝나면 be동사, 그 밖에 <b>하는 일</b>을 말하면 일반동사입니다.</div>';
 }
 
 function learn2(){
   return ''+
-  '<h2>LEVEL 2 · 영어로 가리기</h2>'+
-  '<p class="lead">이제 우리말이 아니라 <b>영어 단어</b>를 보고 구별합니다. 외울 것은 생각보다 적습니다. be동사는 다섯 개, 조동사는 다섯 개면 충분합니다.</p>'+
+  '<h2>LEVEL 2 · 쉬운 영어로</h2>'+
+  '<p class="lead">이제 아주 쉬운 <b>영어 낱말</b>로 만나 봅니다. 외울 것은 적습니다. be동사는 세 개, 일반동사는 날마다 쓰는 낱말이면 넉넉합니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>be동사 — 다섯 개가 전부입니다</span>'+
-    '<div class="swap"><span>am · is · are</span><span class="ar">과거</span><span class="good">was · were</span></div>'+
-    '<p>주어에 맞춰 골라 씁니다. <b>I → am</b>, <b>He·She·It → is</b>, <b>You·We·They → are</b>입니다.</p>'+
+    '<span class="bh"><i class="dot d-n"></i>be동사 — 주어에 맞춰 고릅니다</span>'+
+    '<div class="swap"><span>I</span><span class="ar">→</span><span class="good">am</span></div>'+
+    '<div class="swap"><span>He · She · It</span><span class="ar">→</span><span class="good">is</span></div>'+
+    '<div class="swap"><span>You · We · They</span><span class="ar">→</span><span class="good">are</span></div>'+
     '<div class="ex">I <u class="hl">am</u> a student.<span class="k">나는 학생이다</span></div>'+
-    '<div class="ex">They <u class="hl">were</u> in the park.<span class="k">그들은 공원에 있었다 · are의 과거는 were</span></div>'+
+    '<div class="ex">The cat <u class="hl">is</u> on the bed.<span class="k">고양이가 침대 위에 있다</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>일반동사 — 행동을 말하는 말</span>'+
-    '<div class="ex">She <u class="hl a">likes</u> apples.<span class="k">그녀는 사과를 좋아한다</span></div>'+
-    '<div class="ex">He <u class="hl a">plays</u> soccer.<span class="k">그는 축구를 한다 · 주어가 3인칭 단수면 -s</span></div>'+
-    '<p>eat, go, play, study, like, run … 주어가 He·She·It이면 <b>-s</b>를 붙입니다.</p>'+
+    '<span class="bh"><i class="dot d-a"></i>일반동사 — 날마다 쓰는 낱말부터</span>'+
+    '<div class="ex">eat 먹다 · run 달리다 · go 가다<span class="k">몸으로 하는 일</span></div>'+
+    '<div class="ex">like 좋아하다 · have 가지고 있다<span class="k">마음으로 하는 일</span></div>'+
+    '<div class="ex">I <u class="hl a">play</u> soccer.<span class="k">나는 축구를 한다</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>조동사 — 다섯 개를 먼저 외우세요</span>'+
+    '<span class="bh"><i class="dot d-v"></i>둘을 함께 쓰지 않습니다</span>'+
+    '<div class="ex">I <u class="hl v">am go</u> to school. (✕)<span class="k">동사가 둘</span></div>'+
+    '<div class="ex">I <u class="hl">go</u> to school. (○)<span class="k">일반동사 하나로 충분</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">한 가지만 기억하기</span>영어는 <b>주어 바로 뒤에 동사</b>가 옵니다. 그 자리를 보면 be동사인지 일반동사인지 바로 보입니다.</div>';
+}
+
+function learn3(){
+  return ''+
+  '<h2>LEVEL 3 · 초등 눈높이 문제</h2>'+
+  '<p class="lead">이제 문제로 익힙니다. 빈칸을 채우고, 아니라고 말하고, 묻고, 지난 일로 바꿉니다. 규칙은 세 가지뿐입니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>하나 — 주어가 한 사람이면 -s</span>'+
+    '<div class="ex">She <u class="hl">plays</u> the piano.<span class="k">He · She · It → -s</span></div>'+
+    '<div class="ex">go → <u class="hl">goes</u> · study → <u class="hl">studies</u> · watch → <u class="hl">watches</u><span class="k">모양이 조금 바뀌는 낱말</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>둘 — 아니라고 말하기와 묻기</span>'+
+    '<div class="swap"><span>be동사</span><span class="ar">→</span><span class="good">not을 뒤에 · be동사를 앞으로</span></div>'+
+    '<div class="swap"><span>일반동사</span><span class="ar">→</span><span class="good">don’t · doesn’t · Do · Does</span></div>'+
+    '<div class="ex">I am <u class="hl a">not</u> tired. / <u class="hl a">Are</u> you tired?<span class="k">be동사 문장</span></div>'+
+    '<div class="ex">She <u class="hl a">doesn’t</u> like milk. / <u class="hl a">Do</u> you like milk?<span class="k">일반동사 문장</span></div>'+
+    '<p>doesn’t 뒤의 동사는 <b>-s를 떼고</b> 그대로 씁니다. doesn’t likes (✕)</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>셋 — 지난 일</span>'+
+    '<div class="swap"><span>am · is</span><span class="ar">지난 일</span><span class="good">was</span></div>'+
+    '<div class="swap"><span>are</span><span class="ar">지난 일</span><span class="good">were</span></div>'+
+    '<div class="ex">play → played · go → <u class="hl v">went</u> · eat → <u class="hl v">ate</u> · have → <u class="hl v">had</u><span class="k">모양이 통째로 바뀌는 낱말도 있습니다</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">가장 많이 틀리는 곳</span>be동사 문장에 don’t를 쓰거나, 일반동사 문장에 isn’t를 쓰는 것입니다. <b>문장의 동사가 어느 가족인지 먼저 보세요.</b></div>';
+}
+
+function learn4(){
+  return ''+
+  '<h2>LEVEL 4 · 어려운 것까지</h2>'+
+  '<p class="lead">마지막 단계에서는 동사를 돕는 <b>조동사[동사를 돕는 말]</b>와, 자주 틀리는 자리를 모아서 봅니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>조동사 다섯 개</span>'+
     '<div class="ex">can<span class="k">~할 수 있다</span></div>'+
     '<div class="ex">will<span class="k">~할 것이다</span></div>'+
     '<div class="ex">must<span class="k">~해야만 한다</span></div>'+
     '<div class="ex">may<span class="k">~해도 된다 · ~일지도 모른다</span></div>'+
     '<div class="ex">should<span class="k">~하는 게 좋다</span></div>'+
+    '<p>조동사는 <b>도울 조(助)</b> 자를 씁니다. 혼자 쓰지 못하고 동사 앞에 붙어 뜻을 더해 줍니다. 주어가 무엇이든 <b>모양이 바뀌지 않습니다.</b></p>'+
   '</div>'+
-  '<div class="tip"><span class="h">가장 많이 나오는 규칙</span>조동사 뒤에는 <b>아무것도 붙지 않은 동사</b>가 옵니다. 주어가 She여도 마찬가지입니다. She can <b>sing</b>.(○) · She can <u>sings</u>.(✕)</div>';
-}
-
-function learn3(){
-  return ''+
-  '<h2>LEVEL 3 · 조동사의 다른 옷</h2>'+
-  '<p class="lead">같은 뜻을 조동사 한 단어가 아니라 <b>여러 단어</b>로 말하기도 합니다. 옷만 갈아입었을 뿐 뜻은 같습니다. 세 짝만 외우면 됩니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>세 짝 외우기</span>'+
+    '<span class="bh"><i class="dot d-n"></i>조동사 뒤에는 그대로의 동사</span>'+
+    '<div class="ex">She can <u class="hl">sing</u>. (○)<span class="k">-s를 붙이지 않습니다</span></div>'+
+    '<div class="ex">She can <u class="hl v">sings</u>. (✕)<span class="k">가장 많이 나오는 함정</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>옷만 갈아입은 세 짝</span>'+
     '<div class="swap"><span>can</span><span class="ar">=</span><span class="good">be able to</span></div>'+
     '<div class="swap"><span>will</span><span class="ar">=</span><span class="good">be going to</span></div>'+
-    '<div class="swap"><span>must</span><span class="ar">=</span><span class="good">have to</span></div>'+
+    '<div class="swap"><span>must</span><span class="ar">=</span><span class="good">have to · has to</span></div>'+
+    '<div class="ex">You <u class="hl a">must not</u> run here.<span class="k">뛰면 <b>안 된다</b> · 금지</span></div>'+
+    '<div class="ex">You <u class="hl a">don’t have to</u> run.<span class="k">뛸 <b>필요가 없다</b> · 안 해도 된다</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>be 자리는 주어에 맞춥니다</span>'+
-    '<div class="ex">I <u class="hl">am</u> going to visit her.<span class="k">나는 그녀를 방문할 것이다</span></div>'+
-    '<div class="ex">She <u class="hl">is</u> able to swim.<span class="k">그녀는 수영할 수 있다</span></div>'+
-    '<div class="ex">They <u class="hl">are</u> going to win.<span class="k">그들은 이길 것이다</span></div>'+
-    '<p>be going to, be able to의 <b>be</b> 자리에는 am·is·are를 주어에 맞춰 넣습니다.</p>'+
+    '<span class="bh"><i class="dot d-v"></i>자주 틀리는 세 자리</span>'+
+    '<div class="ex">I <u class="hl v">am go</u> to school. (✕)<span class="k">동사는 하나 → I go</span></div>'+
+    '<div class="ex">He <u class="hl v">doesn’t goes</u>. (✕)<span class="k">doesn’t 뒤는 그대로 → doesn’t go</span></div>'+
+    '<div class="ex">She <u class="hl v">isn’t like</u> carrots. (✕)<span class="k">일반동사는 doesn’t → doesn’t like</span></div>'+
   '</div>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>have to는 주어가 바꿉니다</span>'+
-    '<div class="swap"><span>I · You · We · They</span><span class="ar">→</span><span class="good">have to</span></div>'+
-    '<div class="swap"><span>He · She · It</span><span class="ar">→</span><span class="good">has to</span></div>'+
-    '<div class="ex">He <u class="hl a">has to</u> study today.<span class="k">그는 오늘 공부해야만 한다</span></div>'+
-  '</div>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>가장 큰 함정 — 부정문</span>'+
-    '<div class="ex">You <u class="hl v">must not</u> run here.<span class="k">여기서 뛰면 <b>안 된다</b> · 금지</span></div>'+
-    '<div class="ex">You <u class="hl v">don’t have to</u> run.<span class="k">뛸 <b>필요가 없다</b> · 안 해도 된다</span></div>'+
-    '<p>must와 have to는 뜻이 같지만, <b>not이 붙으면 뜻이 완전히 달라집니다.</b> 시험에 꼭 나옵니다.</p>'+
-  '</div>'+
-  '<div class="tip"><span class="h">한눈에 정리</span>able은 <b>can</b>, going은 <b>will</b>, have to는 <b>must</b>. 그리고 이 표현들 뒤에도 <b>그대로의 동사</b>가 옵니다.</div>';
-}
-
-function learn4(){
-  return ''+
-  '<h2>LEVEL 4 · 동사 총정리</h2>'+
-  '<p class="lead">마지막입니다. 동사가 <b>무엇인지</b>, 그리고 세 가족을 한글과 영어를 오가며 구별합니다.</p>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>동사란 무엇인가</span>'+
-    '<p>동사는 주어가 <b>무엇을 하는지</b>, 또는 <b>어떠한지</b>를 말해 주는 말입니다. 문장에서 주인 노릇을 하는 동사는 <b>하나</b>이고, 조동사가 붙으면 ‘조동사 + 동사’가 한 덩어리로 그 자리를 맡습니다.</p>'+
-    '<div class="ex">I <u class="hl">can swim</u>.<span class="k">can과 swim이 한 덩어리</span></div>'+
-  '</div>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>같은 be동사라도 뜻이 갈립니다</span>'+
-    '<div class="ex">I am <u class="hl">happy</u>.<span class="k">뒤에 상태 → ‘~이다’ · 나는 행복하다</span></div>'+
-    '<div class="ex">The cat is <u class="hl">under the table</u>.<span class="k">뒤에 장소 → ‘~있다’ · 탁자 아래에 있다</span></div>'+
-  '</div>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>자주 틀리는 세 가지</span>'+
-    '<div class="ex">I <u class="hl v">am go</u> to school. (✕)<span class="k">be동사와 일반동사를 나란히 쓰지 않습니다 → I go</span></div>'+
-    '<div class="ex">He can <u class="hl v">swims</u>. (✕)<span class="k">조동사 뒤에는 -s를 붙이지 않습니다 → can swim</span></div>'+
-    '<div class="ex">She <u class="hl v">isn’t like</u> carrots. (✕)<span class="k">일반동사의 부정은 doesn’t → doesn’t like</span></div>'+
-  '</div>'+
-  '<div class="tip"><span class="h">마지막 한마디</span>문장을 만나면 <b>동사부터 찾으세요.</b> 그리고 ‘~이다·~있다’인지, 행동인지, 돕는 말인지 하나만 구별하면 됩니다. 여기까지 오면 8품사 다음 어법의 문이 열립니다.</div>';
+  '<div class="tip"><span class="h">마지막 한마디</span>문장을 만나면 <b>동사부터 찾으세요.</b> be동사인지, 일반동사인지, 조동사가 붙었는지 — 이 하나만 가리면 다음 어법의 문이 열립니다.</div>';
 }
 
 var LVCHEER = {
-  1:"동사 세 가족을 우리말로 구별할 수 있게 되었어요. 2단계에서는 영어 단어로 만나 봅니다.",
-  2:"be동사 다섯 개, 조동사 다섯 개. 이제 문장을 보면 동사가 먼저 눈에 들어올 거예요.",
-  3:"can·will·must가 옷을 갈아입어도 알아보는군요. 마지막 한 단계 남았습니다.",
-  4:"동사가 무엇인지 끝까지 해냈습니다. 이제 어떤 문장을 만나도 동사부터 찾을 수 있어요."
+  1:"동사 두 가족을 우리말로 가릴 수 있게 되었어요. 2단계에서는 쉬운 영어로 만나 봅니다.",
+  2:"am·is·are와 쉬운 일반동사까지 익혔어요. 이제 문장을 보면 동사가 먼저 눈에 들어올 거예요.",
+  3:"-s 붙이기와 아니라고 말하기, 지난 일까지 해냈습니다. 마지막 한 단계 남았습니다.",
+  4:"조동사까지 끝냈습니다. 이제 어떤 문장을 만나도 동사부터 찾을 수 있어요."
 };
 
 function renderLearn(){
