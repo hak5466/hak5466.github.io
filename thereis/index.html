@@ -476,20 +476,20 @@ var L1 = [
    exp:"<b>정해진 것</b>이 어디 있는지 말할 때는 be동사를 씁니다. 처음 알려 줄 때는 There is a cat on the sofa."},
 
   {type:"n", tag:"한글로 이해", q:"There is 뒤에 보통 오지 <b>않는</b> 말은?",
-   opts:["the book (정해진 것)","a book (처음 말하는 것)","some water","two cats","a big tree"], a:0,
+   opts:["the book (정해진 것)","a book (처음 말하는 것)","some water","a cat","a big tree"], a:0,
    exp:"There is는 <b>처음 알려 주는 것</b>에 씁니다. 정해진 것은 The book is on the desk.처럼 말합니다."},
 
   {type:"n", tag:"한글로 이해", q:"‘~가 있었다’처럼 지난 일을 말할 때는?",
    opts:["There was · There were","There is · There are","There does","There has","There will"], a:0,
    exp:"지난 일은 <b>There was</b>(하나) · <b>There were</b>(여럿)입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘~가 없다’처럼 아니라고 말할 때 바른 것은?",
-   opts:["There is not(isn't)","There don't","There not is","There doesn't","Not there is"], a:0,
-   exp:"be동사 문장처럼 <b>be동사 뒤에 not</b>을 씁니다. There isn't a chair here."},
+  {type:"n", tag:"한글로 이해", q:"‘~가 없다’처럼 아니라고 말할 때 바른 것을 모두 고르세요. (여러 개)",
+   multi:true, opts:["There is not(isn't)","There are not(aren't)","There don't","There doesn't","Not there is"], ans:[0,1],
+   exp:"be동사 문장처럼 <b>be동사 뒤에 not</b>을 씁니다. 하나면 There <b>isn't</b> a chair, 여럿이면 There <b>aren't</b> any chairs."},
 
-  {type:"n", tag:"한글로 이해", q:"‘~가 있니?’처럼 물어볼 때 바른 것은?",
-   opts:["Is there ~ ?","There is ~ ?","Does there ~ ?","Do there ~ ?","Is it there ~ ?"], a:0,
-   exp:"be동사를 앞으로 보냅니다. <b>Is there</b> a bank near here?"},
+  {type:"n", tag:"한글로 이해", q:"‘~가 있니?’처럼 물어볼 때 바른 것을 모두 고르세요. (여러 개)",
+   multi:true, opts:["Is there ~ ?","Are there ~ ?","Does there ~ ?","Do there ~ ?","There is ~ ?"], ans:[0,1],
+   exp:"be동사를 앞으로 보냅니다. 하나면 <b>Is there</b> a bank ~?, 여럿이면 <b>Are there</b> any banks ~?"},
 
   {type:"n", tag:"한글로 이해", q:"‘Is there ~ ?’에 답할 때 바른 것은?",
    opts:["Yes, there is. / No, there isn't.","Yes, it is. / No, it isn't.","Yes, I do. / No, I don't.","Yes, there does.","Yes, it has."], a:0,
@@ -499,9 +499,9 @@ var L1 = [
    opts:["곳을 나타내는 부사 there","뜻 없이 자리만 채우는 there","대명사 there","접속사 there","감탄사 there"], a:0,
    exp:"‘거기에 · 저기에’로 해석되면 <b>부사</b> there입니다. Look over there!"},
 
-  {type:"n", tag:"한글로 이해", q:"두 there의 차이를 바르게 말한 것은?",
-   opts:["해석되면 부사, 해석되지 않으면 ‘있다’의 There","둘은 같다","부사 there는 문장 앞에만 온다","‘있다’의 There는 해석한다","부사 there는 뜻이 없다"], a:0,
-   exp:"There is a book.(해석 안 함) / I go there.(거기에)"},
+  {type:"n", tag:"한글로 이해", q:"두 there를 바르게 가른 것은?",
+   opts:["‘~가 있다’로 읽히면 There is·are · ‘저기에’로 읽히면 부사 there","둘 다 ‘저기에’로 읽는다","둘 다 ‘~가 있다’로 읽는다","there는 늘 문장 맨 앞에만 온다","둘은 같은 말이라 아무렇게나 써도 된다"], a:0,
+   exp:"There is a book on the desk. → <b>책상 위에 책이 있다</b> · I go <b>there</b>. → <b>나는 저기에 간다</b>"},
 
   {type:"n", tag:"한글로 이해", multi:true, q:"‘~가 있다’를 There is · are로 말하는 우리말을 모두 고르세요. (여러 개)",
    opts:["책상 위에 연필이 있다.","공원에 아이들이 많이 있다.","냉장고에 우유가 조금 있다.","나는 연필이 있다.","그 연필은 책상 위에 있다."], ans:[0,1,2],
