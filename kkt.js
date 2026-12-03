@@ -150,8 +150,10 @@
     "pastuse": familyA("be동사 · 일반동사 과거"),
     "thingto": familyA("to부정사 형용사적 용법 · -thing 꾸미기"),
     "whto": familyA("의문사 + to부정사"),
+    "form15": familyA("1~5형식 Level Up"),
     "sense": familyA("감각동사 GAME"),
     "itsub": familyA("비인칭주어 GAME"),
+    "progressive": familyA("진행형 Level Up"),
     "perfect": familyA("현재완료 GAME"),
     "fakesub": familyA("가주어 진주어 Level Up"),
 

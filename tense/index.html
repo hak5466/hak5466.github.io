@@ -332,7 +332,7 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">04-01 · 시제 Level Up · 초등</span></h1>
-    <p class="sub">현재 · 과거 · 미래 · 진행 · 현재완료 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 함정으로 개념 굳히기, 3단계 초등 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
+    <p class="sub">현재 · 과거 · 미래 세 때만 · 진행형은 04-02에서 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 모양 만들기와 함정, 3단계 초등 학교 시험형, 4단계에서 be going to와 현재형이 미래를 대신하는 자리까지 아울러 마무리합니다</p>
   </header>
 
   <div class="rail" id="rail" aria-hidden="true">
@@ -436,884 +436,811 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 <script>
 "use strict";
 
-/* ---------- LEVEL 1 : 한글로 이해 24 + 쉬운 영어 16 ----------
-   때(시제)를 한글로 먼저 잡기 — 현재 · 과거 · 미래 · 진행 · 현재완료 */
+/* ===================== 문제 은행 ===================== */
+
+/* ---------- LEVEL 1 : 때를 한글로 잡기 (현재·과거·미래) ---------- */
 var L1 = [
-  {type:"n", tag:"한글로 이해", q:"‘시제’는 무엇을 나타내는 말일까요?",
-   opts:["일이 일어난 때","사람의 수","문장의 길이","말하는 사람","일이 일어난 곳"], a:0,
-   exp:"시제는 일이 <b>언제</b> 일어났는지를 나타냅니다. 때에 따라 동사의 모양이 바뀝니다."},
+  {type:"n", tag:"한글로 이해", q:"‘때’를 나타내는 말을 셋으로 나누면?",
+   opts:["지금 · 지난 일 · 앞으로 할 일","아침 · 점심 · 저녁","봄 · 여름 · 가을","하나 · 둘 · 셋","나 · 너 · 우리"], a:0,
+   exp:"영어의 때는 크게 <b>현재 · 과거 · 미래</b> 셋입니다. 이 셋만 또렷하면 됩니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 날마다 아침을 먹는다.", q:"이처럼 늘 하는 일은 어떤 때일까요?",
-   opts:["현재","과거","미래","진행","현재완료"], a:0,
-   exp:"날마다·늘·보통 하는 일은 <b>현재</b>입니다."},
+  {type:"n", tag:"한글로 이해", q:"‘나는 밥을 먹는다’는 어느 때일까요?",
+   opts:["현재","과거","미래","아무 때도 아니다","모두"], a:0,
+   exp:"날마다 하는 일, 늘 그런 일은 <b>현재</b>로 말합니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 어제 아침을 먹었다.", q:"이미 끝난 일은 어떤 때일까요?",
-   opts:["과거","현재","미래","진행","현재완료"], a:0,
-   exp:"이미 끝나 버린 일은 <b>과거</b>입니다."},
+  {type:"n", tag:"한글로 이해", q:"‘나는 밥을 먹었다’는 어느 때일까요?",
+   opts:["과거","현재","미래","아무 때도 아니다","모두"], a:0,
+   exp:"이미 끝난 일은 <b>과거</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 내일 아침을 먹을 것이다.", q:"아직 오지 않은 일은 어떤 때일까요?",
-   opts:["미래","현재","과거","진행","현재완료"], a:0,
-   exp:"앞으로 올 일은 <b>미래</b>입니다."},
+  {type:"n", tag:"한글로 이해", q:"‘나는 밥을 먹을 것이다’는 어느 때일까요?",
+   opts:["미래","현재","과거","아무 때도 아니다","모두"], a:0,
+   exp:"아직 하지 않은 일, 앞으로 할 일은 <b>미래</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", sent:"나는 지금 아침을 먹고 있다.", q:"하고 있는 중일 때는 무엇이라고 할까요?",
-   opts:["진행","현재","과거","미래","현재완료"], a:0,
-   exp:"‘~하고 있다 · ~하는 중이다’이면 <b>진행</b>입니다."},
+  {type:"n", tag:"한글로 이해", q:"때가 바뀌면 문장에서 무엇이 바뀔까요?",
+   opts:["동사의 모양","주어의 이름","목적어의 수","문장의 길이","물음표"], a:0,
+   exp:"<b>동사</b>가 때를 알려 줍니다. 먹는다 · 먹었다 · 먹을 것이다"},
 
-  {type:"n", tag:"한글로 이해", q:"현재와 진행의 차이를 가장 잘 나눈 것은?",
-   opts:["현재는 처음부터 끝까지 늘, 진행은 지금 그 중간만","둘은 뜻이 똑같다","현재는 지난 일, 진행은 올 일","진행은 늘 하는 일을 말한다","현재는 딱 한 번만 하는 일이다"], a:0,
-   exp:"현재는 <b>선 전체</b>, 진행은 그 선의 <b>중간 한 토막</b>입니다. ‘나는 밥을 먹는다’와 ‘나는 밥을 먹고 있다’의 차이입니다."},
+  {type:"n", tag:"한글로 이해", q:"‘어제’와 어울리는 때는?",
+   opts:["과거","현재","미래","모두","없다"], a:0,
+   exp:"어제 · 지난주 · 그때는 모두 <b>과거</b>와 짝입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>현재</b>로 말하기 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 날마다 학교에 간다.","해는 동쪽에서 뜬다.","나는 지금 밥을 먹는 중이다.","나는 어제 늦게 잤다.","나는 내일 떠날 것이다."], ans:[0,1],
-   exp:"늘 하는 일과 언제나 그런 일은 현재로 말합니다."},
+  {type:"n", tag:"한글로 이해", q:"‘내일’과 어울리는 때는?",
+   opts:["미래","현재","과거","모두","없다"], a:0,
+   exp:"내일 · 다음 주 · 나중에는 <b>미래</b>와 짝입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>진행</b>으로 말하기 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["지금 비가 오고 있다.","동생이 자고 있다.","나는 날마다 운동한다.","나는 지난주에 아팠다.","나는 다음 달에 갈 것이다."], ans:[0,1],
-   exp:"말하는 바로 그때 하고 있는 중이면 진행입니다."},
+  {type:"n", tag:"한글로 이해", q:"‘날마다’와 어울리는 때는?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"날마다 · 늘 · 보통은 <b>현재</b>와 짝입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"진행을 나타내는 모양으로 알맞은 것은?",
-   opts:["be동사 + 동사ing","do + 동사원형","have + 과거분사[동사+ed / 형용사 역할]","will + 동사ing","be동사 + 동사원형"], a:0,
-   exp:"<b>be동사 + 동사ing</b>입니다. I am eating."},
+  {type:"n", tag:"한글로 이해", q:"‘해는 동쪽에서 뜬다’는 어느 때로 말할까요?",
+   opts:["현재","과거","미래","때가 없다","모두"], a:0,
+   exp:"언제나 그런 일(변하지 않는 사실)은 <b>현재</b>로 말합니다."},
 
-  {type:"n", tag:"한글로 이해", q:"지난 일을 말할 때 동사는 어떻게 될까요?",
-   opts:["과거형으로 바뀐다","모양이 바뀌지 않는다","ing를 붙인다","앞에 will을 붙인다","뒤에 s를 붙인다"], a:0,
-   exp:"eat → ate처럼 <b>과거형</b>으로 바뀝니다."},
+  {type:"n", tag:"한글로 이해", multi:true, q:"<b>과거</b>인 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 어제 영화를 봤다.","우리는 지난주에 만났다.","그는 작년에 이사했다.","나는 내일 간다.","나는 날마다 걷는다."], ans:[0,1,2],
+   exp:"끝난 일이면 과거입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"앞으로 할 일은 어떻게 말할까요?",
-   opts:["will + 동사원형","동사 + ed","동사 + ing","have + 과거분사","did + 동사원형"], a:0,
-   exp:"<b>will + 동사원형</b>입니다. I will eat."},
+  {type:"n", tag:"한글로 이해", multi:true, q:"<b>미래</b>인 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 내일 갈 것이다.","우리는 다음 주에 만날 것이다.","그는 곧 올 것이다.","나는 어제 갔다.","나는 지금 간다."], ans:[0,1,2],
+   exp:"아직 하지 않은 일이면 미래입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘현재완료’는 어떤 때를 말할까요?",
-   opts:["과거에 일어난 일이 지금까지 이어지는 때","오직 지난 일만","오직 올 일만","지금 하고 있는 중","늘 되풀이하는 일"], a:0,
-   exp:"현재완료는 <b>과거 + 현재</b>입니다. 일은 지난 때에 있었지만 눈은 <b>지금</b>을 봅니다."},
+  {type:"n", tag:"한글로 이해", q:"때를 알려 주는 말이 없어도 때를 알 수 있을까요?",
+   opts:["알 수 있다 · 동사의 모양을 보면 된다","알 수 없다","주어를 보면 된다","목적어를 보면 된다","물음표를 보면 된다"], a:0,
+   exp:"‘먹었다’만 보아도 지난 일임을 압니다. <b>동사가 때를 담고 있습니다.</b>"},
 
-  {type:"n", tag:"한글로 이해", q:"현재완료를 만드는 모양은?",
-   opts:["have(has) + 과거분사[동사+ed / 형용사 역할]","be동사 + 동사ing","will + 동사원형","did + 동사원형","do + 동사ing"], a:0,
-   exp:"<b>have(has) + 과거분사</b>입니다. I have eaten."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"I eat breakfast.는 어느 때일까요?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"동사가 그대로이므로 현재입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘나는 그 책을 잃어버렸다(그래서 지금도 없다)’처럼 <b>지금과 이어지는</b> 때는?",
-   opts:["현재완료","과거","미래","진행","현재"], a:0,
-   exp:"지금과 이어지면 현재완료입니다. ‘어제 잃어버렸다’처럼 지난 때를 못 박으면 과거로 씁니다."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"I ate breakfast.는 어느 때일까요?",
+   opts:["과거","현재","미래","모두","없다"], a:0,
+   exp:"ate는 eat의 과거형입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>현재완료</b>로 말하기 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 3년째 이 학교에 다니고 있다.","나는 그 영화를 본 적이 있다.","나는 어제 그 영화를 봤다.","나는 내일 그 영화를 볼 것이다.","나는 지금 영화를 보는 중이다."], ans:[0,1],
-   exp:"‘~째 · ~해 본 적이 있다’처럼 지금까지 이어지면 현재완료입니다."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"I will eat breakfast.는 어느 때일까요?",
+   opts:["미래","현재","과거","모두","없다"], a:0,
+   exp:"will이 붙으면 앞으로 할 일입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘어제 · 지난주 · 그때’와 어울리는 때는?",
-   opts:["과거","현재","미래","진행","현재완료"], a:0,
-   exp:"지난 때를 못 박는 말은 <b>과거</b>와 어울립니다."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"play의 과거형은?",
+   opts:["played","playd","plaied","plays","playing"], a:0,
+   exp:"대부분은 <b>-ed</b>를 붙입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"앞으로 올 일을 말한 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 내일 도서관에 갈 것이다.","우리는 다음 주에 시험을 볼 것이다.","나는 어제 도서관에 갔다.","나는 지금 책을 읽는 중이다.","나는 날마다 책을 읽는다."], ans:[0,1],
-   exp:"내일·다음 주처럼 아직 오지 않은 때는 미래입니다."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"go의 과거형은?",
+   opts:["went","goed","gone을 과거형으로 쓰지는 않는다","goes","going"], a:0,
+   exp:"go → <b>went</b>. 모양이 통째로 바뀌는 동사입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘지금 · 바로 이 순간’과 가장 잘 어울리는 것은?",
-   opts:["현재진행","과거","미래","현재완료","과거진행"], a:0,
-   exp:"바로 이 순간 하고 있는 중이면 <b>현재진행</b>입니다."},
+  {type:"a", tag:"쉬운 영어", eng:true, q:"‘나는 내일 갈 것이다’를 영어로 쓰면?",
+   opts:["I will go tomorrow.","I go tomorrow를 쓰면 미래의 뜻이 약하다","I went tomorrow.","I will going tomorrow.","I am go tomorrow."], a:0,
+   exp:"will + <b>동사원형</b>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"‘날마다 · 늘 · 보통’과 어울리는 때는?",
-   opts:["현재","진행","과거","미래","현재완료"], a:0,
-   exp:"되풀이해서 늘 하는 일은 <b>현재</b>로 말합니다."},
+  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>과거형</b>인 낱말을 모두 고르세요. (여러 개)",
+   opts:["ate","went","played","eat","will go"], ans:[0,1,2],
+   exp:"eat은 현재형, will go는 미래입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"이미 <b>끝난 지난 일</b>을 말한 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 지난 주말에 할머니 댁에 갔다.","작년에 눈이 많이 왔다.","나는 지금 숙제를 하는 중이다.","우리는 내일 소풍을 간다.","나는 날마다 걷는다."], ans:[0,1],
-   exp:"지난 주말·작년은 이미 끝난 때입니다."},
-
-  {type:"n", tag:"한글로 이해", q:"현재완료와 과거의 가장 큰 차이는?",
-   opts:["현재완료는 지금과 이어지고, 과거는 지금과 끊겨 있다","현재완료가 더 오래된 일이다","과거가 더 가까운 일이다","뜻이 같다","현재완료는 앞으로 올 일을 말한다"], a:0,
-   exp:"과거는 <b>지난 때에 딱 멈추고</b>, 현재완료는 <b>지금까지 끌고 옵니다.</b>"},
-
-  {type:"n", tag:"한글로 이해", sent:"내가 전화했을 때 동생은 자고 있었다.", q:"동생의 때를 나타내는 말로 알맞은 것은?",
-   opts:["과거진행","현재진행","현재완료","미래","현재"], a:0,
-   exp:"지난 어느 때에 하고 있던 중이면 <b>과거진행</b>입니다."},
-
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>지금 이 순간</b>을 말한 문장을 모두 고르세요. (여러 개)",
-   opts:["엄마가 요리하고 계신다.","새가 날고 있다.","나는 주마다 수영을 배운다.","나는 어제 수영했다.","나는 내년에 배울 것이다."], ans:[0,1],
-   exp:"‘~하고 계신다 · ~하고 있다’는 지금 하는 중입니다."},
-
-  {type:"n", tag:"한글로 이해", hard:true, q:"다음 설명 가운데 <b>옳지 않은</b> 것은?",
-   opts:["현재완료는 어제·작년처럼 지난 때를 못 박는 말과 함께 쓴다.","현재는 늘 되풀이하는 일을 말한다.","진행은 하고 있는 중을 말한다.","과거는 이미 끝난 일을 말한다.","미래는 아직 오지 않은 일을 말한다."], a:0,
-   exp:"현재완료는 <b>어제 · 작년 · ~전에</b>처럼 지난 때를 못 박는 말과 함께 쓰지 않습니다."},
-
-  {type:"a", tag:"쉬운 영어", sent:"I ___ breakfast every day.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["eat","ate","will eat","am eating","have eaten"], a:0, eng:true,
-   ko:"나는 날마다 아침을 먹는다.",
-   exp:"every day(날마다)는 늘 하는 일 → 현재 <b>eat</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"I ___ breakfast yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["ate","eat","will eat","am eating","eaten"], a:0, eng:true,
-   ko:"나는 어제 아침을 먹었다.",
-   exp:"yesterday(어제) → 과거 <b>ate</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"I ___ breakfast tomorrow.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["will eat","ate","eats","am eating","eaten"], a:0, eng:true,
-   ko:"나는 내일 아침을 먹을 것이다.",
-   exp:"tomorrow(내일) → 미래 <b>will eat</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"Look! She ___ now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is running","runs","ran","will run","run"], a:0, eng:true,
-   ko:"봐! 그녀가 지금 달리고 있어.",
-   exp:"now(지금 하는 중) → <b>is running</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"He ___ to school every morning.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["goes","is going","went","will go","go"], a:0, eng:true,
-   ko:"그는 아침마다 학교에 간다.",
-   exp:"every morning → 현재. He는 하나라서 <b>goes</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"They ___ soccer now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["are playing","play","played","will play","plays"], a:0, eng:true,
-   ko:"그들은 지금 축구를 하고 있다.",
-   exp:"지금 하는 중 → <b>are playing</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"It ___ now. Take your umbrella.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is raining","rains","rained","will rain","rain"], a:0, eng:true,
-   ko:"지금 비가 오고 있어. 우산을 가져가.",
-   exp:"지금 오는 중 → <b>is raining</b>"},
-
-  {type:"a", tag:"쉬운 영어", multi:true, q:"‘지금 하고 있는 중’을 말한 문장을 모두 고르세요. (여러 개)",
-   opts:["I am reading a book.","She is sleeping.","I read a book every night.","I read a book last night.","I will read a book."], ans:[0,1],
-   exp:"be동사 + 동사ing가 ‘하고 있는 중’입니다."},
-
-  {type:"a", tag:"쉬운 영어", multi:true, q:"‘늘 하는 일’을 말한 문장을 모두 고르세요. (여러 개)",
-   opts:["I walk to school.","We study English every day.","I am walking now.","I walked yesterday.","I will walk tomorrow."], ans:[0,1],
-   exp:"늘 하는 일은 현재형 그대로 씁니다."},
-
-  {type:"a", tag:"쉬운 영어", word:"run", q:"run의 진행형 모양으로 알맞은 것은?",
-   opts:["running","runing","runned","runs","ran"], a:0,
-   exp:"짧은 모음 뒤의 끝 자음은 한 번 더 씁니다. run → <b>running</b>"},
-
-  {type:"a", tag:"쉬운 영어", word:"study", q:"study의 지난 일(과거) 모양은?",
-   opts:["studied","studyed","studing","studies","study"], a:0,
-   exp:"자음 + y로 끝나면 y를 i로 바꾸고 ed. study → <b>studied</b>"},
-
-  {type:"a", tag:"쉬운 영어", word:"go", q:"go의 지난 일(과거) 모양은?",
-   opts:["went","goed","gone","going","goes"], a:0,
-   exp:"go는 모양이 아주 바뀝니다. go → <b>went</b>"},
-
-  {type:"a", tag:"쉬운 영어", sent:"I ___ finished my homework.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have","am","will","did","was"], a:0, eng:true,
-   ko:"나는 숙제를 다 끝냈다.",
-   exp:"현재완료는 <b>have(has) + 과거분사[동사+ed / 형용사 역할]</b>입니다."},
-
-  {type:"a", tag:"쉬운 영어", multi:true, q:"현재완료(have·has + 과거분사)로 <b>바르게</b> 쓴 문장을 모두 고르세요. (여러 개)",
-   opts:["I have seen it.","She has eaten lunch.","I have see it.","She have eaten lunch.","I am seen it."], ans:[0,1],
-   exp:"She는 하나라서 has, 뒤에는 과거분사가 옵니다."},
-
-  {type:"a", tag:"쉬운 영어", sent:"We ___ here since 2020.", q:"‘2020년부터 지금까지’ — 빈칸에 알맞은 것은?",
-   opts:["have lived","live","lived","will live","are living"], a:0, eng:true,
-   ko:"우리는 2020년부터 여기에 살고 있다.",
-   exp:"지난 때부터 지금까지 이어지면 현재완료 <b>have lived</b>"},
-
-  {type:"a", tag:"쉬운 영어", hard:true, q:"때를 나타내는 말과 동사가 <b>맞지 않는</b> 문장은?",
-   opts:["I have eaten lunch yesterday.","I ate lunch yesterday.","I eat lunch every day.","I am eating lunch now.","I will eat lunch soon."], a:0,
-   exp:"yesterday는 지난 때를 못 박는 말이라 현재완료와 함께 쓰지 않습니다. → I ate lunch yesterday."}
+  {type:"a", tag:"쉬운 영어", q:"때를 가릴 때 가장 먼저 볼 것은?",
+   opts:["동사의 모양","주어","목적어","문장의 길이","낱말의 수"], a:0,
+   exp:"동사가 때를 알려 줍니다."}
 ];
 
-/* ---------- LEVEL 2 : 때 가리기 14 · 함정 가리기 12 · 모양 만들기 14 ----------
-   초등도 풀 수 있는 쉬운 낱말로, 함정을 눈에 띄게 */
+/* ---------- LEVEL 1 늘린 문제 ---------- */
+var X1 = [
+  {type:"n", tag:"한글로 이해", q:"‘나는 작년에 그 책을 읽었다’에서 때를 알려 주는 말은?",
+   opts:["작년에","나는","그 책을","읽","다"], a:0,
+   exp:"‘작년에’가 지난 일임을 알려 줍니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘우리는 다음 달에 이사할 것이다’는 어느 때일까요?",
+   opts:["미래","현재","과거","모두","없다"], a:0,
+   exp:"다음 달이므로 미래입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘동생은 아침마다 운동한다’는 어느 때일까요?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"날마다 되풀이하는 일은 현재로 말합니다."},
+
+  {type:"n", tag:"한글로 이해", q:"같은 문장을 세 때로 바르게 옮긴 것은?",
+   opts:["간다 · 갔다 · 갈 것이다","간다 · 가고 · 가며","가다 · 가기 · 감","갈까 · 가자 · 가라","가요 · 가네 · 가지"], a:0,
+   exp:"현재 · 과거 · 미래 차례입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘물은 100도에서 끓는다’를 과거로 말하면 어색한 까닭은?",
+   opts:["언제나 변하지 않는 사실이라서","문장이 짧아서","주어가 물이라서","숫자가 있어서","묻는 말이라서"], a:0,
+   exp:"늘 그런 사실은 <b>현재</b>로 말합니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘나는 지금 학교에 있다’는 어느 때일까요?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"지금의 상태이므로 현재입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘그는 어릴 때 수영을 배웠다’는 어느 때일까요?",
+   opts:["과거","현재","미래","모두","없다"], a:0,
+   exp:"어릴 때 있었던 일이므로 과거입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"때를 나타내는 말과 동사의 모양이 맞지 <b>않는</b> 것은?",
+   opts:["나는 어제 간다.","나는 어제 갔다.","나는 내일 갈 것이다.","나는 날마다 간다.","나는 지금 간다."], a:0,
+   exp:"‘어제’와 ‘간다’는 서로 맞지 않습니다."},
+
+  {type:"n", tag:"한글로 이해", multi:true, q:"<b>현재</b>인 문장을 모두 고르세요. (여러 개)",
+   opts:["나는 날마다 책을 읽는다.","그는 학생이다.","해는 동쪽에서 뜬다.","나는 어제 읽었다.","나는 내일 읽을 것이다."], ans:[0,1,2],
+   exp:"늘 그런 일과 지금의 상태는 현재입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘~할 것이다’ 말고 앞으로의 일을 말하는 또 다른 말은?",
+   opts:["~하려고 한다","~했다","~하고 있다","~하지 않는다","~해야 한다"], a:0,
+   exp:"‘~하려고 한다’도 앞으로의 일입니다. 영어로는 <b>be going to</b>입니다."},
+
+  {type:"n", tag:"한글로 이해", q:"때가 셋뿐이라는 말의 뜻은?",
+   opts:["어느 문장이든 현재·과거·미래 가운데 하나에 든다","문장이 세 개뿐이다","동사가 셋뿐이다","주어가 셋뿐이다","낱말이 셋뿐이다"], a:0,
+   exp:"어떤 문장이든 <b>언제의 일인지</b>를 먼저 가리면 됩니다."},
+
+  {type:"n", tag:"한글로 이해", q:"‘나는 어제 바빴다’에서 때를 담고 있는 말은?",
+   opts:["바빴다","나는","어제만","는","없다"], a:0,
+   exp:"‘바빴다’의 모양이 지난 일임을 알려 줍니다. ‘어제’는 거들 뿐입니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"study의 과거형은?",
+   opts:["studied","studyed","studed","studies","studying"], a:0,
+   exp:"자음 + y로 끝나면 y를 i로 바꾸고 -ed를 붙입니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"eat의 과거형은?",
+   opts:["ate","eated","eats","eaten을 과거형으로 쓰지는 않는다","eating"], a:0,
+   exp:"eat → ate"},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"am·is의 과거형은?",
+   opts:["was","were","be","been","is"], a:0,
+   exp:"am·is → <b>was</b>, are → <b>were</b>입니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"‘우리는 어제 공원에 있었다’를 영어로 쓰면?",
+   opts:["We were in the park yesterday.","We was in the park yesterday.","We are in the park yesterday.","We will be in the park yesterday.","We be in the park yesterday."], a:0,
+   exp:"주어가 여럿이고 지난 일이므로 were입니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"will 뒤에는 어떤 모양이 올까요?",
+   opts:["동사원형","-ed가 붙은 동사","-s가 붙은 동사","-ing가 붙은 동사","to + 동사"], a:0,
+   exp:"will + <b>동사원형</b>입니다. will goes (✕)"},
+
+  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["I played soccer yesterday.","She will come tomorrow.","He studies every day.","I will played soccer.","She comes yesterday."], ans:[0,1,2],
+   exp:"때를 알려 주는 말과 동사의 모양이 맞아야 합니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"‘그는 날마다 축구를 한다’를 영어로 쓰면?",
+   opts:["He plays soccer every day.","He played soccer every day.","He will play soccer every day를 쓰면 날마다라는 뜻과 어긋난다","He play soccer every day.","He is play soccer every day."], a:0,
+   exp:"날마다 하는 일은 현재형, 주어가 한 사람이므로 -s를 붙입니다."},
+
+  {type:"a", tag:"쉬운 영어", eng:true, q:"다음 중 때가 <b>다른</b> 하나는?",
+   opts:["I will meet her.","I met her.","I saw her.","I called her.","I helped her."], a:0,
+   exp:"첫 문장만 미래이고 나머지는 모두 과거입니다."}
+];
+
+/* ---------- LEVEL 2 : 모양 만들기와 함정 ---------- */
 var L2 = [
-  {type:"n", tag:"때 가리기", sent:"I ___ TV now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["am watching","watch","watched","will watch","watching"], a:0, eng:true,
-   ko:"나는 지금 TV를 보고 있다.",
-   exp:"now → 지금 하는 중 <b>am watching</b>"},
+  {type:"n", tag:"때 가리기", eng:true, q:"I visit my grandma every Sunday.는 어느 때일까요?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"every Sunday → 되풀이하는 일 → 현재"},
 
-  {type:"n", tag:"때 가리기", sent:"Every Sunday I ___ my room.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["clean","am cleaning","cleaned","will clean","cleaning"], a:0, eng:true,
-   ko:"일요일마다 나는 내 방을 청소한다.",
-   exp:"Every Sunday → 늘 하는 일 <b>clean</b>"},
+  {type:"n", tag:"때 가리기", eng:true, q:"She watched a movie last night.는 어느 때일까요?",
+   opts:["과거","현재","미래","모두","없다"], a:0,
+   exp:"last night → 과거"},
 
-  {type:"n", tag:"때 가리기", sent:"Look! The baby ___.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is crying","cries","cried","will cry","cry"], a:0, eng:true,
-   ko:"봐! 아기가 울고 있어.",
-   exp:"Look!은 지금 보라는 말 → 진행 <b>is crying</b>"},
+  {type:"n", tag:"때 가리기", eng:true, q:"We will meet next week.는 어느 때일까요?",
+   opts:["미래","현재","과거","모두","없다"], a:0,
+   exp:"next week → 미래"},
 
-  {type:"n", tag:"때 가리기", sent:"The sun ___ in the east.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["rises","is rising","rose","will rise","rising"], a:0, eng:true,
-   ko:"해는 동쪽에서 뜬다.",
-   exp:"늘 변하지 않는 일은 진행이 아니라 <b>현재</b>로 씁니다."},
+  {type:"n", tag:"때 가리기", eng:true, q:"때를 알려 주는 말과 때가 바르게 짝지어진 것은?",
+   opts:["ago — 과거","ago — 미래","tomorrow — 과거","yesterday — 미래","next year — 과거"], a:0,
+   exp:"two days ago처럼 ago는 과거입니다."},
 
-  {type:"n", tag:"때 가리기", multi:true, q:"때가 <b>과거</b>인 문장을 모두 고르세요. (여러 개)",
-   opts:["I saw a movie last night.","We went to the zoo yesterday.","I see a movie every week.","I am seeing a movie now.","I will see a movie."], ans:[0,1],
-   exp:"last night · yesterday는 지난 때입니다."},
+  {type:"n", tag:"때 가리기", multi:true, eng:true, q:"<b>과거</b>와 어울리는 말을 모두 고르세요. (여러 개)",
+   opts:["yesterday","last week","two days ago","tomorrow","next month"], ans:[0,1,2],
+   exp:"tomorrow와 next month는 미래와 짝입니다."},
 
-  {type:"n", tag:"때 가리기", sent:"I ___ my homework two hours ago.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["did","do","am doing","will do","have done"], a:0, eng:true,
-   ko:"나는 두 시간 전에 숙제를 했다.",
-   exp:"~ago(~전에)는 지난 때를 못 박습니다 → 과거 <b>did</b>"},
+  {type:"n", tag:"때 가리기", multi:true, eng:true, q:"<b>현재</b>와 어울리는 말을 모두 고르세요. (여러 개)",
+   opts:["every day","usually","always","last night","in 2020"], ans:[0,1,2],
+   exp:"되풀이하는 일은 현재로 말합니다."},
 
-  {type:"n", tag:"때 가리기", sent:"She ___ to Busan next week.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["will go","went","has gone","goed","going"], a:0, eng:true,
-   ko:"그녀는 다음 주에 부산에 갈 것이다.",
-   exp:"next week → 미래 <b>will go</b>"},
+  {type:"n", tag:"때 가리기", eng:true, q:"He goes to school by bus.의 때는?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"늘 그렇게 다니는 일이므로 현재입니다."},
 
-  {type:"n", tag:"때 가리기", multi:true, q:"지금 하고 있는 중이 <b>아닌</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["I get up at seven.","She likes music.","I am doing my homework.","They are singing.","He is running."], ans:[0,1],
-   exp:"현재형은 늘 그런 일이지 지금 하는 중은 아닙니다."},
+  {type:"a", tag:"모양 만들기", eng:true, q:"want의 과거형은?",
+   opts:["wanted","wantd","wantted","wants","wanting"], a:0,
+   exp:"그냥 -ed를 붙입니다."},
 
-  {type:"n", tag:"때 가리기", sent:"I ___ TV when you called.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was watching","watch","am watching","will watch","have watched"], a:0, eng:true,
-   ko:"네가 전화했을 때 나는 TV를 보고 있었다.",
-   exp:"지난 어느 때에 하고 있던 중 → 과거진행 <b>was watching</b>"},
+  {type:"a", tag:"모양 만들기", eng:true, q:"stop의 과거형은?",
+   opts:["stopped","stoped","stopt","stops","stopping"], a:0,
+   exp:"짧은 모음 + 자음 하나로 끝나면 자음을 겹쳐 쓰고 -ed를 붙입니다."},
 
-  {type:"n", tag:"때 가리기", q:"<b>현재진행</b>과 가장 잘 어울리는 말은?",
-   opts:["now · right now","every day","yesterday","last week","tomorrow"], a:0,
-   exp:"지금을 가리키는 말이 있으면 진행형입니다."},
+  {type:"a", tag:"모양 만들기", eng:true, q:"like의 과거형은?",
+   opts:["liked","likeed","likd","likes","liking"], a:0,
+   exp:"e로 끝나면 <b>-d</b>만 붙입니다."},
 
-  {type:"n", tag:"때 가리기", multi:true, q:"늘 그런 일이거나 마음을 나타내어 <b>진행형으로 쓰지 않는</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["Water boils at 100°C.","I know his name.","I am cooking now.","She is running.","They are playing."], ans:[0,1],
-   exp:"늘 변하지 않는 일과 know·like처럼 마음을 나타내는 말은 보통 진행형으로 쓰지 않습니다."},
+  {type:"a", tag:"모양 만들기", eng:true, q:"see의 과거형은?",
+   opts:["saw","seed","sees","seen을 과거형으로 쓰지는 않는다","seeing"], a:0,
+   exp:"see → saw"},
 
-  {type:"n", tag:"때 가리기", sent:"He ___ a letter now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is writing","writes","wrote","will write","write"], a:0, eng:true,
-   ko:"그는 지금 편지를 쓰고 있다.",
-   exp:"now → 진행 <b>is writing</b>"},
+  {type:"a", tag:"모양 만들기", eng:true, q:"have의 과거형은?",
+   opts:["had","haved","has","having","haded"], a:0,
+   exp:"have → had"},
 
-  {type:"n", tag:"때 가리기", sent:"We ___ English last year.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["studied","study","are studying","will study","have studied"], a:0, eng:true,
-   ko:"우리는 작년에 영어를 공부했다.",
-   exp:"last year → 과거 <b>studied</b>"},
+  {type:"a", tag:"모양 만들기", multi:true, eng:true, q:"과거형이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["came","took","made","goed","eated"], ans:[0,1,2],
+   exp:"go → went, eat → ate입니다."},
 
-  {type:"n", tag:"때 가리기", hard:true, q:"때와 동사가 <b>알맞은</b> 문장은?",
-   opts:["I am liking pizza.","I like pizza.","I liking pizza.","I likes pizza now.","I am like pizza."], a:1,
-   exp:"like처럼 마음을 나타내는 말은 진행형으로 쓰지 않습니다."},
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["I will went there.","I will go there.","I went there.","I go there every day.","I am going there now."], a:0,
+   exp:"will 뒤에는 동사원형이 옵니다."},
 
-  {type:"a", tag:"함정 가리기", q:"함정! 문장에 <b>now</b>가 있으면 대개 어떤 모양일까요?",
-   opts:["be동사 + 동사ing","동사 + ed","will + 동사원형","have + 과거분사","동사원형만"], a:0,
-   exp:"now는 지금 하는 중을 가리킵니다 → 진행형"},
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["He play soccer every day.","He plays soccer every day.","He played soccer yesterday.","He will play soccer tomorrow.","He is a soccer player."], a:0,
+   exp:"주어가 한 사람이면 현재형에 <b>-s</b>를 붙입니다."},
 
-  {type:"a", tag:"함정 가리기", q:"함정! 문장에 <b>every day</b>가 있으면 대개 어떤 모양일까요?",
-   opts:["현재형(동사원형 · 동사+s)","be동사 + 동사ing","will + 동사원형","have + 과거분사","동사 + ed"], a:0,
-   exp:"날마다 되풀이하는 일이라 현재형입니다."},
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["She didn’t went home.","She didn’t go home.","She went home.","She goes home.","She will go home."], a:0,
+   exp:"didn’t 뒤에는 <b>동사원형</b>이 옵니다."},
 
-  {type:"a", tag:"함정 가리기", q:"함정! 문장에 <b>yesterday</b>가 있으면 대개 어떤 모양일까요?",
-   opts:["동사의 과거형","현재형","be동사 + 동사ing","will + 동사원형","have + 과거분사"], a:0,
-   exp:"지난 때를 못 박으므로 과거형입니다."},
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">I ___ to the museum last Sunday.</span>",
+   opts:["went","go","will go","goes","am going"], a:0,
+   exp:"last Sunday → 과거"},
 
-  {type:"a", tag:"함정 가리기", q:"함정! 문장에 <b>tomorrow</b>가 있으면 대개 어떤 모양일까요?",
-   opts:["will + 동사원형","동사의 과거형","have + 과거분사","be동사 + 동사ing만","동사 + ed"], a:0,
-   exp:"아직 오지 않은 때이므로 미래입니다."},
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">My father ___ coffee every morning.</span>",
+   opts:["drinks","drink","drank","will drink","is drink"], a:0,
+   exp:"every morning → 현재, 주어가 한 사람 → -s"},
 
-  {type:"a", tag:"함정 가리기", multi:true, q:"진행형을 <b>잘못</b> 만든 것을 모두 고르세요. (여러 개)",
-   opts:["He is runing.","She is swiming.","He is running.","She is swimming.","They are playing."], ans:[0,1],
-   exp:"run → running, swim → swimming처럼 끝 자음을 한 번 더 씁니다."},
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">We ___ a party next Friday.</span>",
+   opts:["will have","have를 쓰면 미래의 뜻이 약하다","had","has","will had"], a:0,
+   exp:"next Friday → 미래, will + 동사원형"},
 
-  {type:"a", tag:"함정 가리기", multi:true, q:"과거형을 <b>잘못</b> 만든 것을 모두 고르세요. (여러 개)",
-   opts:["I goed home.","She eated lunch.","I went home.","She ate lunch.","We played soccer."], ans:[0,1],
-   exp:"go → went, eat → ate. 모양이 아주 바뀌는 동사입니다."},
-
-  {type:"a", tag:"함정 가리기", sent:"___ you go to the park yesterday?", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["Did","Do","Are","Have","Will"], a:0, eng:true,
-   ko:"너 어제 공원에 갔니?",
-   exp:"지난 일을 물을 때는 <b>Did</b> + 동사원형"},
-
-  {type:"a", tag:"함정 가리기", sent:"___ you doing your homework?", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["Are","Do","Did","Have","Will"], a:0, eng:true,
-   ko:"너 숙제 하고 있니?",
-   exp:"진행형을 물을 때는 be동사를 앞으로 → <b>Are</b>"},
-
-  {type:"a", tag:"함정 가리기", sent:"I ___ go to school yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["didn't","don't","am not","haven't","won't"], a:0, eng:true,
-   ko:"나는 어제 학교에 가지 않았다.",
-   exp:"지난 일을 아니라고 할 때는 <b>didn't</b> + 동사원형"},
-
-  {type:"a", tag:"함정 가리기", multi:true, q:"진행형으로 쓸 수 없는데 <b>잘못</b> 쓴 문장을 모두 고르세요. (여러 개)",
-   opts:["I am having a car.","She is knowing me.","I am having lunch.","She is calling me.","They are watching TV."], ans:[0,1],
-   exp:"have가 ‘가지고 있다’일 때와 know는 진행형으로 쓰지 않습니다. have가 ‘먹다’일 때는 됩니다."},
-
-  {type:"a", tag:"함정 가리기", q:"두 문장의 뜻 차이로 알맞은 것은?<br><span class=\"eng\">I go to school. / I am going to school.</span>",
-   opts:["앞은 늘 다니는 일, 뒤는 지금 가는 중","두 문장의 뜻이 같다","앞은 지난 일, 뒤는 올 일","앞은 올 일, 뒤는 지난 일","둘 다 지난 일이다"], a:0,
-   exp:"현재는 <b>늘</b>, 진행은 <b>지금 그 중간</b>입니다."},
-
-  {type:"a", tag:"함정 가리기", hard:true, multi:true, q:"때를 나타내는 말과 동사가 <b>어울리는</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["I am reading now.","He went home an hour ago.","She is liking it now.","They will came tomorrow.","We plays soccer every day."], ans:[0,1],
-   exp:"will 뒤에는 동사원형(come), We 뒤에는 play입니다."},
-
-  {type:"v", tag:"모양 만들기", sent:"They ___ in the park now. (play)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["are playing","play","played","will play","plays"], a:0, eng:true,
-   ko:"그들은 지금 공원에서 놀고 있다.",
-   exp:"now → 진행 <b>are playing</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"She ___ a book every night. (read)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["reads","is reading","read","will read","reading"], a:0, eng:true,
-   ko:"그녀는 밤마다 책을 읽는다.",
-   exp:"every night → 현재. She는 하나라서 <b>reads</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"We ___ to the beach last summer. (go)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["went","go","are going","will go","gone"], a:0, eng:true,
-   ko:"우리는 지난여름에 바닷가에 갔다.",
-   exp:"last summer → 과거 <b>went</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"It ___ hot tomorrow. (be)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["will be","is","was","being","been"], a:0, eng:true,
-   ko:"내일은 더울 것이다.",
-   exp:"tomorrow → 미래. will 뒤에는 동사원형 <b>be</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"I ___ my bike now. (ride)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["am riding","ride","rode","will ride","rides"], a:0, eng:true,
-   ko:"나는 지금 자전거를 타고 있다.",
-   exp:"e로 끝나면 e를 빼고 ing. ride → <b>riding</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"He ___ TV last night. (watch)", q:"괄호 안의 말을 알맞은 모양으로 바꾼 것은?",
-   opts:["watched","watches","is watching","will watch","watch"], a:0, eng:true,
-   ko:"그는 어젯밤에 TV를 봤다.",
-   exp:"last night → 과거 <b>watched</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"나는 지금 점심을 먹고 있다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["I am eating lunch now.","I eat lunch now am.","Am I eating lunch now.","I eating am lunch now.","I lunch am eating now."], a:0,
-   exp:"주어 + be동사 + 동사ing 차례입니다."},
-
-  {type:"v", tag:"모양 만들기", sent:"그녀는 어제 학교에 가지 않았다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["She didn't go to school yesterday.","She don't went to school yesterday.","She didn't went to school yesterday.","She not go to school yesterday.","She isn't go to school yesterday."], a:0,
-   exp:"didn't 뒤에는 반드시 <b>동사원형</b>이 옵니다."},
-
-  {type:"v", tag:"모양 만들기", multi:true, q:"빈칸에 <b>is</b>를 넣을 수 있는 문장을 모두 고르세요. (여러 개)",
-   opts:["He ___ playing soccer.","The baby ___ sleeping.","They ___ running.","I ___ studying.","We ___ singing."], ans:[0,1],
-   exp:"주어가 하나이고 I·You가 아니면 is입니다."},
-
-  {type:"v", tag:"모양 만들기", sent:"___ she cooking now?", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["Is","Does","Did","Has","Will"], a:0, eng:true,
-   ko:"그녀는 지금 요리하고 있니?",
-   exp:"진행형 의문문은 be동사를 앞으로 → <b>Is</b>"},
-
-  {type:"v", tag:"모양 만들기", sent:"They ___ not sleeping now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["are","do","did","have","will"], a:0, eng:true,
-   ko:"그들은 지금 자고 있지 않다.",
-   exp:"진행형 부정문은 be동사 뒤에 not → <b>are</b> not sleeping"},
-
-  {type:"v", tag:"모양 만들기", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: Are you watching TV? &nbsp; B: ___</span>",
-   opts:["Yes, I am.","Yes, I do.","Yes, I did.","Yes, I have.","Yes, I will."], a:0,
-   exp:"be동사로 물으면 be동사로 답합니다."},
-
-  {type:"v", tag:"모양 만들기", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: Did you eat lunch? &nbsp; B: ___</span>",
-   opts:["No, I didn't.","No, I don't.","No, I am not.","No, I haven't.","No, I won't."], a:0,
-   exp:"Did로 물으면 did로 답합니다."},
-
-  {type:"v", tag:"모양 만들기", hard:true, q:"어법상 <b>옳은</b> 문장은?",
-   opts:["She is watch TV now.","They was playing soccer.","I am study English now.","He didn't went home.","We were singing together."], a:4,
-   exp:"They·We 뒤에는 were, 진행형은 be동사 + 동사ing입니다."}
+  {type:"v", tag:"함정 가리기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["She studied hard last night.","They will visit us tomorrow.","He watches TV every evening.","She study hard last night.","They will visited us."], ans:[0,1,2],
+   exp:"과거는 과거형, 미래는 will + 동사원형입니다."}
 ];
 
-/* ---------- LEVEL 3 : 빈칸 14 · 고치기 12 · 대화와 배열 14 ----------
-   중1 학교 시험형 — 현재완료는 아주 간단한 것만 */
+/* ---------- LEVEL 2 늘린 문제 ---------- */
+var X2 = [
+  {type:"n", tag:"때 가리기", eng:true, q:"They moved to Busan in 2020.의 때는?",
+   opts:["과거","현재","미래","모두","없다"], a:0,
+   exp:"in 2020 → 지난 일"},
+
+  {type:"n", tag:"때 가리기", eng:true, q:"I usually walk to school.의 때는?",
+   opts:["현재","과거","미래","모두","없다"], a:0,
+   exp:"usually → 되풀이하는 일 → 현재"},
+
+  {type:"n", tag:"때 가리기", eng:true, q:"다음 중 <b>미래</b>와 어울리지 않는 말은?",
+   opts:["last night","tomorrow","next week","soon","in two days"], a:0,
+   exp:"last night은 과거입니다."},
+
+  {type:"n", tag:"때 가리기", eng:true, q:"She will be ten next year.의 때는?",
+   opts:["미래","현재","과거","모두","없다"], a:0,
+   exp:"next year → 미래, will be"},
+
+  {type:"n", tag:"때 가리기", multi:true, eng:true, q:"<b>미래</b>와 어울리는 말을 모두 고르세요. (여러 개)",
+   opts:["tomorrow","next month","soon","yesterday","an hour ago"], ans:[0,1,2],
+   exp:"ago가 붙으면 과거입니다."},
+
+  {type:"n", tag:"때 가리기", eng:true, q:"때를 알려 주는 말이 둘 있으면 어떻게 될까요?",
+   opts:["서로 맞아야 한다","아무 상관 없다","문장이 길어질 뿐이다","묻는 말이 된다","주어가 바뀐다"], a:0,
+   exp:"‘I went yesterday’처럼 동사와 때 말이 서로 맞아야 합니다."},
+
+  {type:"n", tag:"때 가리기", eng:true, q:"The Earth goes around the Sun.을 과거로 쓰지 않는 까닭은?",
+   opts:["언제나 변하지 않는 사실이라서","문장이 길어서","주어가 커서","숫자가 없어서","묻는 말이라서"], a:0,
+   exp:"변하지 않는 사실은 현재형으로 씁니다."},
+
+  {type:"a", tag:"모양 만들기", eng:true, q:"carry의 과거형은?",
+   opts:["carried","carryed","carrid","carries","carrying"], a:0,
+   exp:"자음 + y → y를 i로 바꾸고 -ed"},
+
+  {type:"a", tag:"모양 만들기", eng:true, q:"plan의 과거형은?",
+   opts:["planned","planed","plant","plans","planning"], a:0,
+   exp:"n을 겹쳐 쓰고 -ed를 붙입니다."},
+
+  {type:"a", tag:"모양 만들기", eng:true, q:"buy의 과거형은?",
+   opts:["bought","buyed","buied","buys","buying"], a:0,
+   exp:"buy → bought"},
+
+  {type:"a", tag:"모양 만들기", eng:true, q:"run의 과거형은?",
+   opts:["ran","runned","runed","runs","running"], a:0,
+   exp:"run → ran"},
+
+  {type:"a", tag:"모양 만들기", eng:true, q:"are의 과거형은?",
+   opts:["were","was","be","been","is"], a:0,
+   exp:"are → were"},
+
+  {type:"a", tag:"모양 만들기", multi:true, eng:true, q:"<b>-ed</b>를 그냥 붙이는 낱말을 모두 고르세요. (여러 개)",
+   opts:["want","play","walk","stop","study"], ans:[0,1,2],
+   exp:"stop은 자음을 겹쳐 쓰고, study는 y를 i로 바꿉니다."},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["Did you went there?","Did you go there?","Were you there?","Will you go there?","Do you go there?"], a:0,
+   exp:"Did 뒤에는 동사원형이 옵니다."},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">She ___ her homework an hour ago.</span>",
+   opts:["finished","finishes","will finish","finish","is finishing"], a:0,
+   exp:"an hour ago → 과거"},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">The store ___ at nine every morning.</span>",
+   opts:["opens","opened","will open","open","is open을 쓰면 문을 여는 동작이 아니다"], a:0,
+   exp:"every morning → 현재, 주어가 하나 → -s"},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">I ___ you tomorrow.</span>",
+   opts:["will call","called","call을 쓰면 미래의 뜻이 약하다","calls","am call"], a:0,
+   exp:"tomorrow → 미래"},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">He didn’t came to school.</span>",
+   opts:["came → come","didn’t → doesn’t","He → Him","to → at","틀린 곳이 없다"], a:0,
+   exp:"didn’t 뒤에는 동사원형이 옵니다."},
+
+  {type:"v", tag:"함정 가리기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">They will goes home soon.</span>",
+   opts:["goes → go","will → are","They → Them","soon → now","틀린 곳이 없다"], a:0,
+   exp:"will 뒤에는 동사원형이 옵니다."},
+
+  {type:"v", tag:"함정 가리기", multi:true, eng:true, q:"때와 동사가 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
+   opts:["yesterday — went","every day — goes","tomorrow — will go","yesterday — will go","tomorrow — went"], ans:[0,1,2],
+   exp:"때를 알려 주는 말과 동사의 모양은 서로 맞아야 합니다."}
+];
+
+/* ---------- LEVEL 3 : 중1 학교 시험형 ---------- */
 var L3 = [
-  {type:"n", tag:"빈칸", sent:"Tom ___ his homework an hour ago.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["finished","finishes","is finishing","will finish","has finished"], a:0, eng:true,
-   ko:"톰은 한 시간 전에 숙제를 끝냈다.",
-   exp:"an hour ago → 과거 <b>finished</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">My sister ___ to music every evening.</span>",
+   opts:["listens","listen","listened","will listen","is listen"], a:0,
+   exp:"every evening → 현재, 한 사람 → -s"},
 
-  {type:"n", tag:"빈칸", sent:"Listen! Someone ___ at the door.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is knocking","knocks","knocked","will knock","knock"], a:0, eng:true,
-   ko:"들어 봐! 누군가 문을 두드리고 있어.",
-   exp:"Listen!은 지금 들어 보라는 말 → 진행 <b>is knocking</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">We ___ a lot of pictures last summer.</span>",
+   opts:["took","take","takes","will take","are taking"], a:0,
+   exp:"last summer → 과거, take → took"},
 
-  {type:"n", tag:"빈칸", sent:"My father ___ to work by bus every day.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["goes","is going","went","will go","go"], a:0, eng:true,
-   ko:"아버지는 날마다 버스로 출근하신다.",
-   exp:"every day → 현재. My father는 하나라서 <b>goes</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">He ___ twelve years old next month.</span>",
+   opts:["will be","is","was","will is","be"], a:0,
+   exp:"next month → 미래, will + be"},
 
-  {type:"n", tag:"빈칸", sent:"We ___ a new house last month.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["bought","buy","are buying","will buy","have bought"], a:0, eng:true,
-   ko:"우리는 지난달에 새집을 샀다.",
-   exp:"last month → 과거 <b>bought</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">___ you busy yesterday?</span>",
+   opts:["Were","Are","Did","Do","Will"], a:0,
+   exp:"be동사 문장의 과거 의문문입니다."},
 
-  {type:"n", tag:"빈칸", sent:"She ___ in Seoul since 2019.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["has lived","lives","lived","is living","will live"], a:0, eng:true,
-   ko:"그녀는 2019년부터 서울에 살고 있다.",
-   exp:"since(~부터 지금까지) → 현재완료 <b>has lived</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">___ you finish your homework last night?</span>",
+   opts:["Did","Were","Do","Are","Will"], a:0,
+   exp:"일반동사 문장의 과거 의문문은 Did로 묻습니다."},
 
-  {type:"n", tag:"빈칸", sent:"I ___ never been to Japan.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have","am","did","was","will"], a:0, eng:true,
-   ko:"나는 일본에 가 본 적이 한 번도 없다.",
-   exp:"‘~해 본 적이 있다·없다’는 현재완료 <b>have been</b>"},
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">It ___ a lot last winter.</span>",
+   opts:["snowed","snows","will snow","snow","is snowing"], a:0,
+   exp:"last winter → 과거"},
 
-  {type:"n", tag:"빈칸", sent:"They ___ dinner when I came home.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["were having","have","has","are having","will have"], a:0, eng:true,
-   ko:"내가 집에 왔을 때 그들은 저녁을 먹고 있었다.",
-   exp:"지난 어느 때에 하고 있던 중 → 과거진행 <b>were having</b>"},
+  {type:"n", tag:"빈칸", multi:true, eng:true, q:"빈칸에 <b>will</b>을 넣을 수 있는 문장을 모두 고르세요. (여러 개)",
+   opts:["I ___ call you tonight.","We ___ meet again next year.","She ___ be fine soon.","He ___ went home.","They ___ played yesterday."], ans:[0,1,2],
+   exp:"will 뒤에는 동사원형이 오고, 과거 문장에는 쓰지 않습니다."},
 
-  {type:"n", tag:"빈칸", sent:"We ___ our grandmother next Sunday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["will visit","visited","have visited","are visited","visits"], a:0, eng:true,
-   ko:"우리는 다음 일요일에 할머니를 찾아뵐 것이다.",
-   exp:"next Sunday → 미래 <b>will visit</b>"},
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She go to the library yesterday.</span>",
+   opts:["go → went","She → Her","to → at","yesterday → today","틀린 곳이 없다"], a:0,
+   exp:"yesterday가 있으므로 과거형으로 씁니다."},
 
-  {type:"n", tag:"빈칸", sent:"He ___ a letter to his friend yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["wrote","writes","is writing","will write","has written"], a:0, eng:true,
-   ko:"그는 어제 친구에게 편지를 썼다.",
-   exp:"yesterday → 과거 <b>wrote</b>"},
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">My brother study English every day.</span>",
+   opts:["study → studies","every day → yesterday","My → Mine","brother → brothers","틀린 곳이 없다"], a:0,
+   exp:"주어가 한 사람이므로 현재형에 -es를 붙입니다."},
 
-  {type:"n", tag:"빈칸", sent:"It ___ a lot in summer in Korea.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["rains","is raining","rained","will rain","rain"], a:0, eng:true,
-   ko:"한국에서는 여름에 비가 많이 온다.",
-   exp:"해마다 늘 그런 일 → 현재 <b>rains</b>"},
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I will visited my aunt next week.</span>",
+   opts:["visited → visit","will → am","next week → last week","my → mine","틀린 곳이 없다"], a:0,
+   exp:"will 뒤에는 동사원형이 옵니다."},
 
-  {type:"n", tag:"빈칸", sent:"My sister ___ TV when the phone rang.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was watching","watches","is watching","has watched","watch"], a:0, eng:true,
-   ko:"전화가 울렸을 때 언니는 TV를 보고 있었다.",
-   exp:"지난 어느 때에 하고 있던 중 → 과거진행 <b>was watching</b>"},
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">They was at home last night.</span>",
+   opts:["was → were","at → in","last night → tonight","They → Them","틀린 곳이 없다"], a:0,
+   exp:"주어가 여럿이므로 were입니다."},
 
-  {type:"n", tag:"빈칸", sent:"She ___ just cleaned her room.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["has","is","was","did","will"], a:0, eng:true,
-   ko:"그녀는 방금 방을 치웠다.",
-   exp:"just(방금)와 어울리는 현재완료 <b>has cleaned</b>"},
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">Did she bought a new bag?</span>",
+   opts:["bought → buy","Did → Does","she → her","new → news","틀린 곳이 없다"], a:0,
+   exp:"Did 뒤에는 동사원형이 옵니다."},
 
-  {type:"n", tag:"빈칸", multi:true, q:"빈칸에 <b>was</b>나 <b>were</b>를 넣어야 하는 문장을 모두 고르세요. (여러 개)",
-   opts:["They ___ playing soccer at five.","I ___ reading a book then.","She ___ cooking now.","He ___ finished his work.","We ___ go home yesterday."], ans:[0,1],
-   exp:"at five·then처럼 지난 때에 하고 있던 중이면 was·were입니다."},
+  {type:"a", tag:"고치기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He didn’t come yesterday.","Were you at school?","She will join us tomorrow.","He didn’t came yesterday.","She will joins us."], ans:[0,1,2],
+   exp:"didn’t와 will 뒤에는 동사원형이 옵니다."},
 
-  {type:"n", tag:"빈칸", hard:true, sent:"I ___ him last year, and we ___ friends since then.",
-   full:"I met him last year, and we have been friends since then.",
-   fullko:"나는 작년에 그를 만났고, 그때부터 우리는 친구로 지내고 있다.",
-   q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?",
-   opts:["met – have been","have met – were","meet – are","met – are","have met – have been"], a:0, eng:true,
-   ko:"나는 작년에 그를 만났고, 그때부터 우리는 친구로 지내고 있다.",
-   exp:"last year는 과거 <b>met</b>, since then은 지금까지 이어지므로 현재완료 <b>have been</b>"},
+  {type:"v", tag:"대화와 배열", eng:true, q:"A: What did you do last weekend?<br>알맞은 대답은?",
+   opts:["I went camping with my family.","I go camping with my family.","I will go camping.","I am going camping.","I go camping every weekend."], a:0,
+   exp:"지난 주말의 일을 물었으므로 과거형으로 답합니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">I <b>am knowing</b> the answer.</span>",
-   opts:["know","knows","knew","have known","am know"], a:0,
-   exp:"know는 마음을 나타내는 말이라 진행형으로 쓰지 않습니다."},
+  {type:"v", tag:"대화와 배열", eng:true, q:"A: What will you do this Saturday?<br>알맞은 대답은?",
+   opts:["I will visit my grandparents.","I visited my grandparents.","I visit my grandparents last week.","I was visiting them.","I visited them yesterday."], a:0,
+   exp:"앞으로의 일을 물었으므로 will로 답합니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">She <b>go</b> to church every Sunday.</span>",
-   opts:["goes","going","went","is go","gone"], a:0,
-   exp:"She는 하나라서 현재형에 s가 붙습니다."},
+  {type:"v", tag:"대화와 배열", order:true,
+   q:"차례대로 놓아 보세요. — 나는 어제 그 영화를 봤다",
+   parts:["I","watched","the movie","yesterday"],
+   exp:"<b>주어 + 과거형 동사 + 목적어 + 때</b> 차례입니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">They <b>was</b> playing basketball.</span>",
-   opts:["were","is","are","be","been"], a:0,
-   exp:"They는 여럿이라 <b>were</b>입니다."},
+  {type:"v", tag:"대화와 배열", order:true,
+   q:"차례대로 놓아 보세요. — 우리는 내일 도서관에 갈 것이다",
+   parts:["We","will go","to the library","tomorrow"],
+   exp:"will + 동사원형이 한 덩어리로 움직입니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">He didn't <b>came</b> to school.</span>",
-   opts:["come","comes","coming","came not","to come"], a:0,
-   exp:"didn't 뒤에는 동사원형이 옵니다."},
+  {type:"v", tag:"대화와 배열", eng:true, q:"우리말에 맞게 영어로 쓴 것은?<br>— 그는 작년에 그 학교에 다니지 않았다",
+   opts:["He didn’t go to that school last year.","He doesn’t go to that school last year.","He didn’t went to that school last year.","He wasn’t go to that school.","He won’t go to that school last year."], a:0,
+   exp:"과거의 부정은 <b>didn’t + 동사원형</b>입니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">I <b>have saw</b> that movie.</span>",
-   opts:["have seen","has seen","have see","am seen","had saw"], a:0,
-   exp:"현재완료는 have + 과거분사. see – saw – <b>seen</b>"},
+  {type:"v", tag:"대화와 배열", eng:true, q:"다음 중 때가 <b>어긋난</b> 문장은?",
+   opts:["She will come an hour ago.","She came an hour ago.","She comes every hour.","She will come in an hour.","She was here an hour ago."], a:0,
+   exp:"ago는 과거와만 짝이 됩니다."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">We <b>are study</b> English now.</span>",
-   opts:["are studying","study now","are studied","studies","is studying"], a:0,
-   exp:"진행형은 be동사 + 동사ing입니다."},
-
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">She <b>have</b> lived here for five years.</span>",
-   opts:["has","is","was","had been","does"], a:0,
-   exp:"She는 하나라서 <b>has</b>입니다."},
-
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">I <b>have met</b> him yesterday.</span>",
-   opts:["met","have meet","has met","am meeting","have been meeting"], a:0,
-   exp:"yesterday는 현재완료와 함께 쓰지 않습니다 → 과거 <b>met</b>"},
-
-  {type:"a", tag:"고치기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">Water <b>is boiling</b> at 100°C.</span>",
-   opts:["boils","boil","boiled","will boil","has boiled"], a:0,
-   exp:"언제나 그런 일은 진행형이 아니라 현재형으로 씁니다."},
-
-  {type:"a", tag:"고치기", multi:true, q:"어법상 <b>틀린</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["He don't like pizza.","They was late.","She doesn't like pizza.","They were late.","I am not late."], ans:[0,1],
-   exp:"He는 doesn't, They는 were입니다."},
-
-  {type:"a", tag:"고치기", multi:true, q:"어법상 <b>옳은</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["I have known her for two years.","It is snowing now.","I have went there.","He are playing now.","She study hard every day."], ans:[0,1],
-   exp:"go의 과거분사는 gone, He는 is, She는 studies입니다."},
-
-  {type:"a", tag:"고치기", hard:true, q:"밑줄 친 부분이 <b>어법상 옳은</b> 것은?",
-   opts:["She <b>has been</b> sick since Monday.","She <b>have been</b> sick since Monday.","She <b>is</b> sick since Monday.","She <b>was being</b> sick since Monday.","She <b>has sick</b> since Monday."], a:0,
-   exp:"since와 어울리는 현재완료, She는 has입니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: What are you doing? &nbsp; B: ___</span>",
-   opts:["I'm doing my homework.","I did my homework.","I do my homework yesterday.","I will did my homework.","I am do my homework."], a:0,
-   exp:"진행형으로 물으면 진행형으로 답합니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: Where were you last night? &nbsp; B: ___</span>",
-   opts:["I was at home.","I am at home.","I will be at home.","I have been at home now.","I were at home."], a:0,
-   exp:"지난 일로 물으면 지난 일로 답합니다. I는 <b>was</b>입니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: Have you finished your report? &nbsp; B: ___</span>",
-   opts:["Yes, I have.","Yes, I do.","Yes, I did it tomorrow.","Yes, I am.","Yes, I will have."], a:0,
-   exp:"Have로 물으면 have로 답합니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 물음은?<br><span class=\"eng\">A: ___ &nbsp; B: I went to the library.</span>",
-   opts:["Where did you go yesterday?","Where do you go yesterday?","Where are you going yesterday?","Where have you go?","Where you went?"], a:0,
-   exp:"대답이 과거이므로 <b>did</b>로 묻습니다."},
-
-  {type:"v", tag:"대화와 배열", sent:"나는 두 시간 전에 숙제를 끝냈다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["I finished my homework two hours ago.","I have finished my homework two hours ago.","I finish my homework two hours ago.","I am finishing my homework two hours ago.","I will finish my homework two hours ago."], a:0,
-   exp:"~ago는 과거와 씁니다."},
-
-  {type:"v", tag:"대화와 배열", sent:"그는 지금 자고 있다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["He is sleeping now.","He sleeps now.","He slept now.","He is sleep now.","He has sleeping now."], a:0,
-   exp:"be동사 + 동사ing입니다."},
-
-  {type:"v", tag:"대화와 배열", sent:"우리는 그때 축구를 하고 있었다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["We were playing soccer then.","We are playing soccer then.","We was playing soccer then.","We have played soccer then.","We will playing soccer then."], a:0,
-   exp:"지난 때에 하고 있던 중 → were + 동사ing"},
-
-  {type:"v", tag:"대화와 배열", sent:"너는 제주도에 가 본 적이 있니?", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["Have you ever been to Jeju?","Did you ever been to Jeju?","Are you ever been to Jeju?","Have you ever go to Jeju?","Do you ever been to Jeju?"], a:0,
-   exp:"‘가 본 적이 있다’는 <b>have been to</b>입니다."},
-
-  {type:"v", tag:"대화와 배열", multi:true, q:"대화가 <b>자연스러운</b> 것을 모두 고르세요. (여러 개)",
-   opts:["A: Did you sleep well? B: Yes, I did.","A: Are you hungry? B: Yes, I am.","A: Did you sleep well? B: Yes, I am.","A: Are you hungry? B: Yes, I did.","A: Have you eaten? B: Yes, I do."], ans:[0,1],
-   exp:"물은 말과 같은 것으로 답합니다."},
-
-  {type:"v", tag:"대화와 배열", multi:true, q:"빈칸에 <b>Did</b>를 넣을 수 있는 문장을 모두 고르세요. (여러 개)",
-   opts:["___ you watch the game last night?","___ she call you yesterday?","___ you watching TV now?","___ you ever been there?","___ he going to school now?"], ans:[0,1],
-   exp:"지난 일을 묻고 뒤에 동사원형이 오면 Did입니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: How long have you lived here? &nbsp; B: ___</span>",
-   opts:["For three years.","Three years ago.","Yesterday.","Tomorrow.","Last year."], a:0,
-   exp:"How long(얼마 동안)에는 <b>For ~</b>로 답합니다."},
-
-  {type:"v", tag:"대화와 배열", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: What did you do last weekend? &nbsp; B: ___</span>",
-   opts:["I visited my uncle.","I visit my uncle.","I will visit my uncle.","I am visiting my uncle.","I have visit my uncle."], a:0,
-   exp:"did로 물었으므로 과거로 답합니다."},
-
-  {type:"v", tag:"대화와 배열", sent:"She has studied English ___ five years.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["for","since","ago","at","in"], a:0, eng:true,
-   ko:"그녀는 5년 동안 영어를 공부해 왔다.",
-   exp:"얼마 동안이면 <b>for</b>, 언제부터이면 since입니다."},
-
-  {type:"v", tag:"대화와 배열", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">A: ⓐ ___ you busy yesterday? &nbsp; B: Yes. I ⓑ ___ my project all day.</span>",
-   opts:["Were – was doing","Are – am doing","Did – did","Were – am doing","Are – was doing"], a:0,
-   exp:"yesterday는 지난 일이라 ⓐ Were, 하루 내내 하고 있던 중이라 ⓑ was doing입니다."}
+  {type:"v", tag:"대화와 배열", multi:true, eng:true, q:"대답이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["Did you call me? — Yes, I did.","Were you tired? — Yes, I was.","Will you come? — Yes, I will.","Did you call me? — Yes, I was.","Were you tired? — Yes, I did."], ans:[0,1,2],
+   exp:"물은 말 그대로 되돌려 답합니다."}
 ];
 
-/* ---------- LEVEL 4 : 때 가려 쓰기 14 · 바꿔 쓰기 12 · 종합 14 ----------
-   전 학년을 아우르는 마무리 */
+/* ---------- LEVEL 3 늘린 문제 ---------- */
+var X3 = [
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">The bus ___ at seven every morning.</span>",
+   opts:["leaves","left","will leave","leave","is leave"], a:0,
+   exp:"every morning → 현재, 주어가 하나 → -s"},
+
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">We ___ to Jeju two years ago.</span>",
+   opts:["flew","fly","will fly","flies","are flying"], a:0,
+   exp:"ago → 과거, fly → flew"},
+
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">I ___ my room this afternoon.</span>",
+   opts:["will clean","cleaned","cleans","clean을 쓰면 앞으로의 일이라는 뜻이 약하다","am clean"], a:0,
+   exp:"this afternoon이 아직 오지 않았다면 미래입니다."},
+
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">___ your father cook dinner yesterday?</span>",
+   opts:["Did","Was","Does","Is","Will"], a:0,
+   exp:"일반동사 과거 의문문은 Did입니다."},
+
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">She ___ not at the party last night.</span>",
+   opts:["was","were","did","is","will"], a:0,
+   exp:"한 사람이고 지난 일이므로 was not입니다."},
+
+  {type:"n", tag:"빈칸", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">My parents ___ me a bike for my birthday next week.</span>",
+   opts:["will buy","bought","buy","buys","will bought"], a:0,
+   exp:"next week → 미래"},
+
+  {type:"n", tag:"빈칸", multi:true, eng:true, q:"빈칸에 <b>과거형</b>이 들어갈 문장을 모두 고르세요. (여러 개)",
+   opts:["I ___ a letter last night.","She ___ sick yesterday.","They ___ home an hour ago.","He ___ every day.","We ___ tomorrow."], ans:[0,1,2],
+   exp:"last night · yesterday · ago가 과거를 알려 줍니다."},
+
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">We will meeting at six.</span>",
+   opts:["meeting → meet","will → are","at → on","six → sixth","틀린 곳이 없다"], a:0,
+   exp:"will 뒤에는 동사원형이 옵니다."},
+
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She buyed a new pencil case.</span>",
+   opts:["buyed → bought","She → Her","new → newly","case → cases","틀린 곳이 없다"], a:0,
+   exp:"buy는 불규칙 동사입니다."},
+
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">He don’t like carrots.</span>",
+   opts:["don’t → doesn’t","like → likes","He → Him","carrots → carrot","틀린 곳이 없다"], a:0,
+   exp:"주어가 한 사람이면 doesn’t입니다."},
+
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">Was they at the park?</span>",
+   opts:["Was → Were","they → them","at → in","park → parks","틀린 곳이 없다"], a:0,
+   exp:"주어가 여럿이므로 Were입니다."},
+
+  {type:"a", tag:"고치기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I will not going there.</span>",
+   opts:["going → go","not → don’t","will → am","there → here","틀린 곳이 없다"], a:0,
+   exp:"will not + 동사원형입니다."},
+
+  {type:"a", tag:"고치기", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He won’t come today.","She didn’t study yesterday.","They were happy then.","He won’t came today.","She didn’t studied."], ans:[0,1,2],
+   exp:"won’t와 didn’t 뒤에는 동사원형이 옵니다."},
+
+  {type:"v", tag:"대화와 배열", eng:true, q:"A: Where were you last Sunday?<br>알맞은 대답은?",
+   opts:["I was at my uncle’s house.","I am at my uncle’s house.","I will be at my uncle’s house.","I go to my uncle’s house.","I did at my uncle’s house."], a:0,
+   exp:"지난 일을 물었으므로 was로 답합니다."},
+
+  {type:"v", tag:"대화와 배열", eng:true, q:"A: Do you walk to school?<br>알맞은 대답은?",
+   opts:["Yes, I do.","Yes, I did.","Yes, I was.","Yes, I will.","Yes, I am walk."], a:0,
+   exp:"Do로 물으면 do로 답합니다."},
+
+  {type:"v", tag:"대화와 배열", order:true,
+   q:"차례대로 놓아 보세요. — 그녀는 지난 토요일에 할머니를 찾아뵈었다",
+   parts:["She","visited","her grandmother","last Saturday"],
+   exp:"과거형 동사 + 목적어 + 때 차례입니다."},
+
+  {type:"v", tag:"대화와 배열", order:true,
+   q:"차례대로 놓아 보세요. — 나는 다음 주에 그 책을 읽지 않을 것이다",
+   parts:["I","will not","read","the book"],
+   exp:"will not + 동사원형입니다."},
+
+  {type:"v", tag:"대화와 배열", eng:true, q:"우리말에 맞게 영어로 쓴 것은?<br>— 너는 어제 그를 만났니?",
+   opts:["Did you meet him yesterday?","Do you meet him yesterday?","Did you met him yesterday?","Were you meet him yesterday?","Will you meet him yesterday?"], a:0,
+   exp:"과거 의문문은 Did + 주어 + 동사원형입니다."},
+
+  {type:"v", tag:"대화와 배열", eng:true, q:"다음 중 때가 <b>어긋난</b> 문장은?",
+   opts:["I didn’t go there tomorrow.","I won’t go there tomorrow.","I didn’t go there yesterday.","I don’t go there.","I will go there tomorrow."], a:0,
+   exp:"didn’t는 과거이므로 tomorrow와 맞지 않습니다."},
+
+  {type:"v", tag:"대화와 배열", multi:true, eng:true, q:"대화가 바르게 이어진 것을 모두 고르세요. (여러 개)",
+   opts:["What did you eat? — I ate pizza.","What do you eat? — I eat rice.","What will you eat? — I will eat noodles.","What did you eat? — I will eat pizza.","What will you eat? — I ate noodles."], ans:[0,1,2],
+   exp:"물은 때와 같은 때로 답합니다."}
+];
+
+/* ---------- LEVEL 4 : 세 때 아우르기 ---------- */
 var L4 = [
-  {type:"n", tag:"때 가려 쓰기", sent:"I ___ this book three times.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have read","readed","am reading","will read","reads"], a:0, eng:true,
-   ko:"나는 이 책을 세 번 읽어 본 적이 있다.",
-   exp:"‘몇 번 해 본 적이 있다’는 현재완료 <b>have read</b>"},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"I go to school.을 과거로 바꾸면?",
+   opts:["I went to school.","I goed to school.","I gone to school.","I will go to school.","I am going to school."], a:0,
+   exp:"go → went"},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"When I ___ home, my mom was cooking.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["got","get","have got","am getting","will get"], a:0, eng:true,
-   ko:"내가 집에 왔을 때 엄마는 요리하고 계셨다.",
-   exp:"지난 어느 때의 일이라 <b>got</b>입니다."},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"She is happy.를 미래로 바꾸면?",
+   opts:["She will be happy.","She was happy.","She is being happy.","She will is happy.","She be happy."], a:0,
+   exp:"be동사의 미래는 <b>will be</b>입니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"He ___ soccer when he was young.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["played","plays","is playing","has played","will play"], a:0, eng:true,
-   ko:"그는 어렸을 때 축구를 했다.",
-   exp:"지금과 끊긴 지난 일 → 과거 <b>played</b>"},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"They were at home.을 현재로 바꾸면?",
+   opts:["They are at home.","They is at home.","They will be at home.","They was at home.","They be at home."], a:0,
+   exp:"were → are"},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"I ___ my homework before dinner tomorrow.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["will finish","finished","have finished","am finishing","finishes"], a:0, eng:true,
-   ko:"나는 내일 저녁 먹기 전에 숙제를 끝낼 것이다.",
-   exp:"tomorrow → 미래 <b>will finish</b>"},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"같은 문장을 세 때로 바르게 옮긴 것은?",
+   opts:["I eat. / I ate. / I will eat.","I eat. / I eating. / I eaten.","I eat. / I eats. / I eated.","I ate. / I eat. / I eating.","I will eat. / I eat. / I eats."], a:0,
+   exp:"현재 · 과거 · 미래 차례입니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"It ___ since last night.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["has snowed","snowed yesterday","is snowing then","snows","will snow"], a:0, eng:true,
-   ko:"어젯밤부터 눈이 내리고 있다.",
-   exp:"since(~부터 지금까지) → 현재완료 <b>has snowed</b>"},
+  {type:"n", tag:"때 가려 쓰기", multi:true, eng:true, q:"불규칙하게 바뀌는 과거형을 모두 고르세요. (여러 개)",
+   opts:["go → went","eat → ate","buy → bought","play → played","want → wanted"], ans:[0,1,2],
+   exp:"-ed를 붙이는 것은 규칙 동사입니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"We ___ each other for ten years.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have known","know now","knew then","are knowing","will know"], a:0, eng:true,
-   ko:"우리는 10년 동안 서로 알고 지냈다.",
-   exp:"for + 기간 → 현재완료 <b>have known</b>"},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"다음 중 과거형과 짝이 <b>맞지 않는</b> 것은?",
+   opts:["see → seed","take → took","make → made","come → came","give → gave"], a:0,
+   exp:"see → saw입니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"She ___ to Paris last summer.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["went","has gone","goes","is going","will go"], a:0, eng:true,
-   ko:"그녀는 지난여름에 파리에 갔다.",
-   exp:"last summer는 지난 때를 못 박으므로 과거 <b>went</b>"},
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"주어가 He·She·It일 때 현재형 동사는 어떻게 될까요?",
+   opts:["-s나 -es가 붙는다","그대로이다","-ed가 붙는다","will이 붙는다","-ing가 붙는다"], a:0,
+   exp:"과거형과 미래형에는 붙지 않습니다. 현재형에만 붙습니다."},
 
-  {type:"n", tag:"때 가려 쓰기", multi:true, q:"<b>현재완료</b>로 써야 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 열쇠를 잃어버렸다. (그래서 지금도 없다)","그녀는 2020년부터 여기에 살고 있다.","나는 어제 그를 만났다.","우리는 다음 주에 거기에 갈 것이다.","그는 지금 TV를 보고 있다."], ans:[0,1],
-   exp:"지금까지 이어지거나 지금에 영향을 남기면 현재완료입니다."},
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"I will visit her.와 뜻이 가장 가까운 문장은?",
+   opts:["I am going to visit her.","I visited her.","I visit her.","I was visiting her.","I have visited her."], a:0,
+   exp:"<b>be going to</b>도 앞으로의 일을 말합니다."},
 
-  {type:"n", tag:"때 가려 쓰기", multi:true, q:"<b>과거</b>로 써야 알맞은 문장을 모두 고르세요. (여러 개)",
-   opts:["나는 지난 일요일에 박물관에 갔다.","그는 2010년에 태어났다.","나는 5월부터 여기에 있다.","그녀는 지금 달리고 있다.","우리는 내일 떠난다."], ans:[0,1],
-   exp:"지난 때를 못 박으면 과거로 씁니다."},
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"be going to를 쓸 때 be 자리에 들어갈 말로 바른 것은?",
+   opts:["주어에 맞는 am·is·are","언제나 is","언제나 be","will","do"], a:0,
+   exp:"I am going to / He is going to / They are going to"},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"Look at the sky. It ___ rain.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["is going to","was","has","did","rains"], a:0, eng:true,
-   ko:"하늘을 봐. 비가 올 것 같아.",
-   exp:"곧 그럴 것 같을 때는 <b>be going to</b>를 씁니다."},
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">If it ___ tomorrow, we will stay home.</span>",
+   opts:["rains","will rain","rained","is raining을 써도 되지만 가장 알맞지는 않다","will rains"], a:0,
+   exp:"조건을 말하는 자리에서는 <b>현재형이 미래를 대신</b>합니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"I ___ my homework, so I can play now.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have finished","finish","finished yesterday","am finishing","will finish"], a:0, eng:true,
-   ko:"나는 숙제를 끝냈다. 그래서 지금 놀 수 있다.",
-   exp:"지난 일이 지금에 영향을 남겼으므로 현재완료입니다."},
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">I will call you when I ___ home.</span>",
+   opts:["get","will get","got","gets","will got"], a:0,
+   exp:"때를 말하는 자리(when)에서도 현재형이 미래를 대신합니다."},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"While I ___ , the bell rang.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was studying","study","am studying","have studied","will study"], a:0, eng:true,
-   ko:"내가 공부하고 있는 동안 종이 울렸다.",
-   exp:"지난 어느 때에 하고 있던 중 → 과거진행 <b>was studying</b>"},
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"She won’t come.을 풀어 쓰면?",
+   opts:["She will not come.","She did not come.","She does not come.","She was not coming.","She is not come."], a:0,
+   exp:"won’t = will not"},
 
-  {type:"n", tag:"때 가려 쓰기", sent:"They ___ in this town for a long time.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["have lived","live yesterday","lived now","are living then","will lived"], a:0, eng:true,
-   ko:"그들은 오랫동안 이 마을에 살아왔다.",
-   exp:"for a long time(오랫동안) → 현재완료 <b>have lived</b>"},
+  {type:"a", tag:"바꿔 쓰기", multi:true, eng:true, q:"뜻이 비슷한 짝을 모두 고르세요. (여러 개)",
+   opts:["will go — be going to go","will not — won’t","did not — didn’t","will go — went","does not — didn’t"], ans:[0,1,2],
+   exp:"went는 과거, didn’t는 과거의 부정입니다."},
 
-  {type:"n", tag:"때 가려 쓰기", hard:true, sent:"I ___ English for five years, and I ___ it now.",
-   full:"I have studied English for five years, and I am studying it now.",
-   fullko:"나는 5년 동안 영어를 공부해 왔고, 지금도 공부하고 있다.",
-   q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?",
-   opts:["have studied – am studying","studied – study","have studied – studied","study – am studying","am studying – have studied"], a:0, eng:true,
-   ko:"나는 5년 동안 영어를 공부해 왔고, 지금도 공부하고 있다.",
-   exp:"for + 기간은 현재완료, now는 현재진행입니다."},
+  {type:"v", tag:"종합", eng:true, q:"다음 글의 때로 가장 알맞은 것은?<br><span class=\"eng\">Last summer, my family ___ to the beach. We had a great time.</span>",
+   opts:["went","go","will go","goes","are going"], a:0,
+   exp:"Last summer와 had가 지난 일임을 알려 줍니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">I began to learn the piano in 2020. I still learn it.</span>",
-   opts:["I have learned the piano since 2020.","I learned the piano in 2020.","I am learning the piano in 2020.","I will learn the piano since 2020.","I learn the piano since 2020."], a:0,
-   exp:"지난 때에 시작해 지금도 이어지면 현재완료 + since입니다."},
+  {type:"v", tag:"종합", eng:true, q:"다음 글의 때로 가장 알맞은 것은?<br><span class=\"eng\">Every morning my dog ___ me up at six. He never forgets.</span>",
+   opts:["wakes","woke","will wake","wake","is waking"], a:0,
+   exp:"Every morning과 never forgets가 늘 그런 일임을 알려 줍니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">He went to Canada, and he isn't here now.</span>",
-   opts:["He has gone to Canada.","He has been to Canada.","He goes to Canada.","He is going to Canada.","He will go to Canada."], a:0,
-   exp:"<b>have gone to</b>는 가서 지금 여기 없다는 뜻입니다."},
+  {type:"v", tag:"종합", eng:true, q:"다음 중 때가 <b>섞여</b> 틀린 문장은?",
+   opts:["Yesterday I will go to the zoo.","Yesterday I went to the zoo.","Tomorrow I will go to the zoo.","I go to the zoo every month.","Last week I went to the zoo."], a:0,
+   exp:"Yesterday와 will은 함께 쓰지 않습니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">I visited Busan before, and I'm back now.</span>",
-   opts:["I have been to Busan.","I have gone to Busan.","I am in Busan.","I will go to Busan.","I go to Busan."], a:0,
-   exp:"<b>have been to</b>는 가 본 적이 있다(지금은 돌아옴)는 뜻입니다."},
+  {type:"v", tag:"종합", eng:true, q:"우리말에 맞게 영어로 쓴 것은?<br>— 나는 내일 비가 오면 집에 있을 것이다",
+   opts:["I will stay home if it rains tomorrow.","I will stay home if it will rain tomorrow.","I stay home if it rains tomorrow를 쓰면 앞으로의 일이라는 뜻이 약하다","I stayed home if it rains.","I will stayed home if it rains."], a:0,
+   exp:"if 자리에는 현재형, 주절에는 will입니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">She is going to visit us tomorrow.</span>",
-   opts:["She will visit us tomorrow.","She visited us tomorrow.","She has visited us tomorrow.","She visits us yesterday.","She was visiting us tomorrow."], a:0,
-   exp:"be going to와 will은 앞으로 올 일을 말합니다."},
+  {type:"v", tag:"종합", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He was busy last week.","She goes to bed at ten.","We are going to move next year.","He is busy last week.","She went to bed every day."], ans:[0,1,2],
+   exp:"때를 알려 주는 말과 동사가 맞아야 합니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">It started to rain two hours ago, and it is still raining.</span>",
-   opts:["It has rained for two hours.","It rained two hours ago.","It rains for two hours.","It will rain for two hours.","It is raining two hours ago."], a:0,
-   exp:"지난 때에 시작해 지금까지 이어지면 현재완료 + for입니다."},
+  {type:"v", tag:"종합", eng:true, q:"세 때를 가리는 방법을 한마디로 하면?",
+   opts:["동사의 모양과 때를 알려 주는 말을 함께 본다","문장의 길이를 본다","주어를 본다","목적어를 본다","물음표를 본다"], a:0,
+   exp:"동사가 때를 담고, yesterday · every day · tomorrow가 그것을 거듭 알려 줍니다."},
 
-  {type:"a", tag:"바꿔 쓰기", q:"뜻이 같은 문장은?<br><span class=\"eng\">I used to play the violin.</span>",
-   opts:["I played the violin before, but not now.","I play the violin now.","I will play the violin.","I am playing the violin.","I have played the violin now."], a:0,
-   exp:"used to는 예전에는 그랬으나 지금은 아니라는 뜻입니다."},
-
-  {type:"a", tag:"바꿔 쓰기", q:"<b>과거</b>로 바꾼 것은?<br><span class=\"eng\">She writes a diary every day.</span>",
-   opts:["She wrote a diary every day.","She is writing a diary every day.","She has written a diary every day.","She will write a diary every day.","She write a diary every day."], a:0,
-   exp:"write – <b>wrote</b> – written"},
-
-  {type:"a", tag:"바꿔 쓰기", q:"<b>현재진행</b>으로 바꾼 것은?<br><span class=\"eng\">They clean the classroom.</span>",
-   opts:["They are cleaning the classroom.","They cleaned the classroom.","They will clean the classroom.","They have cleaned the classroom.","They is cleaning the classroom."], a:0,
-   exp:"They는 여럿이라 are + 동사ing입니다."},
-
-  {type:"a", tag:"바꿔 쓰기", q:"<b>부정문</b>으로 바꾼 것은?<br><span class=\"eng\">He has finished his work.</span>",
-   opts:["He hasn't finished his work.","He doesn't finished his work.","He didn't finished his work.","He isn't finished his work.","He not has finished his work."], a:0,
-   exp:"현재완료의 부정은 have(has) 뒤에 not입니다."},
-
-  {type:"a", tag:"바꿔 쓰기", q:"<b>의문문</b>으로 바꾼 것은?<br><span class=\"eng\">They were watching a movie.</span>",
-   opts:["Were they watching a movie?","Did they watching a movie?","Are they watching a movie?","Have they watching a movie?","Was they watching a movie?"], a:0,
-   exp:"be동사를 주어 앞으로 보냅니다. They는 were입니다."},
-
-  {type:"a", tag:"바꿔 쓰기", multi:true, q:"바꿔 쓴 것이 <b>알맞은</b> 것을 모두 고르세요. (여러 개)",
-   opts:["I will go. = I am going to go.","He didn't come. = He did not come.","I have been to Jeju. = I am in Jeju now.","She likes it. = She is liking it.","They were here. = They was here."], ans:[0,1],
-   exp:"have been to는 지금 여기 있다는 뜻이 아니고, like는 진행형으로 쓰지 않습니다."},
-
-  {type:"a", tag:"바꿔 쓰기", hard:true, q:"두 문장의 뜻이 <b>다른</b> 것은?",
-   opts:["He has gone to London. / He has been to London.","I will call you. / I am going to call you.","She didn't eat. / She did not eat.","They are playing now. / They're playing now.","I used to swim. / I swam before, but not now."], a:0,
-   exp:"has gone to는 가서 지금 없다, has been to는 가 본 적이 있다는 뜻입니다."},
-
-  {type:"v", tag:"종합", q:"어법상 <b>옳은</b> 문장은?",
-   opts:["I have seen him last night.","I saw him last night.","I am seeing him last night.","I see him last night.","I had see him last night."], a:1,
-   exp:"last night은 지난 때를 못 박으므로 과거 saw입니다."},
-
-  {type:"v", tag:"종합", q:"어법상 <b>틀린</b> 문장은?",
-   opts:["She has lived here since 2018.","She has lived here five years ago.","She lived here five years ago.","She is living here now.","She lives here."], a:1,
-   exp:"~ago는 현재완료와 함께 쓰지 않습니다."},
-
-  {type:"v", tag:"종합", multi:true, q:"어법상 <b>옳은</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["The bell rang while we were eating.","I have never seen such a big dog.","I have met her yesterday.","He is knowing the answer.","They was going home."], ans:[0,1],
-   exp:"yesterday는 과거와, know는 현재형과, They는 were와 씁니다."},
-
-  {type:"v", tag:"종합", multi:true, q:"어법상 <b>틀린</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["I am go to school now.","She have finished it.","I am going to school now.","She has finished it.","We were tired yesterday."], ans:[0,1],
-   exp:"진행형은 be동사 + 동사ing, She는 has입니다."},
-
-  {type:"v", tag:"종합", sent:"나는 이 책을 세 번 읽어 본 적이 있다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["I have read this book three times.","I read this book three times ago.","I am reading this book three times.","I will read this book three times.","I have read this book yesterday."], a:0,
-   exp:"몇 번 해 본 적이 있다는 현재완료입니다."},
-
-  {type:"v", tag:"종합", sent:"그들이 도착했을 때 나는 저녁을 먹고 있었다.", q:"우리말에 맞게 늘어놓은 것은?",
-   opts:["I was having dinner when they arrived.","I have dinner when they arrived.","I am having dinner when they arrived.","I have had dinner when they arrive.","I was have dinner when they arrived."], a:0,
-   exp:"지난 어느 때에 하고 있던 중이면 과거진행입니다."},
-
-  {type:"v", tag:"종합", q:"빈칸에 알맞은 대답은?<br><span class=\"eng\">A: How long have you known Mina? &nbsp; B: ___</span>",
-   opts:["Since middle school.","Two days ago.","Last night.","Next week.","In two hours."], a:0,
-   exp:"현재완료의 How long에는 for나 since로 답합니다."},
-
-  {type:"v", tag:"종합", sent:"I ___ TV when the power went out.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["was watching","watch","have watched","am watching","will watch"], a:0, eng:true,
-   ko:"전기가 나갔을 때 나는 TV를 보고 있었다.",
-   exp:"지난 어느 때에 하고 있던 중 → 과거진행"},
-
-  {type:"v", tag:"종합", sent:"She has been busy ___ last week.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["since","for","ago","at","during"], a:0, eng:true,
-   ko:"그녀는 지난주부터 바빴다.",
-   exp:"언제부터인지를 말하면 <b>since</b>입니다."},
-
-  {type:"v", tag:"종합", sent:"We have waited ___ two hours.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["for","since","ago","from","by"], a:0, eng:true,
-   ko:"우리는 두 시간 동안 기다렸다.",
-   exp:"얼마 동안인지를 말하면 <b>for</b>입니다."},
-
-  {type:"v", tag:"종합", q:"빈칸에 알맞은 것은?<br><span class=\"eng\">A: ___ you finished your homework yet? &nbsp; B: No, not yet.</span>",
-   opts:["Have","Did","Are","Do","Were"], a:0,
-   exp:"yet(아직)은 현재완료와 어울립니다."},
-
-  {type:"v", tag:"종합", q:"보통 <b>진행형으로 쓰지 않는</b> 동사는?",
-   opts:["know","run","eat","read","play"], a:0,
-   exp:"마음이나 상태를 나타내는 know·like·want는 진행형으로 잘 쓰지 않습니다."},
-
-  {type:"v", tag:"종합", multi:true, q:"<b>현재완료</b>와 어울리는 말을 모두 고르세요. (여러 개)",
-   opts:["since 2020","for three years","yesterday","last week","two days ago"], ans:[0,1],
-   exp:"지난 때를 못 박는 말은 현재완료와 함께 쓰지 않습니다."},
-
-  {type:"v", tag:"종합", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">Yesterday I ⓐ ___ tired, so I went to bed early. Now I ⓑ ___ fine.</span>",
-   opts:["was – feel","am – felt","have been – feel","was – am feeling","were – feel"], a:0,
-   exp:"Yesterday는 과거 was, Now는 현재 feel입니다. feel은 여기서 진행형으로 쓰지 않습니다."}
+  {type:"v", tag:"종합", eng:true, q:"이 어법 다음으로 이어지는 어법은?",
+   opts:["진행형 · ~하는 중이다","명사의 수와 양","관사","감탄사","비교급"], a:0,
+   exp:"현재·과거·미래를 잡았으면 다음은 <b>진행형(04-02)</b>입니다. ‘~하는 중’을 더합니다."}
 ];
+
+/* ---------- LEVEL 4 늘린 문제 ---------- */
+var X4 = [
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"He has a dog.을 과거로 바꾸면?",
+   opts:["He had a dog.","He haved a dog.","He has had a dog.","He will have a dog.","He is having a dog."], a:0,
+   exp:"have → had"},
+
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"We are students.를 과거로 바꾸면?",
+   opts:["We were students.","We was students.","We will be students.","We been students.","We are been students."], a:0,
+   exp:"are → were"},
+
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"I don’t like it.을 과거로 바꾸면?",
+   opts:["I didn’t like it.","I don’t liked it.","I didn’t liked it.","I won’t like it.","I wasn’t like it."], a:0,
+   exp:"현재의 부정 don’t → 과거의 부정 didn’t"},
+
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"Does he work here?를 과거로 바꾸면?",
+   opts:["Did he work here?","Did he works here?","Does he worked here?","Was he work here?","Will he work here?"], a:0,
+   exp:"Does → Did, 뒤는 동사원형 그대로입니다."},
+
+  {type:"n", tag:"때 가려 쓰기", multi:true, eng:true, q:"과거형이 바른 것을 모두 고르세요. (여러 개)",
+   opts:["write → wrote","read → read","put → put","swim → swimmed","find → finded"], ans:[0,1,2],
+   exp:"swim → swam, find → found입니다. read와 put은 모양이 같습니다."},
+
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"모양이 바뀌지 <b>않는</b> 과거형은?",
+   opts:["put","go","eat","buy","see"], a:0,
+   exp:"put · cut · read · hit은 현재와 과거의 모양이 같습니다."},
+
+  {type:"n", tag:"때 가려 쓰기", eng:true, q:"다음 중 현재형에 -s를 붙여야 하는 주어는?",
+   opts:["My sister","I","You","We","They"], a:0,
+   exp:"He·She·It과 같은 한 사람·한 개일 때만 붙입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"We are going to watch a movie.와 뜻이 가장 가까운 문장은?",
+   opts:["We will watch a movie.","We watched a movie.","We watch a movie.","We were watching a movie.","We have watched a movie."], a:0,
+   exp:"be going to = will"},
+
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">She ___ going to join the club.</span>",
+   opts:["is","are","am","be","will"], a:0,
+   exp:"주어가 She이므로 is입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"빈칸에 알맞은 말은?<br><span class=\"eng\">Let’s wait here until he ___ back.</span>",
+   opts:["comes","will come","came","come","will comes"], a:0,
+   exp:"until도 때를 말하는 자리라 현재형이 미래를 대신합니다."},
+
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"I will not go.를 줄여 쓰면?",
+   opts:["I won’t go.","I willn’t go.","I don’t go.","I didn’t go.","I amn’t go."], a:0,
+   exp:"will not → won’t"},
+
+  {type:"a", tag:"바꿔 쓰기", eng:true, q:"다음 중 앞으로의 일을 말하지 <b>않는</b> 문장은?",
+   opts:["I walked to school.","I will walk to school.","I am going to walk to school.","I am walking to school tomorrow.","I’ll walk to school."], a:0,
+   exp:"walked는 지난 일입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", multi:true, eng:true, q:"미래를 말하는 문장을 모두 고르세요. (여러 개)",
+   opts:["I will see you later.","We are going to leave soon.","She’ll be back at six.","He left an hour ago.","They were here."], ans:[0,1,2],
+   exp:"’ll은 will을 줄인 것입니다."},
+
+  {type:"v", tag:"종합", eng:true, q:"다음 글의 빈칸에 알맞은 말은?<br><span class=\"eng\">I ___ my homework after dinner yesterday. Then I went to bed.</span>",
+   opts:["did","do","will do","does","am doing"], a:0,
+   exp:"yesterday와 went가 지난 일임을 알려 줍니다."},
+
+  {type:"v", tag:"종합", eng:true, q:"다음 글의 빈칸에 알맞은 말은?<br><span class=\"eng\">Next Monday ___ a holiday. We don’t have school.</span>",
+   opts:["will be","was","is를 쓰면 앞으로의 일이라는 뜻이 약하다","were","be"], a:0,
+   exp:"Next Monday → 미래"},
+
+  {type:"v", tag:"종합", eng:true, q:"다음 중 <b>바른</b> 문장은?",
+   opts:["I will tell you when she arrives.","I will tell you when she will arrive.","I told you when she will arrive.","I will told you when she arrives.","I will tell you when she arrived."], a:0,
+   exp:"때를 말하는 when 자리에는 현재형을 씁니다."},
+
+  {type:"v", tag:"종합", eng:true, q:"우리말에 맞게 영어로 쓴 것은?<br>— 우리는 다음 달에 새 집으로 이사할 것이다",
+   opts:["We are going to move to a new house next month.","We moved to a new house next month.","We move to a new house next month를 쓰면 뜻이 약하다","We will moved to a new house.","We are move to a new house."], a:0,
+   exp:"이미 정해 둔 앞일은 be going to로 말합니다."},
+
+  {type:"v", tag:"종합", multi:true, eng:true, q:"때가 바르게 쓰인 문장을 모두 고르세요. (여러 개)",
+   opts:["He will arrive soon.","She called me last night.","They play tennis on Sundays.","He will arrived soon.","She call me last night."], ans:[0,1,2],
+   exp:"will 뒤에는 동사원형, 지난 일에는 과거형입니다."},
+
+  {type:"v", tag:"종합", eng:true, q:"현재 · 과거 · 미래를 한눈에 정리하면?",
+   opts:["동사 그대로 · -ed나 불규칙 · will + 동사원형","-s · -ed · -ing","-ing · -ed · to","will · do · have","be · do · have"], a:0,
+   exp:"이 세 모양이 뼈대입니다. 여기에 ‘~하는 중’을 더하면 진행형이 됩니다."},
+
+  {type:"v", tag:"종합", eng:true, q:"때를 틀리지 않으려면 무엇을 먼저 찾아야 할까요?",
+   opts:["때를 알려 주는 말","가장 긴 낱말","문장의 끝","주어의 이름","물음표"], a:0,
+   exp:"yesterday · every day · tomorrow를 먼저 찾고, 거기에 동사를 맞춥니다."}
+];
+
+/* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
+function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.concat(a.filter(function(q){return q.type===t;}), b.filter(function(q){return q.type===t;})); },[]); }
+L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 때를 한글로 잡기", desc:"한글로 이해 24 · 쉬운 영어 16 · 현재·과거·미래와 진행 · 현재완료 개념 · 초등도 가능", qs:L1, typeLabels:{n:"한글로 이해",a:"쉬운 영어"}},
-  2:{name:"Level 2 · 때 가리기와 함정", desc:"쉬운 낱말로 때 가리기 · 함정 문제로 개념 굳히기 · 모양 만들기 · 초등도 가능", qs:L2, typeLabels:{n:"때 가리기",a:"함정 가리기",v:"모양 만들기"}},
-  3:{name:"Level 3 · 중1 학교 시험형", desc:"빈칸 채우기 · 틀린 곳 고치기 · 대화와 배열 · 현재완료는 아주 간단한 것만", qs:L3, typeLabels:{n:"빈칸",a:"고치기",v:"대화와 배열"}},
-  4:{name:"Level 4 · 모든 때 아우르기", desc:"때 가려 쓰기 · 바꿔 쓰기 · for와 since · have gone·have been까지", qs:L4, typeLabels:{n:"때 가려 쓰기",a:"바꿔 쓰기",v:"종합"}}
+  1:{name:"Level 1 · 때를 한글로 잡기", desc:"한글로 이해 24 · 쉬운 영어 16 · 현재[지금·늘 그런 일] · 과거[지난 일] · 미래[앞으로 할 일] 셋만 · 동사가 때를 알려 준다 · 초등도 가능", qs:L1, typeLabels:{n:"한글로 이해",a:"쉬운 영어"}},
+  2:{name:"Level 2 · 모양 만들기와 함정", desc:"규칙 과거 -ed와 불규칙 과거 · will + 동사원형 · am·is·are와 was·were · 때를 알려 주는 말과 맞추기 · 초등도 가능", qs:L2, typeLabels:{n:"때 가리기",a:"모양 만들기",v:"함정 가리기"}},
+  3:{name:"Level 3 · 중1 학교 시험형", desc:"빈칸 채우기 · 틀린 곳 고치기 · 아니라고 말하기와 묻기(didn’t·Did·Were) · 대화와 차례 놓기", qs:L3, typeLabels:{n:"빈칸",a:"고치기",v:"대화와 배열"}},
+  4:{name:"Level 4 · 세 때 아우르기", desc:"같은 문장을 세 때로 옮기기 · 불규칙 동사 모으기 · be going to · if와 when 자리에서는 현재형이 미래를 대신한다 · 종합", qs:L4, typeLabels:{n:"때 가려 쓰기",a:"바꿔 쓰기",v:"종합"}}
 };
 
 /* ===================== 개념 화면 ===================== */
 function figLine(){
-  return '<svg class="fig" viewBox="0 0 560 128" role="img" aria-label="과거와 현재와 미래를 나타낸 시간 띠">'+
-    '<line x1="30" y1="62" x2="530" y2="62" stroke="var(--muted)" stroke-width="2" opacity="0.35"/>'+
-    '<circle cx="140" cy="62" r="8" fill="var(--rn)"/>'+
-    '<circle cx="280" cy="62" r="10" fill="var(--ra)"/>'+
-    '<circle cx="420" cy="62" r="8" fill="var(--rv, #5B6B8C)"/>'+
-    '<text x="140" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="var(--rn)">과거</text>'+
-    '<text x="280" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ra)">지금</text>'+
-    '<text x="420" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="var(--rv, #5B6B8C)">미래</text>'+
-    '<text x="140" y="92" text-anchor="middle" font-size="16" fill="var(--muted)" font-family="Newsreader, serif">ate</text>'+
-    '<text x="280" y="92" text-anchor="middle" font-size="16" fill="var(--muted)" font-family="Newsreader, serif">eat</text>'+
-    '<text x="420" y="92" text-anchor="middle" font-size="16" fill="var(--muted)" font-family="Newsreader, serif">will eat</text>'+
-    '<text x="140" y="112" text-anchor="middle" font-size="13" fill="var(--muted)">먹었다</text>'+
-    '<text x="280" y="112" text-anchor="middle" font-size="13" fill="var(--muted)">먹는다</text>'+
-    '<text x="420" y="112" text-anchor="middle" font-size="13" fill="var(--muted)">먹을 것이다</text>'+
-  '</svg>';
-}
-
-function figSpan(){
-  return '<svg class="fig" viewBox="0 0 560 200" role="img" aria-label="현재는 처음부터 끝까지, 진행은 중간만, 현재완료는 과거부터 지금까지">'+
-    '<text x="12" y="20" font-size="16" font-weight="700" fill="var(--rn)">현재 · 처음부터 끝까지 늘</text>'+
-    '<text x="548" y="20" text-anchor="end" font-size="16" fill="var(--rn)" font-family="Newsreader, serif">I eat.</text>'+
-    '<rect x="12" y="32" width="536" height="20" rx="10" fill="var(--rn-soft)" stroke="var(--rn)" stroke-width="1.5"/>'+
-    '<text x="12" y="92" font-size="16" font-weight="700" fill="var(--ra)">진행 · 지금 그 중간만</text>'+
-    '<text x="548" y="92" text-anchor="end" font-size="16" fill="var(--ra)" font-family="Newsreader, serif">I am eating.</text>'+
-    '<line x1="12" y1="114" x2="548" y2="114" stroke="var(--muted)" stroke-width="2" opacity="0.3"/>'+
-    '<rect x="220" y="104" width="120" height="20" rx="10" fill="var(--ra-soft)" stroke="var(--ra)" stroke-width="1.5"/>'+
-    '<text x="12" y="164" font-size="16" font-weight="700" fill="var(--rv, #5B6B8C)">현재완료 · 과거에서 지금까지</text>'+
-    '<text x="548" y="164" text-anchor="end" font-size="16" fill="var(--rv, #5B6B8C)" font-family="Newsreader, serif">I have eaten.</text>'+
-    '<line x1="12" y1="186" x2="530" y2="186" stroke="var(--muted)" stroke-width="2" opacity="0.3"/>'+
-    '<line x1="120" y1="186" x2="390" y2="186" stroke="var(--rv, #5B6B8C)" stroke-width="4"/>'+
-    '<polygon points="390,178 408,186 390,194" fill="var(--rv, #5B6B8C)"/>'+
+  var items=[["과거","지난 일 · 어제",96],["현재","지금 · 날마다",280],["미래","앞으로 · 내일",464]];
+  return '<svg class="fig" viewBox="0 0 560 120" role="img" aria-label="과거 현재 미래를 한 줄에 놓은 그림">'+
+    '<line x1="30" y1="52" x2="530" y2="52" stroke="var(--rn)" stroke-width="2" opacity="0.5"/>'+
+    items.map(function(x){
+      return '<circle cx="'+x[2]+'" cy="52" r="9" fill="var(--rn)"/>'+
+             '<text x="'+x[2]+'" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="var(--rn)">'+x[0]+'</text>'+
+             '<text x="'+x[2]+'" y="108" text-anchor="middle" font-size="12.5" fill="var(--muted)">'+x[1]+'</text>';
+    }).join('')+
   '</svg>';
 }
 
 function learn1(){
   return ''+
   '<h2>LEVEL 1 · 때를 한글로 잡기</h2>'+
-  '<p class="lead">영어는 일이 <b>언제</b> 일어났는지에 따라 동사의 모양이 바뀝니다. 이것을 <b>시제</b>, 곧 ‘때’라고 합니다. 먼저 우리말로 확실히 잡고 갑니다.</p>'+
+  '<p class="lead">영어의 때는 <b>셋</b>뿐입니다 — <b>현재 · 과거 · 미래</b>. 그리고 때를 알려 주는 것은 언제나 <b>동사</b>입니다.</p>'+
   figLine()+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>① 기본은 세 가지 — 현재 · 과거 · 미래</span>'+
-    '<div class="ex">나는 날마다 아침을 먹는다.<span class="k">현재 — I eat breakfast every day.</span></div>'+
-    '<div class="ex">나는 어제 아침을 먹었다.<span class="k">과거 — I ate breakfast yesterday.</span></div>'+
-    '<div class="ex">나는 내일 아침을 먹을 것이다.<span class="k">미래 — I will eat breakfast tomorrow.</span></div>'+
+  '<div class="trio">'+
+    '<div class="role r-n"><span class="t">현재</span><span class="m">지금 · 날마다</span><span class="e">나는 밥을 <b>먹는다</b></span></div>'+
+    '<div class="role r-a"><span class="t">과거</span><span class="m">지난 일</span><span class="e">나는 밥을 <b>먹었다</b></span></div>'+
+    '<div class="role r-v"><span class="t">미래</span><span class="m">앞으로 할 일</span><span class="e">나는 밥을 <b>먹을 것이다</b></span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>② 현재와 진행은 이렇게 다릅니다</span>'+
-    figSpan()+
-    '<p><b>현재</b>는 처음부터 끝까지 <b>늘</b> 그렇다는 말이고, <b>진행</b>은 그 가운데 <b>지금 이 토막</b>만 가리킵니다.</p>'+
-    '<div class="swap"><span>늘 하는 일</span><span class="ar">→</span><span class="good">I eat breakfast.</span></div>'+
-    '<div class="swap"><span>지금 하는 중</span><span class="ar">→</span><span class="good">I am eating breakfast.</span></div>'+
-    '<p>진행의 모양은 <b>be동사 + 동사ing</b>입니다.</p>'+
+    '<span class="bh"><i class="dot d-n"></i>현재는 ‘지금’만이 아닙니다</span>'+
+    '<div class="ex">나는 날마다 책을 <u class="hl">읽는다</u>.<span class="k">되풀이하는 일</span></div>'+
+    '<div class="ex">해는 동쪽에서 <u class="hl">뜬다</u>.<span class="k">언제나 변하지 않는 사실</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>③ 현재완료 — 현재인데 과거까지 끌고 옵니다</span>'+
-    '<p>현재완료는 <b>과거 + 현재</b>입니다. 일은 지난 때에 있었지만, 눈은 <b>지금</b>을 봅니다.</p>'+
-    '<div class="ex">나는 그 책을 잃어버렸다.<span class="k">그래서 지금도 없다 — I have lost the book.</span></div>'+
-    '<div class="ex">나는 3년째 이 학교에 다닌다.<span class="k">지난 때부터 지금까지 — I have been here for three years.</span></div>'+
-    '<p>모양은 <b>have(has) + 과거분사[동사+ed / 형용사 역할]</b>입니다.</p>'+
+    '<span class="bh"><i class="dot d-a"></i>때를 알려 주는 말</span>'+
+    '<div class="swap"><span>어제 · 지난주 · ~전에</span><span class="ar">→</span><span class="good">과거</span></div>'+
+    '<div class="swap"><span>날마다 · 늘 · 보통</span><span class="ar">→</span><span class="good">현재</span></div>'+
+    '<div class="swap"><span>내일 · 다음 주 · 곧</span><span class="ar">→</span><span class="good">미래</span></div>'+
   '</div>'+
-  '<div class="tip"><span class="h">1단계에서 챙길 것</span>때는 <b>현재 · 과거 · 미래</b> 셋이 뼈대이고, 여기에 <b>진행</b>(지금 중간만)과 <b>현재완료</b>(과거에서 지금까지)가 더해집니다.</div>';
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>쉬운 영어로 보기</span>'+
+    '<div class="ex">I <u class="hl">eat</u> breakfast.<span class="k">현재</span></div>'+
+    '<div class="ex">I <u class="hl">ate</u> breakfast.<span class="k">과거</span></div>'+
+    '<div class="ex">I <u class="hl">will eat</u> breakfast.<span class="k">미래</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">이 어법에서 다루는 것</span>현재 · 과거 · 미래 <b>셋만</b> 다룹니다. ‘~하는 중이다’는 <b>진행형(04-02)</b>에서 따로 배웁니다.</div>';
 }
 
 function learn2(){
   return ''+
-  '<h2>LEVEL 2 · 때 가리기와 함정</h2>'+
-  '<p class="lead">문장 안에 <b>때를 알려 주는 말</b>이 숨어 있습니다. 그 말만 찾으면 동사의 모양이 정해집니다. 자주 빠지는 함정도 함께 봅니다.</p>'+
+  '<h2>LEVEL 2 · 모양 만들기와 함정</h2>'+
+  '<p class="lead">때마다 동사의 모양이 정해져 있습니다. 규칙 셋만 익히면 됩니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>때를 알려 주는 말</span>'+
-    '<div class="swap"><span>now · Look! · Listen!</span><span class="ar">→</span><span class="good">be동사 + 동사ing</span></div>'+
-    '<div class="swap"><span>every day · always</span><span class="ar">→</span><span class="good">현재형</span></div>'+
-    '<div class="swap"><span>yesterday · last ~ · ~ago</span><span class="ar">→</span><span class="good">과거형</span></div>'+
-    '<div class="swap"><span>tomorrow · next ~</span><span class="ar">→</span><span class="good">will + 동사원형</span></div>'+
+    '<span class="bh"><i class="dot d-n"></i>현재 — 주어가 한 사람이면 -s</span>'+
+    '<div class="ex">I <u class="hl">play</u>. / He <u class="hl">plays</u>.<span class="k">He · She · It에만 붙습니다</span></div>'+
+    '<div class="ex">go → <u class="hl">goes</u> · study → <u class="hl">studies</u> · watch → <u class="hl">watches</u></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>함정 하나 — 늘 그런 일은 진행형이 아닙니다</span>'+
-    '<div class="swap"><span>The sun is rising in the east.</span><span class="ar">✕</span><span class="good">The sun rises in the east.</span></div>'+
-    '<p>해가 뜨는 것처럼 <b>언제나 변하지 않는 일</b>은 현재형으로 씁니다.</p>'+
+    '<span class="bh"><i class="dot d-a"></i>과거 — -ed 아니면 통째로 바뀜</span>'+
+    '<div class="swap"><span>그냥 -ed</span><span class="ar">→</span><span class="good">play → played · want → wanted</span></div>'+
+    '<div class="swap"><span>e로 끝나면 -d</span><span class="ar">→</span><span class="good">like → liked</span></div>'+
+    '<div class="swap"><span>자음 + y</span><span class="ar">→</span><span class="good">study → studied</span></div>'+
+    '<div class="swap"><span>통째로 바뀜</span><span class="ar">→</span><span class="good">go → went · eat → ate · buy → bought</span></div>'+
+    '<div class="ex">am·is → <u class="hl a">was</u> / are → <u class="hl a">were</u></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>함정 둘 — 마음을 나타내는 말도 진행형이 아닙니다</span>'+
-    '<div class="swap"><span>I am knowing him.</span><span class="ar">✕</span><span class="good">I know him.</span></div>'+
-    '<p>know · like · want처럼 마음을 나타내는 말은 진행형으로 쓰지 않습니다.</p>'+
+    '<span class="bh"><i class="dot d-v"></i>미래 — will + 동사원형</span>'+
+    '<div class="ex">I <u class="hl v">will go</u> there.<span class="k">will goes (✕) · will went (✕)</span></div>'+
+    '<p>will 뒤에는 <b>아무것도 붙지 않은 동사</b>가 옵니다. 주어가 누구든 똑같습니다.</p>'+
   '</div>'+
-  '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>함정 셋 — ing와 ed 만들기</span>'+
-    '<div class="swap"><span>run · swim</span><span class="ar">→</span><span class="good">running · swimming</span></div>'+
-    '<div class="swap"><span>ride · come</span><span class="ar">→</span><span class="good">riding · coming</span></div>'+
-    '<div class="swap"><span>study</span><span class="ar">→</span><span class="good">studied</span></div>'+
-    '<div class="swap"><span>go · eat</span><span class="ar">→</span><span class="good">went · ate</span></div>'+
-  '</div>'+
-  '<div class="tip"><span class="h">외우는 한 줄</span>때를 알려 주는 말을 <b>먼저 찾고</b>, 그다음에 동사의 모양을 고릅니다.</div>';
+  '<div class="tip"><span class="h">가장 많이 나오는 함정</span>didn’t와 Did 뒤에도 <b>동사원형</b>이 옵니다. didn’t went (✕) · Did you went? (✕)</div>';
 }
 
 function learn3(){
   return ''+
   '<h2>LEVEL 3 · 중1 학교 시험형</h2>'+
-  '<p class="lead">학교 시험에 그대로 나오는 자리입니다. 빈칸 채우기, 틀린 곳 고치기, 대화 완성 세 가지로 익힙니다. 현재완료는 가장 쉬운 것만 봅니다.</p>'+
+  '<p class="lead">시험은 <b>때를 알려 주는 말</b>과 <b>동사의 모양</b>이 맞는지를 묻습니다. 자리는 넷입니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>시험에서 자주 묻는 곳</span>'+
-    '<div class="swap"><span>She go to school.</span><span class="ar">✕</span><span class="good">She goes to school.</span></div>'+
-    '<div class="swap"><span>They was playing.</span><span class="ar">✕</span><span class="good">They were playing.</span></div>'+
-    '<div class="swap"><span>He didn\'t came.</span><span class="ar">✕</span><span class="good">He didn\'t come.</span></div>'+
-    '<div class="swap"><span>We are study now.</span><span class="ar">✕</span><span class="good">We are studying now.</span></div>'+
+    '<span class="bh"><i class="dot d-n"></i>하나 — 빈칸은 때 말을 먼저 찾기</span>'+
+    '<div class="ex">We took a lot of pictures <u class="hl">last summer</u>.<span class="k">last summer를 보고 과거형을 고릅니다</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>과거진행 — ~할 때 ~하고 있었다</span>'+
-    '<div class="ex">I <u class="hl a">was watching</u> TV when you called.<span class="k">네가 전화했을 때 나는 TV를 보고 있었다</span></div>'+
-    '<p>지난 어느 때에 하고 있던 중이면 <b>was · were + 동사ing</b>입니다.</p>'+
+    '<span class="bh"><i class="dot d-a"></i>둘 — 아니라고 말하기와 묻기</span>'+
+    '<div class="swap"><span>be동사</span><span class="ar">→</span><span class="good">wasn’t · weren’t / Was · Were</span></div>'+
+    '<div class="swap"><span>일반동사</span><span class="ar">→</span><span class="good">didn’t + 동사원형 / Did + 주어 + 동사원형</span></div>'+
+    '<div class="ex">Did you <u class="hl a">finish</u> it? — Yes, I did.<span class="k">물은 말 그대로 답합니다</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>현재완료 — 시험에 나오는 만큼만</span>'+
-    '<div class="ex">She <u class="hl">has lived</u> here since 2019.<span class="k">2019년부터 지금까지</span></div>'+
-    '<div class="ex">I <u class="hl">have never been</u> to Japan.<span class="k">가 본 적이 한 번도 없다</span></div>'+
-    '<p class="warn">yesterday · last week · ~ago와는 <b>함께 쓰지 않습니다.</b></p>'+
+    '<span class="bh"><i class="dot d-v"></i>셋 — 고치기 문제의 단골</span>'+
+    '<div class="ex">She <u class="hl v">go</u> to the library yesterday. (✕)<span class="k">→ went</span></div>'+
+    '<div class="ex">My brother <u class="hl v">study</u> every day. (✕)<span class="k">→ studies</span></div>'+
+    '<div class="ex">I will <u class="hl v">visited</u> my aunt. (✕)<span class="k">→ visit</span></div>'+
   '</div>'+
-  '<div class="tip"><span class="h">시험에서 볼 곳</span>주어가 <b>하나인지 여럿인지</b>, 때가 <b>언제인지</b>, 그리고 <b>조동사 뒤에는 동사원형</b> — 이 세 곳입니다.</div>';
+  '<div class="tip"><span class="h">대화 문제</span>물은 때와 <b>같은 때</b>로 답합니다. What did you do? — I went … / What will you do? — I will …</div>';
 }
 
 function learn4(){
   return ''+
-  '<h2>LEVEL 4 · 모든 때 아우르기</h2>'+
-  '<p class="lead">마지막입니다. 다섯 가지 때를 한자리에 놓고 가려 쓰며, for와 since, have gone과 have been까지 아울러 봅니다.</p>'+
+  '<h2>LEVEL 4 · 세 때 아우르기</h2>'+
+  '<p class="lead">같은 문장을 세 때로 옮겨 보고, 미래를 말하는 또 다른 길까지 봅니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>다섯 가지를 한자리에</span>'+
-    '<div class="ex">I eat lunch at noon.<span class="k">현재 — 늘 그렇다</span></div>'+
-    '<div class="ex">I ate lunch at noon.<span class="k">과거 — 이미 끝났다</span></div>'+
-    '<div class="ex">I will eat lunch at noon.<span class="k">미래 — 아직 오지 않았다</span></div>'+
-    '<div class="ex">I am eating lunch now.<span class="k">진행 — 지금 그 중간</span></div>'+
-    '<div class="ex">I have eaten lunch.<span class="k">현재완료 — 먹어서 지금 배부르다</span></div>'+
+    '<span class="bh"><i class="dot d-n"></i>같은 문장을 세 때로</span>'+
+    '<div class="swap"><span>I eat.</span><span class="ar">→</span><span class="good">I ate. → I will eat.</span></div>'+
+    '<div class="swap"><span>She is happy.</span><span class="ar">→</span><span class="good">She was happy. → She will be happy.</span></div>'+
+    '<div class="swap"><span>I don’t like it.</span><span class="ar">→</span><span class="good">I didn’t like it. → I won’t like it.</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>for와 since</span>'+
-    '<div class="swap"><span>얼마 <b>동안</b></span><span class="ar">→</span><span class="good">for three years</span></div>'+
-    '<div class="swap"><span>언제<b>부터</b></span><span class="ar">→</span><span class="good">since 2020</span></div>'+
+    '<span class="bh"><i class="dot d-a"></i>미래를 말하는 또 다른 길 — be going to</span>'+
+    '<div class="ex">I <u class="hl a">am going to</u> visit her.<span class="k">= I will visit her.</span></div>'+
+    '<p>be 자리에는 주어에 맞는 <b>am · is · are</b>를 넣습니다. 이미 정해 둔 일에 잘 어울립니다.</p>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>have gone과 have been</span>'+
-    '<div class="swap"><span>He has gone to Canada.</span><span class="ar">=</span><span class="good">가서 지금 여기 없다</span></div>'+
-    '<div class="swap"><span>He has been to Canada.</span><span class="ar">=</span><span class="good">가 본 적이 있다(지금은 여기 있다)</span></div>'+
+    '<span class="bh"><i class="dot d-v"></i>현재형이 미래를 대신하는 자리</span>'+
+    '<div class="ex">If it <u class="hl v">rains</u> tomorrow, we will stay home.<span class="k">if 자리 · will rains (✕)</span></div>'+
+    '<div class="ex">I will call you when I <u class="hl v">get</u> home.<span class="k">when 자리</span></div>'+
+    '<p>때나 조건을 말하는 자리에서는 <b>미래라도 현재형</b>으로 씁니다. 시험 단골입니다.</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">마무리 한 줄</span>때를 알려 주는 말과 동사의 모양이 <b>서로 맞는지</b>만 살피면 됩니다.</div>';
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>모양이 안 바뀌는 과거형</span>'+
+    '<div class="ex">put → put · cut → cut · read → read · hit → hit<span class="k">읽는 소리만 달라지기도 합니다</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">다음 어법</span>세 때를 잡았으면 다음은 <b>진행형(04-02) ~하는 중이다</b>입니다. 여기에 ‘지금 이어지는 중’이 더해집니다.</div>';
 }
 
 var LVCHEER = {
-  1:"때가 무엇인지 한글로 또렷해졌어요. 2단계로 가 봅니다.",
-  2:"함정을 알아보는 눈이 생겼습니다. 3단계는 학교 시험형입니다.",
-  3:"시험에 나오는 자리를 손에 익혔어요. 마지막 단계만 남았습니다.",
-  4:"현재부터 현재완료까지 모두 해냈습니다. 이제 때는 자신 있습니다!"
+  1:"현재 · 과거 · 미래 세 때를 한글로 잡았어요. 2단계에서 영어 모양을 만듭니다.",
+  2:"-ed와 불규칙, will까지 익혔습니다. 이제 때 말만 보면 동사가 보일 거예요.",
+  3:"didn’t와 Did, Were까지 넘었습니다. 마지막 한 단계 남았습니다.",
+  4:"세 때를 끝까지 해냈습니다. 다음은 진행형에서 ‘~하는 중’을 더합니다."
 };
 
 function renderLearn(){

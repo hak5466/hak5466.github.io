@@ -652,15 +652,15 @@ var L2 = [
    ko:"내일 공원에서 음악회가 있을 것이다.",
    exp:"앞으로의 일 → <b>There will be</b>"},
 
-  {type:"n", tag:"때와 모양", sent:"There ___ some bread and two eggs in the basket.", q:"빈칸에 알맞은 것을 고르세요.",
+  {type:"n", tag:"때와 모양", sent:"There ___ some bread in the basket.", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["is","are","were","have","has"], a:0, eng:true,
-   ko:"바구니에 빵 조금과 달걀 두 개가 있다.",
-   exp:"바로 뒤에 오는 말(some bread)에 맞춥니다 → <b>is</b>"},
+   ko:"바구니에 빵이 조금 있다.",
+   exp:"bread는 셀 수 없는 말 → <b>is</b>"},
 
-  {type:"n", tag:"때와 모양", sent:"There ___ two eggs and some bread in the basket.", q:"빈칸에 알맞은 것을 고르세요.",
+  {type:"n", tag:"때와 모양", sent:"There ___ two eggs in the basket.", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["are","is","was","have","has"], a:0, eng:true,
-   ko:"바구니에 달걀 두 개와 빵 조금이 있다.",
-   exp:"바로 뒤가 two eggs이므로 <b>are</b>입니다. 차례만 바뀌어도 모양이 달라집니다."},
+   ko:"바구니에 달걀 두 개가 있다.",
+   exp:"two eggs는 여럿 → <b>are</b>"},
 
   {type:"n", tag:"때와 모양", q:"줄임말을 바르게 쓴 것은?",
    opts:["There is → There's","There are → There're가 가장 바른 표기","There was → There'was","There is not → There no","There are not → There not"], a:0,
@@ -814,20 +814,20 @@ var L3 = [
    ko:"학교 앞에 오래된 나무가 한 그루 있다.",
    exp:"an old tree(하나) → <b>is</b>"},
 
-  {type:"n", tag:"빈칸", sent:"There ___ two windows and a door in this room.", q:"빈칸에 알맞은 것을 고르세요.",
+  {type:"n", tag:"빈칸", sent:"There ___ two windows in this room.", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["are","is","was","have","has"], a:0, eng:true,
-   ko:"이 방에는 창문 두 개와 문 하나가 있다.",
-   exp:"바로 뒤가 two windows → <b>are</b>"},
+   ko:"이 방에는 창문이 두 개 있다.",
+   exp:"two windows는 여럿 → <b>are</b>"},
 
   {type:"n", tag:"빈칸", sent:"There ___ no clouds in the sky yesterday.", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["were","was","are","is","did"], a:0, eng:true,
    ko:"어제 하늘에는 구름이 하나도 없었다.",
    exp:"no clouds(여럿) + 지난 일 → <b>were</b>"},
 
-  {type:"n", tag:"빈칸", sent:"There ___ a cat and two dogs in the yard.", q:"빈칸에 알맞은 것을 고르세요.",
+  {type:"n", tag:"빈칸", sent:"There ___ a cat in the yard.", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["is","are","were","have","has"], a:0, eng:true,
-   ko:"마당에 고양이 한 마리와 개 두 마리가 있다.",
-   exp:"바로 뒤가 a cat → <b>is</b>"},
+   ko:"마당에 고양이가 한 마리 있다.",
+   exp:"a cat은 하나 → <b>is</b>"},
 
   {type:"n", tag:"빈칸", sent:"___ there anything in the box?", q:"빈칸에 알맞은 것을 고르세요.",
    opts:["Is","Are","Does","Do","Has"], a:0, eng:true,
@@ -889,9 +889,9 @@ var L3 = [
    opts:["isn't","aren't","doesn't","wasn't not","haven't"], a:0, eng:true,
    exp:"milk는 셀 수 없음 → There <b>isn't</b> any milk."},
 
-  {type:"a", tag:"고치기", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">**There is** my dog under the table.</span>",
-   opts:["My dog is","There are","Is there","There was","It is there"], a:0, eng:true,
-   exp:"정해진 것(my dog)은 <b>My dog is</b> under the table.로 말합니다."},
+  {type:"a", tag:"고치기", q:"다음 문장을 바르게 고친 것은?<br><span class=\"eng\">There is my dog under the table.</span>",
+   opts:["My dog is under the table.","There are my dog under the table.","There was my dog under the table.","There has my dog under the table.","Is there my dog under the table?"], a:0, eng:true,
+   exp:"my dog은 <b>정해진 것</b>이라 There로 꺼내지 않습니다. 정해진 것이 어디 있는지는 <b>My dog is ~</b>로 말합니다."},
 
   {type:"a", tag:"고치기", q:"다음 중 어법상 옳은 문장은?",
    opts:["There is a lot of water in the pool.","There are a lot of water in the pool.","There have a lot of water in the pool.","There is a lot of waters in the pool.","There was a lot of waters in the pool."], a:0,
@@ -963,9 +963,9 @@ var L3 = [
    opts:["Is there a problem?","There are no eggs left.","There was a lot of noise.","There were a lot of noise.","There is many people."], ans:[0,1,2],
    exp:"noise는 셀 수 없는 말이라 was, many people은 여럿이라 are가 맞습니다."},
 
-  {type:"v", tag:"대화와 배열", hard:true, q:"다음 글의 빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">In my room ⓐ ___ a bed and a desk. ⓑ ___ also two windows.</span>",
+  {type:"v", tag:"대화와 배열", hard:true, q:"다음 글의 빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">In my room ⓐ ___ a big bed. ⓑ ___ also two windows.</span>",
    opts:["there is – There are","there are – There is","there has – There have","there is – There is","there are – There are"], a:0,
-   exp:"ⓐ 바로 뒤가 a bed → is ⓑ two windows → are"},
+   exp:"ⓐ a big bed는 하나 → <b>is</b> · ⓑ two windows는 여럿 → <b>are</b>"},
 
   {type:"v", tag:"대화와 배열", hard:true, q:"다음 중 어법상 <b>틀린</b> 문장은?",
    opts:["There are a bread on the table.","There is some bread on the table.","There are two pieces of bread on the table.","There isn't any bread on the table.","Is there any bread on the table?"], a:0,
@@ -1060,9 +1060,9 @@ var L4 = [
    opts:["no","any","not","some","much"], a:0,
    exp:"not any = <b>no</b>"},
 
-  {type:"a", tag:"바꿔 쓰기", q:"두 문장의 뜻이 같아지도록 빈칸에 알맞은 것은?<br><span class=\"eng\">I have no money now. = There is ___ money in my pocket.</span>",
-   opts:["no","any","some","a","not"], a:0,
-   exp:"‘하나도 없다’ → There is <b>no</b> money."},
+  {type:"a", tag:"바꿔 쓰기", q:"‘저기 있네!’가 되도록 바르게 쓴 것은?", eng:true,
+   opts:["There it is!","There is it!","It there is!","Is there it!","There has it!"], a:0,
+   exp:"손으로 가리키며 말하는 there입니다. <b>대명사는 is 앞</b>에 옵니다. There <b>it</b> is! · There <b>he</b> is! · There <b>you</b> are! (There is it. ✕)"},
 
   {type:"a", tag:"바꿔 쓰기", q:"우리말을 영어로 바르게 옮긴 것은?<br><span class=\"eng\">‘내 방에는 창문이 두 개 있다.’</span>",
    opts:["There are two windows in my room.","There is two windows in my room.","My room have two windows.","There have two windows in my room.","Two windows there are in my room."], a:0,
@@ -1130,15 +1130,15 @@ var L4 = [
 
   {type:"v", tag:"종합", multi:true, q:"어법상 옳은 문장을 모두 고르세요. (여러 개)",
    opts:["There is a spoon and two forks.","My sister has a doll.","The dolls are in the box.","There have a spoon.","There is the dolls in the box."], ans:[0,1,2],
-   exp:"There 뒤에는 be동사, 정해진 것은 The ~ is/are로 말합니다."},
+   exp:"a spoon and two forks처럼 둘 이상이 이어지면 <b>바로 뒤의 말</b>(a spoon)에 맞춰 is를 씁니다. 정해진 것은 The dolls <b>are</b> ~로 말합니다."},
 
   {type:"v", tag:"종합", multi:true, q:"빈칸에 <b>There is</b>를 넣을 수 있는 문장을 모두 고르세요. (여러 개)",
    opts:["___ a bus stop near here.","___ some cheese in the fridge.","___ something under the chair.","___ two buses at the stop.","___ many people here."], ans:[0,1,2],
    exp:"하나이거나 셀 수 없는 말 앞에는 There is입니다."},
 
-  {type:"v", tag:"종합", hard:true, q:"다음 대화에서 어법상 <b>틀린</b> 부분이 있는 것은?",
-   opts:["B: Yes, there have three.","A: Are there any banks near here?","B: Yes, there are three.","A: Is there a hospital, too?","B: No, there isn't."], a:0,
-   exp:"there 뒤에는 be동사를 씁니다 → Yes, there <b>are</b> three."},
+  {type:"v", tag:"종합", hard:true, q:"다음 중 어법상 <b>틀린</b> 문장은?", eng:true,
+   opts:["There is it on the desk.","There it is!","There is a pen on the desk.","There he is!","There is the bus!"], a:0,
+   exp:"<b>There is it.</b>은 쓰지 않습니다. 가리키며 말할 때 <b>대명사는 is 앞</b>에 옵니다(There it is!). 명사는 is 뒤에 옵니다(There is the bus!)."},
 
   {type:"v", tag:"종합", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">ⓐ ___ two chairs in the room yesterday, but now ⓑ ___ only one.</span>",
    opts:["there were – there is","there was – there are","there are – there was","there were – there are","there is – there were"], a:0,
@@ -1149,7 +1149,7 @@ var L4 = [
    exp:"money는 셀 수 없음 → How much money <b>is</b> there ~?"},
 
   {type:"v", tag:"정리", hard:true, q:"다음 설명 중 <b>틀린</b> 것은?",
-   opts:["There는 ‘거기에’로 해석해야 뜻이 통한다.","뒤에 오는 말이 하나면 is, 여럿이면 are를 쓴다.","지난 일은 was · were로 말한다.","‘가지고 있다’는 have로 말한다.","정해진 것이 어디 있는지는 be동사로 말한다."], a:0,
+   opts:["There는 ‘거기에’로 해석해야 뜻이 통한다.","바로 뒤에 오는 말이 하나면 is, 여럿이면 are를 쓴다.","지난 일은 was · were로 말한다.","‘가지고 있다’는 have로 말한다.","정해진 것이 어디 있는지는 be동사로 말한다."], a:0,
    exp:"‘있다’의 There는 해석하지 않습니다. 해석되는 there는 곳을 나타내는 부사입니다."}
 ];
 
@@ -1230,9 +1230,10 @@ function learn2(){
     '<span class="bh"><i class="dot d-v"></i>두 there 가리기</span>'+
     '<div class="swap"><span>There is a book.</span><span class="ar">→</span><span class="good">해석하지 않음 — 있다</span></div>'+
     '<div class="swap"><span>Look over there!</span><span class="ar">→</span><span class="good">저기에 — 곳을 나타내는 부사</span></div>'+
-    '<p>‘거기에’로 바꿔 보아 말이 되면 <b>부사</b>, 어색하면 ‘있다’의 <b>There</b>입니다.</p>'+
+    '<div class="swap"><span>There it is!</span><span class="ar">→</span><span class="good">저기 있네 — 대명사는 is 앞</span></div>'+
+    '<p>‘거기에’로 바꿔 보아 말이 되면 <b>부사</b>, 어색하면 ‘있다’의 <b>There</b>입니다. 가리키며 말할 때 <b>it · he · she는 is 앞</b>에, <b>a book · the bus는 is 뒤</b>에 옵니다. There is it. (✕)</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">외우는 한 줄</span>모양은 <b>바로 뒤에 오는 말</b>이 정합니다. There is a cat and two dogs.</div>';
+  '<div class="tip"><span class="h">외우는 한 줄</span>뒤에 오는 것이 <b>하나면 is</b>, <b>여럿이면 are</b>. 셀 수 없는 것(water · bread · money)도 <b>is</b>입니다.</div>';
 }
 
 function learn3(){
@@ -1278,6 +1279,12 @@ function learn4(){
     '<div class="ex">There <u class="hl a">will be</u> a test tomorrow.<span class="k">앞으로</span></div>'+
     '<div class="ex">There <u class="hl a">used to be</u> a theater here.<span class="k">예전에는</span></div>'+
     '<div class="ex">There <u class="hl a">is going to be</u> a festival.<span class="k">곧</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>둘 이상을 이어 말할 때 (심화)</span>'+
+    '<div class="ex">There <u class="hl">is</u> a spoon and two forks.<span class="k">바로 뒤가 a spoon → is</span></div>'+
+    '<div class="ex">There <u class="hl">are</u> two forks and a spoon.<span class="k">바로 뒤가 two forks → are</span></div>'+
+    '<p>여럿을 이어 말할 때만 <b>바로 뒤의 말</b>에 맞춥니다. 학교 시험에는 거의 나오지 않으니 눈으로만 익혀 두세요.</p>'+
   '</div>'+
   '<div class="tip"><span class="h">마무리 한 줄</span>‘있다’는 <b>알려 주기 · 가지고 있기 · 어디에 있기</b> 세 가지입니다.</div>';
 }
