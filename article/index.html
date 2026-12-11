@@ -331,8 +331,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 <div class="wrap">
   <header class="masthead">
-    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-05 · 관사 Level Up · 초등</span></h1>
-    <p class="sub">a · an · the · 관사를 쓰지 않는 자리 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 a와 an 가리기, 3단계 처음엔 a, 다음엔 the, 4단계에서 관사를 붙이지 않는 자리까지 아울러 마무리합니다</p>
+    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-05 · 관사 Level Up · 중1</span></h1>
+    <p class="sub">a · an · the · 관사를 쓰지 않는 자리 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 a와 an 가리기, 3단계 처음엔 a, 다음엔 the (중1), 4단계에서 최상급·서수 앞의 the와 the + 형용사까지 아울러 마무리합니다</p>
   </header>
 
   <div class="rail" id="rail" aria-hidden="true">
@@ -948,170 +948,171 @@ var X3 = [
 
 /* ---------- LEVEL 4 : 안 붙이는 자리까지 (초등 마무리) ---------- */
 var L4 = [
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We have ___ lunch at twelve.</span>",
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">He is ___ tallest boy in my class.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"<b>최상급</b>(가장 ~한) 앞에는 the를 붙입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">She was ___ first student to come.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","one"], a:0,
+   exp:"<b>서수</b>(first · second · third) 앞에도 the를 붙입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We go to ___ same school.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"<b>same</b>(같은) 앞에는 언제나 the를 붙입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"<b>the + 형용사</b>는 무엇을 뜻할까요?",
+   opts:["그런 사람들 전체 — the poor(가난한 사람들)","한 사람","그 물건","그곳","뜻이 없다"], a:0,
+   exp:"the rich(부자들) · the young(젊은이들) · the old(노인들)"},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">The poor ___ our help. (가난한 사람들은 우리 도움이 필요하다)</span>",
+   opts:["need","needs","is needing","was need","to need"], a:0,
+   exp:"the + 형용사는 <b>여럿</b>으로 보아 복수로 받습니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", multi:true, eng:true, q:"the를 붙여야 하는 것을 모두 고르세요. (여러 개)",
+   opts:["___ same bag (같은 가방)","___ second floor (이 층)","___ longest river (가장 긴 강)","___ math (수학)","___ soccer (축구)"], ans:[0,1,2],
+   exp:"same · 서수 · 최상급 앞에는 the를 붙입니다."},
+
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We have ___ lunch at twelve.</span>",
    opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"<b>식사 이름</b>(breakfast · lunch · dinner) 앞에는 관사를 붙이지 않습니다."},
+   exp:"<b>식사 이름</b>(breakfast · lunch · dinner) 앞에는 붙이지 않습니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">They play ___ soccer after school.</span>",
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">They play ___ soccer after school.</span>",
    opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"<b>운동 이름</b> 앞에는 관사를 붙이지 않습니다. 악기 앞에는 the를 붙이는 것과 다릅니다."},
+   exp:"<b>운동 이름</b> 앞에는 붙이지 않습니다. 악기 앞에 the를 붙이는 것과 다릅니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I go to ___ school by bus.</span>",
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I go to work by ___ bus.</span>",
    opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"공부하러 가는 <b>학교</b>에는 관사를 붙이지 않습니다. go to school"},
+   exp:"<b>by + 교통수단</b>에는 붙이지 않습니다. by bus · by car · by subway"},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">She goes to work by ___ bus.</span>",
-   opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"<b>by + 교통수단</b>에는 관사를 붙이지 않습니다. by bus · by subway"},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"go to school과 go to the school의 차이는?",
+   opts:["앞은 공부하러 다니다, 뒤는 그 건물에 가다","뜻이 같다","앞이 틀렸다","뒤가 틀렸다","때가 다르다"], a:0,
+   exp:"본래 하는 일로 가면 관사를 붙이지 않습니다."},
 
-  {type:"n", tag:"안 붙이는 자리", multi:true, eng:true, q:"관사를 <b>붙이지 않는</b> 말을 모두 고르세요. (여러 개)",
-   opts:["breakfast(식사)","soccer(운동)","math(과목)","piano(악기)","door(문)"], ans:[0,1,2],
-   exp:"악기 앞에는 the를 붙이고, 서로 아는 문에도 the를 붙입니다."},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">My mom went to ___ school to meet my teacher. (학교 건물에)</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"공부하러 간 것이 아니므로 the를 붙입니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
-   opts:["We play the soccer.","We play soccer.","She plays the piano.","We have lunch.","I go to school."], a:0,
-   exp:"운동 이름 앞에는 관사를 붙이지 않습니다."},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I get up early in ___ morning.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"in <b>the</b> morning · afternoon · evening ↔ at night (밤에는 붙이지 않습니다)"},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"다음 중 <b>틀린</b> 것은?",
-   opts:["a water","some water","a cup of water","a book","an apple"], a:0,
-   exp:"물은 셀 수 없어 a를 붙이지 못합니다. <b>some water</b>라고 말합니다."},
+  {type:"a", tag:"안 붙이는 자리", multi:true, eng:true, q:"관사를 붙이지 <b>않는</b> 것을 모두 고르세요. (여러 개)",
+   opts:["have ___ breakfast","play ___ tennis","go to ___ school (공부하러)","play ___ piano","in ___ evening"], ans:[0,1,2],
+   exp:"악기와 in the evening에는 the를 붙입니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"다음 중 <b>틀린</b> 것은?",
-   opts:["a dogs","a dog","two dogs","the dogs","some dogs"], a:0,
-   exp:"a는 <b>하나</b>일 때만 씁니다. 여럿 앞에는 붙이지 못합니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음에서 <b>틀린</b> 것은?",
+   opts:["a water","some water","a cup of water","two dogs","a dog"], a:0,
+   exp:"셀 수 없는 명사 앞에는 a·an을 쓰지 못합니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"다음 중 <b>틀린</b> 것은?",
-   opts:["my a book","my book","a book","the book","your book"], a:0,
-   exp:"<b>소유격</b>(my · your처럼 누구 것인지 나타내는 말)과 관사는 함께 쓰지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음에서 <b>틀린</b> 것은?",
+   opts:["my a book","my book","a book","the book","two books"], a:0,
+   exp:"소유격(my · your · his)과 a·the를 함께 쓰지 못합니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I drank ___ milk.</span>",
-   opts:["some","a","an","two","a cup을 그대로 쓸 수는 없다"], a:0,
-   exp:"우유는 셀 수 없어 a를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">The rich is not always happy.</span>",
+   opts:["is → are","The → A","rich → riches","happy → happily","틀린 곳이 없다"], a:0,
+   exp:"the + 형용사는 여럿으로 받습니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">___ Minsu is my friend.</span>",
-   opts:["아무것도 넣지 않는다","A","An","The","Two"], a:0,
-   exp:"<b>사람 이름</b> 앞에는 관사를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">He is a tallest boy in our class.</span>",
+   opts:["a → the","tallest → tall","in → of","boy → boys","틀린 곳이 없다"], a:0,
+   exp:"최상급 앞에는 the입니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I live in ___ Korea.</span>",
-   opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"나라 이름과 도시 이름 앞에는 보통 관사를 붙이지 않습니다. Korea · Seoul"},
-
-  {type:"a", tag:"못 쓰는 자리", multi:true, eng:true, q:"바르게 쓴 것을 모두 고르세요. (여러 개)",
-   opts:["my bag","some water","two cats","my a bag","a water"], ans:[0,1,2],
-   exp:"소유격과 관사는 함께 쓰지 않고, 셀 수 없는 것에는 a를 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I have ___ cat. ___ cat likes ___ milk.</span>",
-   opts:["a – The – 아무것도 안 씀","a – A – the","the – A – a","an – The – a","a – The – a"], a:0,
-   exp:"처음에는 a cat, 다시 말할 때 The cat, 셀 수 없는 milk 앞에는 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We play ___ soccer, and she plays ___ piano.</span>",
-   opts:["아무것도 안 씀 – the","the – the","a – a","the – 아무것도 안 씀","a – the"], a:0,
-   exp:"운동 앞에는 붙이지 않고, 악기 앞에는 the를 붙입니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I eat a breakfast at seven.</span>",
-   opts:["a breakfast → breakfast","eat → eats","at → in","seven → sevens","틀린 곳이 없다"], a:0,
-   exp:"식사 이름 앞에는 관사를 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She has a my pencil.</span>",
-   opts:["a my pencil → my pencil","has → have","She → Her","pencil → pencils","틀린 곳이 없다"], a:0,
-   exp:"소유격과 관사는 함께 쓰지 않습니다."},
-
-  {type:"v", tag:"종합", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
-   opts:["I go to school by bus.","We have dinner at six.","The sun is hot.","I go to the school by the bus.","We have a dinner at six."], ans:[0,1,2],
-   exp:"학교 · 교통수단 · 식사 앞에는 관사를 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"관사를 고르는 차례로 가장 알맞은 것은?",
-   opts:["셀 수 있는 하나인가 → 처음인가 다시인가 → 안 붙이는 자리인가","낱말이 긴가 → 짧은가","주어인가 → 목적어인가","지금인가 → 지난 일인가","묻는 말인가 → 아닌가"], a:0,
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"관사를 고를 때 짚는 차례로 알맞은 것은?",
+   opts:["① 셀 수 있는 하나인가 ② 처음인가 다시인가 ③ 안 붙이는 자리인가","길이로 고른다","주어로 고른다","때로 고른다","차례가 없다"], a:0,
    exp:"이 차례로 짚으면 거의 틀리지 않습니다."},
 
-  {type:"v", tag:"종합", eng:true, q:"관사를 한마디로 정리하면?",
-   opts:["처음 꺼내는 하나는 a·an, 서로 아는 그것은 the, 안 붙이는 자리도 있다","언제나 a","언제나 the","언제나 an","안 붙여도 된다"], a:0,
-   exp:"이 한 줄이 관사의 전부입니다."}
+  {type:"v", tag:"못 쓰는 자리와 종합", order:true,
+   q:"차례대로 놓아 보세요. — 그는 우리 반에서 가장 키 큰 소년이다",
+   parts:["He is","the tallest","boy","in our class"],
+   exp:"최상급 앞에는 the입니다."},
+
+  {type:"v", tag:"못 쓰는 자리와 종합", order:true,
+   q:"차례대로 놓아 보세요. — 우리는 같은 학교에 다닌다",
+   parts:["We go to","the same","school"],
+   exp:"same 앞에는 the입니다."}
 ];
 
-/* ---------- LEVEL 4 늘린 문제 ---------- */
 var X4 = [
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I study ___ math every day.</span>",
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We live on ___ second floor.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"서수 앞에는 the입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">She is ___ only girl in the team.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","one"], a:0,
+   exp:"only(하나뿐인) 앞에도 the를 붙입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"‘젊은이들’을 영어로 바르게 쓴 것은?",
+   opts:["the young","a young","young the","the youngs","an young"], a:0,
+   exp:"the + 형용사 = 그런 사람들 전체. -s를 붙이지 않습니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">This is ___ best book I have.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"best는 good의 최상급입니다."},
+
+  {type:"n", tag:"the를 쓰는 자리", eng:true, q:"the + 형용사를 받는 동사는?",
+   opts:["복수로 받는다 — are · were","단수로 받는다 — is","언제나 do","쓰지 않는다","때에 따라 다르다"], a:0,
+   exp:"The old <b>are</b> wise."},
+
+  {type:"n", tag:"the를 쓰는 자리", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["He is the fastest runner.","It was the first time.","The young need our help.","He is a fastest runner.","The young needs our help."], ans:[0,1,2],
+   exp:"최상급·서수 앞에는 the, the + 형용사는 복수로 받습니다."},
+
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I study ___ math every day.</span>",
    opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"<b>과목 이름</b> 앞에는 관사를 붙이지 않습니다."},
+   exp:"<b>과목 이름</b> 앞에는 붙이지 않습니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">He goes to ___ bed at nine.</span>",
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">He goes to ___ bed at nine. (자러 간다)</span>",
    opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"go to bed(자러 가다)도 관사를 붙이지 않습니다."},
+   exp:"go to bed(자러 가다)에는 붙이지 않습니다. go to the bed는 ‘그 침대로 가다’입니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We came here by ___ subway.</span>",
-   opts:["아무것도 넣지 않는다","a","an","the","two"], a:0,
-   exp:"by + 교통수단에는 관사를 붙이지 않습니다."},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">We study hard at ___ night.</span>",
+   opts:["아무것도 넣지 않는다","the","a","an","two"], a:0,
+   exp:"at night · at noon에는 붙이지 않습니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"다음 중 <b>틀린</b> 문장은?",
-   opts:["I study the math.","I study math.","She studies English.","We have breakfast.","They play baseball."], a:0,
-   exp:"과목 이름 앞에는 관사를 붙이지 않습니다."},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I take ___ bus to school. (버스를 탄다)</span>",
+   opts:["the","아무것도 넣지 않는다","by","of","to"], a:0,
+   exp:"take 뒤에는 the를 붙입니다. <b>by bus</b>와 다릅니다."},
 
-  {type:"n", tag:"안 붙이는 자리", multi:true, eng:true, q:"관사를 <b>붙이지 않는</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["I have breakfast at seven.","They play tennis.","I go to school.","She plays the guitar.","Close the door."], ans:[0,1,2],
-   exp:"악기와 서로 아는 것에는 the를 붙입니다."},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"다음에서 관사를 붙이는 쪽은?",
+   opts:["play the piano (악기)","play baseball (운동)","have dinner (식사)","study science (과목)","go to bed (자러)"], a:0,
+   exp:"악기에만 the를 붙입니다."},
 
-  {type:"n", tag:"안 붙이는 자리", eng:true, q:"운동과 악기의 차이를 바르게 말한 것은?",
-   opts:["운동 앞에는 붙이지 않고, 악기 앞에는 the를 붙인다","둘 다 the를 붙인다","둘 다 붙이지 않는다","운동에만 the를 붙인다","둘 다 a를 붙인다"], a:0,
-   exp:"play soccer / play <b>the</b> piano"},
+  {type:"a", tag:"안 붙이는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">She reads a book in ___ evening.</span>",
+   opts:["the","a","an","아무것도 넣지 않는다","two"], a:0,
+   exp:"in the morning · in the afternoon · in the evening"},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"다음 중 <b>틀린</b> 것은?",
-   opts:["a breads","some bread","a piece of bread","a sandwich","two sandwiches"], a:0,
-   exp:"빵은 셀 수 없어 a를 붙이거나 -s를 붙이지 않습니다."},
+  {type:"a", tag:"안 붙이는 자리", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
+   opts:["I go to school by bus.","She plays the violin.","They have breakfast at seven.","I go to the school by the bus.","She plays violin."], ans:[0,1,2],
+   exp:"by + 교통수단은 관사 없이, 악기는 the와 함께 씁니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"다음 중 <b>틀린</b> 것은?",
-   opts:["the my room","my room","the room","a room","your room"], a:0,
-   exp:"소유격과 관사는 함께 쓰지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음에서 <b>틀린</b> 것은?",
+   opts:["a dogs","a dog","two dogs","the dogs","some dogs"], a:0,
+   exp:"a·an은 <b>하나</b>일 때만 씁니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I need ___ money.</span>",
-   opts:["some","a","an","two","a piece을 그대로 쓸 수는 없다"], a:0,
-   exp:"돈은 셀 수 없어 a를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음에서 <b>틀린</b> 것은?",
+   opts:["The Minsu is my friend.","Minsu is my friend.","He is my friend.","The boy is my friend.","A boy is my friend."], a:0,
+   exp:"사람·나라·도시 <b>이름</b> 앞에는 붙이지 않습니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">___ Seoul is a big city.</span>",
-   opts:["아무것도 넣지 않는다","A","An","The","Two"], a:0,
-   exp:"도시 이름 앞에는 관사를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I go to the school every morning to study.</span>",
+   opts:["the를 뺀다","go → goes","morning → mornings","study → studying","틀린 곳이 없다"], a:0,
+   exp:"공부하러 다니는 것이면 go to school입니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">There are ___ books on the desk.</span>",
-   opts:["two","a","an","a two","an two"], a:0,
-   exp:"여럿 앞에는 a를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">We went there by the car.</span>",
+   opts:["the를 뺀다","by → with","car → cars","went → go","틀린 곳이 없다"], a:0,
+   exp:"by + 교통수단에는 붙이지 않습니다."},
 
-  {type:"a", tag:"못 쓰는 자리", multi:true, eng:true, q:"바르게 쓴 것을 모두 고르세요. (여러 개)",
-   opts:["some milk","three pens","your bag","a milk","a three pens"], ans:[0,1,2],
-   exp:"셀 수 없는 것과 여럿 앞에는 a를 붙이지 않습니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">We go to a same school.</span>",
+   opts:["a → the","same → sames","school → schools","go → goes","틀린 곳이 없다"], a:0,
+   exp:"same 앞에는 the입니다."},
 
-  {type:"a", tag:"못 쓰는 자리", eng:true, q:"a를 붙일 수 <b>없는</b> 것은?",
-   opts:["셀 수 없는 명사","셀 수 있는 명사 하나","처음 말하는 것","사람의 직업","자음 소리로 시작하는 낱말"], a:0,
-   exp:"물 · 빵 · 돈처럼 셀 수 없는 것에는 붙이지 못합니다."},
+  {type:"v", tag:"못 쓰는 자리와 종합", order:true,
+   q:"차례대로 놓아 보세요. — 나는 버스로 학교에 다닌다",
+   parts:["I go to","school","by bus"],
+   exp:"go to school · by bus — 둘 다 붙이지 않습니다."},
 
-  {type:"v", tag:"종합", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">I saw ___ bird. ___ bird was singing.</span>",
-   opts:["a – The","The – A","an – The","a – A","The – The"], a:0,
-   exp:"처음에는 a bird, 다시 말할 때는 The bird입니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"빈칸에 알맞은 것은?<br><span class=\"eng\">___ moon is bright, and I like ___ milk.</span>",
-   opts:["The – 아무것도 안 씀","A – a","The – a","A – the","The – an"], a:0,
-   exp:"달은 하나뿐이라 The, 우유는 셀 수 없어 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">I go to the school by the bus.</span>",
-   opts:["the school by the bus → school by bus","go → goes","to → at","I → Me","틀린 곳이 없다"], a:0,
-   exp:"공부하러 가는 학교와 by + 교통수단에는 관사를 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", order:true,
-   q:"차례대로 놓아 보세요. — 우리는 일곱 시에 아침을 먹는다",
-   parts:["We","have","breakfast","at seven"],
-   exp:"식사 이름 앞에는 관사를 붙이지 않습니다."},
-
-  {type:"v", tag:"종합", order:true,
-   q:"차례대로 놓아 보세요. — 나는 사과 하나를 먹었고 그 사과는 달았다",
-   parts:["I ate an apple","and","the apple","was sweet"],
-   exp:"처음에는 an apple, 다시 말할 때는 the apple입니다."},
-
-  {type:"v", tag:"종합", multi:true, eng:true, q:"바르게 쓴 문장을 모두 고르세요. (여러 개)",
-   opts:["She plays the violin.","They play basketball.","I drink some water.","She plays violin.","I drink a water."], ans:[0,1,2],
-   exp:"악기는 the, 운동은 붙이지 않고, 셀 수 없는 것은 some을 씁니다."},
-
-  {type:"v", tag:"종합", eng:true, q:"관사를 고를 때 가장 먼저 볼 것은?",
-   opts:["그 명사가 셀 수 있는 하나인지","문장의 길이","주어가 누구인지","때가 언제인지","묻는 말인지"], a:0,
-   exp:"셀 수 있는 하나여야 a·an을 쓸 수 있습니다."}
+  {type:"v", tag:"못 쓰는 자리와 종합", order:true,
+   q:"차례대로 놓아 보세요. — 그녀는 아침에 피아노를 친다",
+   parts:["She plays","the piano","in the morning"],
+   exp:"악기 앞에는 the, in the morning에도 the입니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1121,8 +1122,8 @@ L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4
 var LEVELS = {
   1:{name:"Level 1 · 관사가 뭐예요?", desc:"한글로만 · 개념 24 · 가려내기 16 · 관사(명사 앞에 붙는 작은 말) · 부정관사 a·an(정해지지 않은 하나) · 정관사 the(정해진 그것) · a를 쓸 자리 · the를 쓸 자리 · 안 붙이는 자리 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
   2:{name:"Level 2 · a와 an 가리기", desc:"글자가 아니라 소리로 가리기 · 모음 소리(아·에·이·오·우) 앞에는 an · an hour와 a uniform · 바로 뒤 낱말의 소리를 본다 · 아주 쉬운 낱말만", qs:L2, typeLabels:{n:"a와 an",a:"소리로 가리기",v:"문장에 넣기"}},
-  3:{name:"Level 3 · 처음엔 a, 다음엔 the", desc:"이야기 흐름에서 a에서 the로 · 하나뿐인 것(the sun · the moon · the sky) · 서로 아는 것(Close the door.) · 악기(play the piano) · 고치기와 차례 놓기", qs:L3, typeLabels:{n:"a에서 the로",a:"the를 쓰는 자리",v:"고치기와 배열"}},
-  4:{name:"Level 4 · 안 붙이는 자리까지", desc:"식사 · 운동 · 과목 · by 교통수단 · go to school · 셀 수 없는 명사와 여럿 앞에는 a를 못 쓴다 · 소유격과 함께 못 쓴다 · 이름 앞에는 안 붙인다 · 종합", qs:L4, typeLabels:{n:"안 붙이는 자리",a:"못 쓰는 자리",v:"종합"}}
+  3:{name:"Level 3 · 처음엔 a, 다음엔 the", desc:"중1 눈높이 · 이야기 흐름에서 a에서 the로 · 하나뿐인 것(the sun · the moon · the sky) · 서로 아는 것(Close the door.) · 악기(play the piano) · 고치기와 차례 놓기", qs:L3, typeLabels:{n:"a에서 the로",a:"the를 쓰는 자리",v:"고치기와 배열"}},
+  4:{name:"Level 4 · 중2·3까지 넓히기", desc:"the를 쓰는 자리 넓히기 — 최상급(the tallest) · 서수(the first) · same · only · the + 형용사(the poor = 가난한 사람들, 복수로 받음) · 안 붙이는 자리 — 식사 · 운동 · 과목 · by 교통수단 · go to school ↔ go to the school · at night ↔ in the morning · 못 쓰는 자리 — 셀 수 없는 명사 · 여럿 · 소유격 · 이름", qs:L4, typeLabels:{n:"the를 쓰는 자리",a:"안 붙이는 자리",v:"못 쓰는 자리와 종합"}}
 };
 
 /* ===================== 개념 화면 ===================== */
@@ -1220,26 +1221,30 @@ function learn3(){
 
 function learn4(){
   return ''+
-  '<h2>LEVEL 4 · 안 붙이는 자리까지</h2>'+
-  '<p class="lead">마지막입니다. 관사를 <b>붙이지 않는 자리</b>와 <b>붙이지 못하는 자리</b>를 모아 봅니다.</p>'+
+  '<h2>LEVEL 4 · 중2·3까지 넓히기</h2>'+
+  '<p class="lead">마지막입니다. <b>the를 꼭 붙이는 자리</b>를 넓히고, <b>붙이지 않는 자리</b>와 <b>붙이지 못하는 자리</b>를 모읍니다.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>붙이지 않는 자리</span>'+
-    '<div class="ex">We have <u class="hl">lunch</u> at twelve.<span class="k">식사 — breakfast · lunch · dinner</span></div>'+
-    '<div class="ex">They play <u class="hl">soccer</u>.<span class="k">운동 — 악기와 다릅니다</span></div>'+
-    '<div class="ex">I study <u class="hl">math</u>.<span class="k">과목</span></div>'+
-    '<div class="ex">I go to <u class="hl">school</u> by <u class="hl">bus</u>.<span class="k">go to school · by + 교통수단</span></div>'+
+    '<span class="bh"><i class="dot d-n"></i>the를 꼭 붙이는 자리</span>'+
+    '<div class="ex">He is <u class="hl">the tallest</u> boy.<span class="k">최상급 — 가장 ~한</span></div>'+
+    '<div class="ex">She was <u class="hl">the first</u> student.<span class="k">서수 — 첫째 · 둘째 · the second floor</span></div>'+
+    '<div class="ex">We go to <u class="hl">the same</u> school.<span class="k">same · only 앞에도 the</span></div>'+
+    '<div class="ex"><u class="hl">The poor</u> need our help.<span class="k">the + 형용사 = 그런 사람들 전체 · 여럿으로 받습니다(are · need)</span></div>'+
+    '<p class="k">the rich(부자들) · the young(젊은이들) · the old(노인들) — -s를 붙이지 않습니다.</p>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-a"></i>붙이지 못하는 자리</span>'+
-    '<div class="ex"><u class="hl a">a water</u> (✕) → some water<span class="k">셀 수 없는 명사</span></div>'+
-    '<div class="ex"><u class="hl a">a dogs</u> (✕) → two dogs<span class="k">여럿</span></div>'+
-    '<div class="ex"><u class="hl a">my a book</u> (✕) → my book<span class="k">소유격(my · your)과 함께</span></div>'+
-    '<div class="ex"><u class="hl a">The Minsu</u> (✕) → Minsu<span class="k">사람 · 나라 · 도시 이름</span></div>'+
+    '<span class="bh"><i class="dot d-a"></i>붙이지 않는 자리</span>'+
+    '<div class="ex">We have <u class="hl a">lunch</u> at twelve.<span class="k">식사 · 운동(play soccer) · 과목(study math)</span></div>'+
+    '<div class="ex">I go to school <u class="hl a">by bus</u>.<span class="k">by + 교통수단 — 다만 take <b>the</b> bus</span></div>'+
+    '<div class="swap"><span>go to school</span><span class="ar">↔</span><span class="good">go to the school · 공부하러 ↔ 그 건물에</span></div>'+
+    '<div class="swap"><span>go to bed</span><span class="ar">↔</span><span class="good">go to the bed · 자러 ↔ 그 침대로</span></div>'+
+    '<div class="swap"><span>in the morning</span><span class="ar">↔</span><span class="good">at night · 아침에는 the, 밤에는 없음</span></div>'+
   '</div>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-v"></i>운동과 악기</span>'+
-    '<div class="swap"><span>play soccer</span><span class="ar">운동</span><span class="good">안 붙임</span></div>'+
-    '<div class="swap"><span>play the piano</span><span class="ar">악기</span><span class="good">the</span></div>'+
+    '<span class="bh"><i class="dot d-v"></i>붙이지 못하는 자리</span>'+
+    '<div class="ex"><u class="hl v">a water</u> (✕) → some water<span class="k">셀 수 없는 명사</span></div>'+
+    '<div class="ex"><u class="hl v">a dogs</u> (✕) → two dogs<span class="k">여럿</span></div>'+
+    '<div class="ex"><u class="hl v">my a book</u> (✕) → my book<span class="k">소유격(my · your)과 함께</span></div>'+
+    '<div class="ex"><u class="hl v">The Minsu</u> (✕) → Minsu<span class="k">사람 · 나라 · 도시 이름</span></div>'+
   '</div>'+
   '<div class="tip"><span class="h">고르는 차례</span>① 셀 수 있는 하나인가 → ② 처음인가 다시인가 → ③ 안 붙이는 자리인가. 이 차례로 짚으면 거의 틀리지 않습니다.</div>';
 }
@@ -1247,8 +1252,8 @@ function learn4(){
 var LVCHEER = {
   1:"a · the · 안 붙이는 자리를 우리말로 가릴 수 있게 되었어요. 2단계에서는 a와 an을 가립니다.",
   2:"소리로 a와 an을 가릴 수 있게 되었어요. an hour와 a uniform도 알았습니다.",
-  3:"처음엔 a, 다음엔 the. 해와 달과 악기까지 익혔습니다.",
-  4:"관사를 끝까지 해냈습니다. 이제 명사 앞을 보는 눈이 생겼어요."
+  3:"처음엔 a, 다음엔 the. 해와 달과 악기까지 익혔습니다. 중1 과정을 끝냈어요.",
+  4:"최상급과 the + 형용사까지 끝냈습니다. 이제 명사 앞을 보는 눈이 생겼어요."
 };
 
 function renderLearn(){
@@ -1260,7 +1265,7 @@ function renderLearn(){
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_article_v1", NKEY="kkumettang_name";
 var GAME_SLUG="article";
-var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "감탄사 뽀개기"];
+var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "명사의 수와 양 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "감탄사 뽀개기"];
 /* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
 var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
 var SHARE={rows:null, key:"", at:0};
