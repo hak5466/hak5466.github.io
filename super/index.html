@@ -446,7 +446,7 @@ var L1 = [
 
   {type:"n", tag:"개념", q:"<b>원급 · 비교급 · 최상급</b>을 바르게 늘어놓은 것은?",
    opts:["큰 — 더 큰 — 가장 큰","큰 — 작은 — 가장 작은","큰 — 큽니다 — 컸다","하나 — 둘 — 셋","크다 — 크게 — 큼"], a:0,
-   exp:"그냥 꼴이 <b>원급</b>, 둘을 견주면 <b>비교급</b>, 셋 이상에서 가장이면 <b>최상급</b>입니다."},
+   exp:"원래 형용사·부사 모양이 <b>원급</b>, 둘을 견주면 <b>비교급</b>, 셋 이상에서 가장이면 <b>최상급</b>입니다."},
 
   {type:"n", tag:"개념", q:"‘철수는 민수보다 키가 크다’는 어느 것일까요?",
    opts:["비교급","원급","최상급","모두","아무것도 아니다"], a:0,
@@ -547,7 +547,7 @@ var X1 = [
 
   {type:"n", tag:"개념", multi:true, q:"<b>원급</b>(그냥 꼴)인 우리말을 모두 고르세요. (여러 개)",
    opts:["큰","빠른","무거운","더 큰","가장 큰"], ans:[0,1,2],
-   exp:"‘더’나 ‘가장’이 붙지 않은 그냥 꼴이 원급입니다."},
+   exp:"‘더’나 ‘가장’이 붙지 않은 원래 모양이 원급입니다."},
 
   {type:"n", tag:"개념", q:"‘올해 가장 더운 날’에서 견주는 것은 무엇일까요?",
    opts:["올해의 모든 날","두 날","하루","날씨와 온도","알 수 없다"], a:0,
@@ -566,7 +566,7 @@ var X1 = [
    exp:"the <b>second</b> tallest처럼 서수를 넣습니다. 3단계에서 익힙니다."},
 
   {type:"n", tag:"개념", q:"비교급과 최상급을 만들 때 바뀌는 것은?",
-   opts:["어떠한지를 말하는 말(형용사·부사)","이름을 나타내는 말(명사)","동사","접속사","감탄사"], a:0,
+   opts:["어떠한지를 말하는 말(형용사·부사)","사람이나 사물의 이름(명사)","동사","접속사","감탄사"], a:0,
    exp:"큰 → 더 큰 → 가장 큰처럼 <b>형용사와 부사</b>가 모양을 바꿉니다."},
 
   {type:"n", tag:"개념", q:"1단계에서 가릴 것 두 가지는?",
@@ -1121,7 +1121,7 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 셋 이상에서 가장 ~한", desc:"한글로만 · 개념 24 · 가려내기 16 · 원급(큰)·비교급(더 큰)·최상급(가장 큰) · 둘이면 비교급, 셋 이상이면 최상급 · ‘가장·제일’로 읽히면 최상급 · 최상급 앞에는 the · 초등 고학년도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  1:{name:"Level 1 · 셋 이상에서 가장 ~한", desc:"한글로만 · 개념 24 · 가려내기 16 · 원급(원래 형용사·부사)·비교급(더 ~한)·최상급(가장 ~한) · 둘이면 비교급, 셋 이상이면 최상급 · ‘가장·제일’로 읽히면 최상급 · 최상급 앞에는 the · 초등 고학년도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
   2:{name:"Level 2 · 모양 만들기와 the", desc:"짧은 낱말 -est · e로 끝나면 -st · 자음+y는 -iest · 자음 겹쳐 -est · 긴 낱말은 most · good·well→best, bad→worst, many·much→most, little→least · 최상급 앞에는 the · most와 -est를 겹쳐 쓰지 않기", qs:L2, typeLabels:{n:"모양 만들기",a:"the 붙이기",v:"바뀌는 낱말"}},
   3:{name:"Level 3 · 중1 학교 시험형", desc:"‘~에서’는 in(in my class · in Korea), ‘~중에서’는 of(of the three · of all) · one of the + 최상급 + 복수명사 · 서수와 함께(the second tallest) · 고치기와 차례 놓기", qs:L3, typeLabels:{n:"in과 of",a:"시험형",v:"고치기와 배열"}},
   4:{name:"Level 4 · 전 학년 아우르기", desc:"소유격이 오면 the를 뺀다(my best friend) · 부사의 최상급도 the를 빼기도 한다 · 강조 much·by far·the very · 원급과 비교급으로 최상급 뜻 내기(No other ~ · than any other) · I have ever seen", qs:L4, typeLabels:{n:"the 대신 쓰는 말",a:"강조와 바꿔 쓰기",v:"종합"}}
@@ -1146,7 +1146,7 @@ function learn1(){
   '<p class="lead">견주는 말에는 세 단계가 있습니다. 견주는 것이 <b>둘이면 비교급</b>, <b>셋 이상이면 최상급</b>입니다.</p>'+
   figThree()+
   '<div class="trio">'+
-    '<div class="role r-n"><span class="t">원급</span><span class="m">그냥 꼴</span><span class="e">그는 키가 <b>크다</b></span></div>'+
+    '<div class="role r-n"><span class="t">원급</span><span class="m">원래 형용사·부사</span><span class="e">그는 키가 <b>크다</b></span></div>'+
     '<div class="role r-a"><span class="t">비교급</span><span class="m">둘을 견줄 때</span><span class="e">그는 나보다 <b>더 크다</b></span></div>'+
     '<div class="role r-v"><span class="t">최상급</span><span class="m">셋 이상에서</span><span class="e">그는 반에서 <b>가장 크다</b></span></div>'+
   '</div>'+
