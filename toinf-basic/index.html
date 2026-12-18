@@ -608,7 +608,7 @@ var L2 = [
 
   {type:"v", tag:"함정", hard:true, q:"다음 중 밑줄 친 부분이 어법상 <b>어색한</b> 것은?",
    opts:["I want **going** home.","I want **to go** home.","I enjoy **going** home.","I hope **to go** home.","I decided **to go** home."], a:0, eng:true,
-   exp:"want는 <b>to부정사</b>와 어울립니다. enjoy는 -ing와 어울리니 함께 견주어 보세요."}
+   exp:"want는 <b>to부정사</b>와 어울립니다. enjoy는 -ing와 어울리니 함께 비교해 보세요."}
 ];
 
 /* ---------- LEVEL 3 : 중1 학교 시험형 20 (빈칸 7 · 고치기 6 · 대화와 배열 7) ---------- */
@@ -1208,7 +1208,7 @@ function figItis(){
 /* 선반 높이와 키만 보여 주는 그림 (문제용) */
 function figShelf(h, ko){
   var top=168-h;
-  return '<svg class="fig" viewBox="0 0 420 206" role="img" aria-label="선반 높이와 아이의 키를 견주어 보여 주는 그림">'+
+  return '<svg class="fig" viewBox="0 0 420 206" role="img" aria-label="선반 높이와 아이의 키를 비교해 보여 주는 그림">'+
     '<text x="10" y="52" font-size="17" fill="var(--muted)">선반</text>'+
     '<line x1="56" y1="60" x2="408" y2="60" stroke="var(--muted)" stroke-width="3" stroke-dasharray="7 5"/>'+
     '<rect x="196" y="'+top+'" width="68" height="'+h+'" rx="9" fill="var(--rn-soft)" stroke="var(--rn)" stroke-width="2"/>'+
@@ -1218,7 +1218,7 @@ function figShelf(h, ko){
   '</svg>';
 }
 
-/* 선반에 손이 닿지 않는 쪽과 닿는 쪽을 견주는 그림 */
+/* 선반에 손이 닿지 않는 쪽과 닿는 쪽을 비교하는 그림 */
 function figReach(){
   var one=function(cx,h,mark,c,eng,ko){
     var top=176-h;
@@ -1227,7 +1227,7 @@ function figReach(){
       '<text x="'+cx+'" y="202" text-anchor="middle" font-size="18" font-weight="700" fill="var(--'+c+')" font-family="Newsreader, serif">'+eng+'</text>'+
       '<text x="'+cx+'" y="224" text-anchor="middle" font-size="16" fill="var(--muted)">'+ko+'</text>';
   };
-  return '<svg class="fig" viewBox="0 0 520 234" role="img" aria-label="한 선반을 두고 키가 모자라 닿지 못하는 쪽과 충분히 닿는 쪽을 견주는 그림">'+
+  return '<svg class="fig" viewBox="0 0 520 234" role="img" aria-label="한 선반을 두고 키가 모자라 닿지 못하는 쪽과 충분히 닿는 쪽을 비교하는 그림">'+
     '<text x="12" y="56" font-size="17" fill="var(--muted)">선반</text>'+
     '<line x1="58" y1="64" x2="508" y2="64" stroke="var(--muted)" stroke-width="3" stroke-dasharray="7 5"/>'+
     '<line x1="58" y1="176" x2="508" y2="176" stroke="var(--muted)" stroke-width="2"/>'+
@@ -1397,7 +1397,7 @@ function renderLearn(){
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_toinfb_v2", NKEY="kkumettang_name";
 var GAME_SLUG="toinf-basic";
-var AREA_NO=5, AREA_NAME="준동사", AREA_GAMES=["TO부정사 기본", "TO부정사 GAME", "가주어 진주어 Level Up", "to부정사 형용사적 용법 · -thing 꾸미기", "의문사 + to부정사", "동명사 GAME", "분사 뽀개기", "분사구 뽀개기", "분사구문 뽀개기"];
+var AREA_NO=5, AREA_NAME="준동사", AREA_GAMES=["TO부정사 기본", "TO부정사 GAME", "가주어 진주어 Level Up", "to부정사 형용사적 용법 · -thing 꾸미기", "의문사 + to부정사", "동명사 GAME", "동명사와 TO부정사 명사적 용법 Level Up", "분사 뽀개기", "분사구 뽀개기", "분사구문 뽀개기"];
 /* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
 var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
 var SHARE={rows:null, key:"", at:0};

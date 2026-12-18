@@ -1,0 +1,2209 @@
+<!doctype html><html data-theme="light"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found]){display:none!important}</style></head><body>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="꾸메땅">
+<meta name="theme-color" content="#0F6E5C">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
+<script src="/theme.js"></script>
+<title>꾸메땅 영문법 Level Up · 07-02 비교급 강조</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Black+Han+Sans&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6F1;
+  --card:#FFFFFF;
+  --ink:#15201D;
+  --muted:#54615D;
+  --line:#E1E5DD;
+  --line-strong:#C9D1C8;
+  --accent:#0F6E5C;
+  --accent-soft:#E1F0EA;
+  --mark:#F3D74B;
+  --ok:#1C7A5B;
+  --ok-soft:#E3F1EA;
+  --no:#BC443A;
+  --no-soft:#FAE6E3;
+  --rn:#0F6E5C; --rn-soft:#E1F0EA;
+  --ra:#8C6410; --ra-soft:#F7ECD2;
+  --rv:#3B5C99; --rv-soft:#E4EBF7;
+  --shadow:0 1px 2px rgba(21,32,29,.05), 0 12px 28px -18px rgba(21,32,29,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+    --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+    --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+    --rn:#5AC6A8; --rn-soft:#15302A;
+    --ra:#E0BC63; --ra-soft:#332B14;
+    --rv:#93B4EC; --rv-soft:#1B2740;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+  --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+  --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+  --rn:#5AC6A8; --rn-soft:#15302A;
+  --ra:#E0BC63; --ra-soft:#332B14;
+  --rv:#93B4EC; --rv-soft:#1B2740;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:19px;line-height:1.62;-webkit-text-size-adjust:100%;
+}
+.wrap{max-width:720px;margin:0 auto;padding:24px 14px 72px;display:flex;flex-direction:column;gap:18px}
+@media (min-width:600px){ .wrap{padding:28px 18px 72px} }
+h1,h2,h3{margin:0;text-wrap:balance}
+
+.masthead{display:flex;flex-direction:column;gap:6px}
+h1{word-break:keep-all;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(27px,7vw,39px);letter-spacing:-.02em;line-height:1.08}
+h1 .mark{background:var(--mark);color:#15201D;padding:0 .12em;border-radius:5px}
+h1 .pre{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:.44em;line-height:1.3;letter-spacing:-.01em;color:var(--accent);margin-bottom:7px}
+h1 .up{white-space:nowrap}
+h1 .up em{font-style:normal;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;color:var(--accent);letter-spacing:-.01em}
+h1 .brand{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;display:inline-block;white-space:nowrap;font-size:1.3em;font-weight:400;letter-spacing:-.02em;background:var(--mark);color:#15201D;padding:0 .13em .04em;border-radius:7px;transform:rotate(-2deg);box-shadow:0 7px 0 -4px rgba(15,110,92,.2)}
+.sub{color:var(--muted);font-size:16.5px}
+
+.rail{display:flex;gap:10px;align-items:flex-end}
+.seg{display:flex;flex-direction:column;gap:7px;flex:1}
+.seg .lab{font-size:17px;letter-spacing:.02em;color:var(--muted);font-weight:700}
+.seg .bar{height:11px;border-radius:99px;background:var(--line);overflow:hidden}
+.seg .fill{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+.pct{font-style:normal;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;color:var(--accent);margin-left:5px;font-variant-numeric:tabular-nums}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px}
+@media (min-width:600px){ .card{padding:24px} }
+h2{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:700;font-size:25px;letter-spacing:-.01em}
+h3{font-size:17.5px;font-weight:700}
+.lead{font-size:18px;color:var(--muted);line-height:1.7}
+.foot{font-size:15px;color:var(--muted);text-align:center;line-height:1.7;margin:0}
+.hide{display:none !important}
+/* ---------- 칭찬 팝업 ---------- */
+.modal{position:fixed;inset:0;background:rgba(21,32,29,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:60;animation:fade .18s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px -20px rgba(0,0,0,.5);max-width:400px;width:100%;padding:26px 22px 22px;text-align:center;display:flex;flex-direction:column;gap:8px;animation:pop .24s ease both}
+.modal .lv{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.modal .sc{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(56px,16vw,72px);line-height:1.05;font-variant-numeric:tabular-nums;color:var(--accent)}
+.modal .sc small{font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;color:var(--muted);font-weight:600;margin-left:5px}
+.modal .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(23px,6.4vw,28px);line-height:1.3;color:var(--ink);text-wrap:balance}
+.modal .s{font-size:16.5px;color:var(--muted);line-height:1.6}
+.modal .tally{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.modal .tally span{font-size:14px;font-weight:800;padding:4px 12px;border-radius:99px;border:1px solid}
+.modal .t-ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.modal .t-no{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.modal .tally .note-line{flex:0 0 100%;border:0;background:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:2px 0 0}
+.modal .btn{margin-top:10px}
+
+
+.namebar{display:flex;flex-direction:column;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.namebar .h{font-size:17px;font-weight:700}
+.namebar .row{display:flex;gap:8px}
+.namebar .note{font-size:16px;color:var(--muted);line-height:1.55}
+input[type=text]{flex:1;min-width:0;font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;padding:11px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+
+.btn{font-family:"IBM Plex Sans KR",sans-serif;font-size:18px;font-weight:700;padding:12px 20px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer;transition:opacity .15s ease,transform .08s ease}
+.btn:hover{opacity:.88}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.small{font-size:16px;padding:8px 14px;border-radius:9px}
+.btn:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions .btn{flex:1;min-width:140px;text-align:center;white-space:normal;word-break:keep-all}
+.nav{display:flex;justify-content:flex-end}
+
+.levels{display:flex;flex-direction:column;gap:10px}
+.lvcard{display:flex;align-items:center;gap:13px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:15px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.lvcard:hover{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard:active{transform:translateY(1px)}
+.lvcard .rank{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;width:46px;height:46px;flex:none;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent)}
+.lvcard .body{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.lvcard .name{font-weight:700;font-size:19.5px}
+.lvcard .name span{font-weight:500;color:var(--muted);font-size:16px}
+.lvcard .desc{font-size:16px;color:var(--muted);line-height:1.5}
+.lvcard .best{flex:none;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:18px;color:var(--ok);font-variant-numeric:tabular-nums;text-align:right}
+.lvcard .best em{display:block;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.lvcard:disabled{opacity:.55;cursor:not-allowed;background:var(--paper)}
+.lvcard:disabled:hover{border-color:var(--line);background:var(--paper)}
+.lvcard:disabled .rank{background:var(--line);color:var(--muted)}
+.lvcard.resume{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard .best.lock{color:var(--muted);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lvcard .best.go{color:var(--accent);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lockmsg{font-size:16px;color:var(--no);font-weight:700;line-height:1.55;margin:0}
+
+/* ---------- 개념 화면 ---------- */
+.concept{display:flex;flex-direction:column;gap:14px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+@media (max-width:560px){ .trio{grid-template-columns:1fr} }
+.role{border:1.5px solid;border-radius:12px;padding:13px 12px;display:flex;flex-direction:column;gap:3px}
+.role .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:21px;line-height:1.2}
+.role .m{font-size:15px;font-weight:700}
+.role .e{font-family:"Newsreader",serif;font-size:18px;color:var(--ink);line-height:1.4;margin-top:3px}
+.r-n{border-color:var(--rn);background:var(--rn-soft)} .r-n .t,.r-n .m{color:var(--rn)}
+.r-a{border-color:var(--ra);background:var(--ra-soft)} .r-a .t,.r-a .m{color:var(--ra)}
+.r-v{border-color:var(--rv);background:var(--rv-soft)} .r-v .t,.r-v .m{color:var(--rv)}
+
+.tobox{align-self:center;font-family:"Newsreader",serif;font-weight:500;font-size:27px;background:var(--ink);color:var(--paper);border-radius:99px;padding:7px 24px}
+svg.fig{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+
+.block{border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;background:var(--paper)}
+.block .bh{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700}
+.block .bh .dot{width:12px;height:12px;border-radius:99px;flex:none}
+.d-n{background:var(--rn)} .d-a{background:var(--ra)} .d-v{background:var(--rv)}
+.block p{margin:0;font-size:17px;color:var(--muted);line-height:1.6}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:20px;line-height:1.45}
+.ex .k{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-size:15.5px;color:var(--muted);line-height:1.5;margin-top:3px}
+.ex b{font-weight:500}
+u.hl{text-decoration:none;padding:0 .12em;border-radius:4px;font-weight:500;background:var(--rn-soft);color:var(--rn);box-shadow:inset 0 -2px 0 var(--rn)}
+u.hl.a{background:var(--ra-soft);color:var(--ra);box-shadow:inset 0 -2px 0 var(--ra)}
+u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(--rv)}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:19px}
+.swap .ar{font-family:"IBM Plex Sans KR",sans-serif;font-weight:800;color:var(--muted);font-size:16px}
+.swap .bad{color:var(--no);text-decoration:line-through}
+.swap .good{color:var(--ok);font-weight:500}
+@media (max-width:520px){ .swap{grid-template-columns:1fr;gap:4px} .swap .ar{transform:rotate(90deg);width:1em} }
+.tip{background:var(--accent-soft);border-radius:11px;padding:14px 15px;font-size:17.5px;line-height:1.6}
+.tip .h{display:block;font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+
+/* ---------- 문제 ---------- */
+.qhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qnum{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:19px;color:var(--accent);font-variant-numeric:tabular-nums}
+.chip{font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);border:1px solid transparent}
+.chip.plain{background:transparent;color:var(--muted);border-color:var(--line)}
+.chip.n{background:var(--rn-soft);color:var(--rn)}
+.chip.a{background:var(--ra-soft);color:var(--ra)}
+.chip.v{background:var(--rv-soft);color:var(--rv)}
+.chip.hard{background:var(--mark);color:#15201D}
+#qlevel{font-size:17px;font-weight:800;padding:5px 13px}
+.qbody{display:flex;flex-direction:column;gap:14px}
+.ask{font-size:20px;font-weight:700;color:var(--ink)}
+.ask .eng{font-family:"Newsreader",serif;font-weight:500;font-size:23px;display:inline-block;margin-top:4px}
+.sent{font-family:"Newsreader","Times New Roman",serif;font-size:clamp(24px,6.6vw,31px);line-height:1.45;letter-spacing:.005em}
+.blank{display:inline-block;min-width:2.6em;border-bottom:2px solid var(--line-strong);vertical-align:baseline}
+.ko{font-size:17.5px;color:var(--muted);line-height:1.6}
+.wordcard{font-family:"Newsreader",serif;font-size:clamp(40px,12.5vw,58px);font-weight:500;text-align:center;padding:16px 10px;border:2px dashed var(--line-strong);border-radius:12px;background:var(--paper);line-height:1.15}
+
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:11px;padding:13px 14px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.opt:active:not(:disabled){transform:translateY(1px)}
+.opt:disabled{cursor:default}
+.opt .key{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:14px;min-width:24px;height:24px;line-height:23px;text-align:center;border-radius:6px;background:var(--paper);color:var(--muted);border:1px solid var(--line);flex:none;margin-top:4px}
+.opt .txt{font-family:"Newsreader",serif;font-size:25px;line-height:1.35}
+.opt.long .txt{font-size:20.5px}
+.opt.kor .txt{font-family:"IBM Plex Sans KR",sans-serif;font-size:18.5px;line-height:1.5}
+.opt.pick-ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.pick-no{border-color:var(--no);background:var(--no-soft)}
+.opt.reveal{border-color:var(--ok);border-style:dashed}
+.opt .res{margin-left:auto;font-weight:800;font-size:15.5px;flex:none;padding-left:8px;line-height:1.6;white-space:nowrap;margin-top:2px}
+.opt.pick-ok .res,.opt.reveal .res{color:var(--ok)}
+.opt.pick-no .res{color:var(--no)}
+
+.exp{border-top:1px solid var(--line);padding-top:15px;display:flex;flex-direction:column;gap:12px;animation:rise .25s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+.verdict{display:flex;align-items:baseline;gap:9px;font-weight:800;font-size:20.5px;flex-wrap:wrap}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
+.verdict .ans{font-family:"Newsreader",serif;font-size:22px;color:var(--ink);font-weight:500}
+.full{border:2px solid var(--accent);border-radius:12px;padding:14px 15px;display:flex;flex-direction:column;gap:7px;background:var(--card)}
+.full .h{font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.full .en{font-family:"Newsreader",serif;font-size:clamp(22px,6.2vw,28px);line-height:1.42}
+.full .en .hl{background:var(--mark);color:#15201D;border-radius:4px;padding:0 .14em;font-weight:500}
+.full .kr{font-size:18.5px;line-height:1.6}
+
+/* ---------- 결과 ---------- */
+.score{display:flex;align-items:baseline;gap:10px;justify-content:center;padding:6px 0 2px}
+.score .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(64px,19vw,90px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score .of{font-size:21px;color:var(--muted);font-weight:600}
+.praise{text-align:center;display:flex;flex-direction:column;gap:6px;padding:2px 0 4px}
+.praise .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(26px,7.4vw,34px);letter-spacing:-.01em;color:var(--accent);line-height:1.28}
+.praise .s{font-size:17.5px;color:var(--muted);line-height:1.6}
+.breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bd{border:1px solid var(--line);border-radius:11px;padding:12px 8px;text-align:center}
+.bd .t{font-size:14px;color:var(--muted);font-weight:600}
+.bd .v{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px;font-variant-numeric:tabular-nums;margin-top:2px}
+.bd.n .t{color:var(--rn)} .bd.a .t{color:var(--ra)} .bd.v3 .t{color:var(--rv)}
+.wrongs{display:flex;flex-direction:column;gap:10px}
+.wrong{border:1px solid var(--line);border-left:4px solid var(--no);border-radius:9px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.wrong .top{display:flex;gap:8px;align-items:baseline}
+.wrong .no{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.wrong .q{font-family:"Newsreader",serif;font-size:19px;line-height:1.4}
+.wrong .a{font-size:16.5px;color:var(--muted);line-height:1.55}
+.wrong .a b{color:var(--ok);font-family:"Newsreader",serif;font-size:19px;font-weight:500}
+.submit-box{display:flex;flex-direction:column;gap:8px;border:2px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:15px}
+.submit-box .h{font-size:17.5px;font-weight:800;color:var(--accent)}
+.submit-box .note{font-size:16.5px;color:var(--ink);line-height:1.55}
+
+/* ---------- 순위 ---------- */
+.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
+.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
+  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
+  border-radius:99px;padding:7px 16px;line-height:1.2}
+.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
+.minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
+.minirank .mh b{font-size:17px;font-weight:800}
+.minirank .mh i{font-style:normal;font-size:14.5px;color:var(--muted)}
+.minirank table.rank td,.minirank table.rank th{padding:8px 7px;font-size:16.5px}
+.minirank table.rank .pt{font-size:18px}
+.minirank table.rank tr.me td{background:var(--accent-soft)}
+.minirank .mine{margin-top:9px;font-size:15.5px;color:var(--muted)}
+.minirank .mine b{color:var(--accent)}
+.tablewrap{overflow-x:auto}
+table.rank{width:100%;border-collapse:collapse;font-size:17.5px}
+table.rank th{text-align:left;font-size:14px;color:var(--muted);font-weight:600;padding:0 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td{padding:11px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td.num,table.rank th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.rank .pos{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--muted);width:36px;font-size:18px}
+table.rank tr.top .pos{color:var(--accent)}
+table.rank .who{font-weight:700;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+table.rank .pt{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:19.5px}
+table.rank .when{color:var(--muted);font-size:15px}
+table.rank tr.me{background:var(--accent-soft)}
+table.rank tr.me .who{color:var(--accent)}
+.empty{font-size:17px;color:var(--muted);text-align:center;padding:24px 0;line-height:1.7}
+.toast{background:var(--ok-soft);border:1.5px solid var(--ok);color:var(--ok);border-radius:11px;padding:13px 15px;font-size:17px;font-weight:700;line-height:1.5}
+
+h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:19px;letter-spacing:0;color:var(--muted)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .key{background:var(--accent);color:#fff;border-color:var(--accent)}
+.multibar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.multihint{font-size:16px;color:var(--muted);flex:1 1 160px;line-height:1.5}
+.lvrow{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.lvrow-h{font-size:16px;font-weight:700;color:var(--muted)}
+.lvrow-btns{display:flex;gap:8px;flex-wrap:wrap}
+.lvchip{flex:1 1 90px;font-family:inherit;font-size:17px;font-weight:700;padding:11px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lvchip:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.lvchip.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.lvchip:disabled{opacity:.45;cursor:not-allowed}
+
+.resumebar{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:14px}
+.resumebar .h{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:19px;color:var(--accent)}
+.resumebar .note{font-size:16.5px;color:var(--ink);line-height:1.5}
+.resumebar .row{display:flex;gap:8px;flex-wrap:wrap}
+.resumebar .row .btn{flex:1 1 130px}
+
+/* 조각을 차례대로 눌러 문장 만들기 */
+.orderbox{display:flex;flex-direction:column;gap:12px}
+.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper)}
+.slotline.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.slotline.no{border-style:solid;border-color:var(--no);background:var(--no-soft)}
+.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.slotline .slot.empty{font-family:inherit;font-size:15.5px;color:var(--muted);background:none;border:0;padding:0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.orderbox .multibar{justify-content:flex-end}
+.orderbox .multihint{flex:1 1 100%;margin-bottom:-4px}
+.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s}
+.chip-w:hover:not(:disabled){background:var(--paper);transform:translateY(-1px)}
+.chip-w:active:not(:disabled){transform:translateY(0)}
+.chip-w.used{opacity:.28;border-style:dashed;cursor:default}
+.chip-w:disabled{cursor:default}
+.chip-w,.slotline .slot{touch-action:none;-webkit-user-select:none;user-select:none}
+.slotline .slot[data-i]{cursor:grab}
+.slotline .slot.ph{border:1.5px dashed var(--line-strong);background:var(--paper);color:transparent}
+.chip-w.lifted{opacity:.22}
+.dragghost{position:fixed;z-index:999;margin:0;pointer-events:none;opacity:.96;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.writebox{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.writebox input{flex:1 1 180px;font-family:"Newsreader",Georgia,serif;font-size:22px;padding:12px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+.writebox input:focus{outline:none;border-color:var(--accent)}
+.writebox input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.writebox input.no{border-color:var(--no);background:var(--no-soft)}
+.writebox input:disabled{opacity:1}
+.writebox .btn{flex:0 0 auto}
+.opts.hide{display:none}
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">07-02 · 비교급 강조 Level Up · 초등</span></h1>
+    <p class="sub">원급과 비교급 가려내기 · 매우는 원급 앞, 훨씬 더는 비교급 앞 · much·far·even·still·a lot · very는 쓰지 않음 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 넓히기와 함정, 3단계 초등 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
+  </header>
+
+  <div class="rail" id="rail" aria-hidden="true">
+    <div class="seg"><span class="lab">LEVEL 1<em class="pct" id="p1"></em></span><div class="bar"><div class="fill" id="f1"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 2<em class="pct" id="p2"></em></span><div class="bar"><div class="fill" id="f2"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 3<em class="pct" id="p3"></em></span><div class="bar"><div class="fill" id="f3"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 4<em class="pct" id="p4"></em></span><div class="bar"><div class="fill" id="f4"></div></div></div>
+  </div>
+
+  <!-- 시작 -->
+  <section class="card" id="start">
+    <h2>단계를 골라 도전해 보세요</h2>
+    <p class="lead">단계마다 따로 채점합니다. 문제를 풀면 바로 ○ ✕ 로 알려 주고, 한 단계가 끝나면 <b>틀린 문제만 다시</b> 풀어 마무리합니다. 순위에는 각 단계의 <b>첫 도전 점수</b>만 올라갑니다.</p>
+    <div class="namebar">
+      <span class="h">이름</span>
+      <div class="row">
+        <input type="text" id="nameIn" maxlength="12" autocomplete="off" placeholder="예: 김하늘">
+        <button class="btn small" id="saveName">저장</button>
+      </div>
+      <span class="note" id="nameNote">이름을 저장하면 순위에 점수를 올릴 수 있습니다.</span>
+    </div>
+    <div id="resumeBar" class="hide"></div>
+    <div class="levels" id="levelPick"></div>
+    <div class="actions">
+      <button class="btn ghost" id="openRank">순위 보기</button>
+    </div>
+    <p class="foot">PC에서는 숫자 키 1~5로 답을 고르고, Enter로 다음 문제로 넘어갈 수 있습니다.</p>
+  </section>
+
+  <!-- 개념 -->
+  <section class="card hide" id="learn">
+    <div class="qhead"><span class="qnum" id="lvnum">LEVEL 1</span><span class="chip plain" id="lvtag">개념 익히기</span></div>
+    <div class="concept" id="learnBody"></div>
+    <div class="actions">
+      <button class="btn" id="toQuiz">이해했어요, 문제 풀기</button>
+      <button class="btn ghost" id="learnBack">단계 선택으로</button>
+    </div>
+  </section>
+
+  <!-- 문제 -->
+  <section class="card hide" id="quiz">
+    <div class="qhead">
+      <span class="qnum" id="qnum">1 / 20</span>
+      <span class="chip" id="qlevel">1단계</span>
+      <span class="chip plain" id="qtag"></span>
+    </div>
+    <div class="qbody" id="qbody"></div>
+    <div id="qexp"></div>
+  </section>
+
+  <!-- 결과 -->
+  <section class="card hide" id="result">
+    <h2 id="rtitle">1단계 결과</h2>
+    <div class="score"><span class="big" id="rscore">0</span><span class="of">/ 100점</span></div>
+    <div class="praise"><span class="t" id="rpraise"></span><span class="s" id="rsub"></span></div>
+    <div class="breakdown" id="rbreak"></div>
+    <div id="rnext"></div>
+    <div id="rsubmit"></div>
+    <div id="rrank"></div>
+    <div id="rwrong"></div>
+    <div class="actions" id="ractions"></div>
+  </section>
+
+  <!-- 순위 -->
+  <section class="card hide" id="rank">
+    <div class="subhead">
+      <h2>도전 순위</h2>
+      <button class="btn ghost small" id="clearBtn">기록 초기화</button>
+    </div>
+    <div id="rankToast"></div>
+    <div class="tabs" id="rankTabs">
+      <button class="tab on" data-t="all">종합</button>
+      <button class="tab" data-t="1">1단계</button>
+      <button class="tab" data-t="2">2단계</button>
+      <button class="tab" data-t="3">3단계</button>
+      <button class="tab" data-t="4">4단계</button>
+    </div>
+    <div id="rankBody"></div>
+    <div class="actions">
+      <button class="btn ghost" id="rankHome">단계 선택으로</button>
+    </div>
+    <p class="foot">순위는 이 기기에 저장되며, 각 단계의 첫 도전 점수만 기록됩니다.</p>
+  </section>
+
+  <p class="foot"><img src="/logo.png" alt="꾸메땅" style="display:block;height:56px;width:auto;margin:0 auto 10px;padding:6px 10px;background:#fff;border-radius:10px">국어로 이해하고 푸는 꾸메땅 영문법 Level Up · 07-02 비교급 강조<br>© 꾸메땅 학습코칭학원 · 무단 복제와 배포를 금합니다.<br>☎ 010.5851.8209</p>
+</div>
+
+
+<div class="modal hide" id="praiseBox" role="dialog" aria-modal="true" aria-labelledby="pmT">
+  <div class="box">
+    <span class="lv" id="pmLv"></span>
+    <span class="sc"><span id="pmSc">0</span><small>/ 100점</small></span>
+    <span class="t" id="pmT"></span>
+    <span class="s" id="pmS"></span>
+    <div class="tally" id="pmTally"></div>
+    <button class="btn" id="pmClose">결과 자세히 보기</button>
+  </div>
+</div>
+
+
+<script>
+"use strict";
+
+/* ===================== 07-02 비교급 강조 Level Up =====================
+   1·2단계 초등 · 3단계 중2 · 4단계 중3
+================================================================= */
+
+/* ---------- LEVEL 1 : 원급과 비교급 (한글로만) ---------- */
+var L1 = [
+  {type:"n", tag:"개념", q:"‘예쁜 · 큰 · 똑똑한’처럼 <b>원래 모습 그대로</b>인 것을 무엇이라고 할까요?",
+   opts:["원급(원래 형용사·부사)","비교급","최상급","명령문","감탄문"], a:0,
+   exp:"비교하지 않은 <b>원래 모습</b>이 원급입니다."},
+
+  {type:"n", tag:"개념", q:"‘더 예쁜 · 더 큰 · 더 똑똑한’처럼 <b>둘을 비교하는</b> 모습을 무엇이라고 할까요?",
+   opts:["비교급(둘을 비교해서 더 ~한)","원급","최상급","평서문","의문문"], a:0,
+   exp:"‘더’가 붙어 둘을 비교하면 비교급입니다."},
+
+  {type:"n", tag:"개념", q:"원급인지 비교급인지 가르는 가장 빠른 표시는 무엇일까요?",
+   opts:["‘더’가 있는지 본다","길이를 센다","끝맺음을 본다","높임말인지 본다","사람 이름을 본다"], a:0,
+   exp:"‘더’가 있으면 비교급, 없으면 원급입니다."},
+
+  {type:"n", tag:"개념", q:"원급이 될 수 있는 품사는 무엇일까요?",
+   opts:["형용사[어떠한지를 나타내는 말]와 부사[어떻게를 나타내는 말]","명사와 대명사","동사와 조동사","전치사와 접속사","감탄사만"], a:0,
+   exp:"‘예쁜(형용사)’도 ‘빨리(부사)’도 원급이 됩니다."},
+
+  {type:"n", tag:"개념", q:"‘빨리’는 어떤 품사일까요?",
+   opts:["부사[어떻게를 나타내는 말]","형용사[어떠한지를 나타내는 말]","명사[사람이나 사물의 이름]","동사[움직임을 나타내는 말]","전치사"], a:0,
+   exp:"‘어떻게’ 달리는지를 말하므로 부사입니다. 부사도 ‘더 빨리’처럼 비교급이 됩니다."},
+
+  {type:"n", tag:"개념", q:"‘예쁜 꽃’에서 원급에 해당하는 말은?",
+   opts:["예쁜","꽃","예쁜 꽃","이","은"], a:0,
+   exp:"원급은 <b>예쁜</b>입니다. ‘더’가 붙지 않은 원래 모습이에요."},
+
+  {type:"n", tag:"개념", q:"‘저 꽃보다 더 예쁜 꽃’에서 비교급에 해당하는 말은?",
+   opts:["더 예쁜","예쁜","꽃","저 꽃","보다"], a:0,
+   exp:"‘더’가 붙은 <b>더 예쁜</b>이 비교급입니다."},
+
+  {type:"n", tag:"개념", q:"‘형이 동생보다 더 빨리 달린다.’에서 비교급이 된 말은?",
+   opts:["빨리","형","동생","달린다","보다"], a:0,
+   exp:"부사 ‘빨리’ 앞에 ‘더’가 붙어 <b>더 빨리</b>가 되었습니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>원급</b>을 모두 고르세요. (여러 개)",
+   opts:["예쁜","큰","빠른","더 예쁜","더 큰"], ans:[0,1,2],
+   exp:"‘더’가 붙지 않은 것이 원급입니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>비교급</b>을 모두 고르세요. (여러 개)",
+   opts:["더 똑똑한","더 높은","더 빨리","똑똑한","높이"], ans:[0,1,2],
+   exp:"‘더’가 붙은 것이 비교급입니다."},
+
+  {type:"n", tag:"개념", q:"원급 앞에 쓰는 우리말 강조말은 어느 무리일까요?",
+   opts:["매우 · 아주 · 정말","훨씬 · 한참 · 더욱","조금 더 · 더욱 더","보다 · 처럼","그리고 · 그러나"], a:0,
+   exp:"‘매우 예쁜’처럼 원급을 세게 말할 때 씁니다."},
+
+  {type:"n", tag:"개념", q:"비교급 앞에 쓰는 우리말 강조말은 어느 무리일까요?",
+   opts:["훨씬 · 한참 · 더욱","매우 · 아주 · 정말","참 · 꽤 · 퍽","보다 · 처럼","그래서 · 그런데"], a:0,
+   exp:"‘훨씬 더 예쁜’처럼 <b>‘더’ 앞</b>에 섭니다."},
+
+  {type:"a", tag:"가려내기", q:"‘이 가방은 크다.’ — 원급일까요, 비교급일까요?",
+   opts:["원급","비교급","최상급","둘 다 아니다","알 수 없다"], a:0,
+   exp:"‘더’가 없으므로 원급입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘이 가방이 저 가방보다 더 크다.’ — 원급일까요, 비교급일까요?",
+   opts:["비교급","원급","최상급","둘 다 아니다","알 수 없다"], a:0,
+   exp:"‘저 가방보다’와 ‘더’가 함께 있습니다."},
+
+  {type:"a", tag:"가려내기", q:"‘동생이 빨리 달린다.’에서 ‘빨리’는 원급일까요, 비교급일까요?",
+   opts:["원급","비교급","최상급","명사다","동사다"], a:0,
+   exp:"부사의 원급입니다. ‘더’가 붙으면 비교급이 됩니다."},
+
+  {type:"a", tag:"가려내기", q:"‘매우 예쁜’과 ‘훨씬 더 예쁜’ 가운데 <b>비교급</b>이 들어간 쪽은?",
+   opts:["훨씬 더 예쁜","매우 예쁜","둘 다 비교급이다","둘 다 원급이다","알 수 없다"], a:0,
+   exp:"‘더 예쁜’이 비교급이고, 그 앞에 ‘훨씬’이 붙었습니다."},
+
+  {type:"a", tag:"가려내기", q:"‘매우 더 똑똑한’이 어색한 까닭은 무엇일까요?",
+   opts:["‘매우’는 원급 앞에만 서기 때문","‘더’가 높임말이기 때문","‘똑똑한’이 틀렸기 때문","문장이 짧기 때문","지난 일이기 때문"], a:0,
+   exp:"비교급 앞에는 ‘훨씬 · 한참 · 더욱 · 조금’이 섭니다."},
+
+  {type:"a", tag:"가려내기", q:"우리말 ‘<b>훨씬 더</b>’를 영어로 쓸 수 있는 낱말은 몇 개일까요?",
+   opts:["다섯 개 — much · far · even · still · a lot","한 개 — very","두 개 — very · much","세 개 — so · very · too","없다"], a:0,
+   exp:"<b>much · far · even · still · a lot</b> 다섯 개를 2단계에서 문장으로 만들어 봅니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘누나는 나보다 훨씬 더 크다.’가 되도록 차례를 놓으세요.",
+   parts:["누나는","나보다","훨씬","더 크다"],
+   exp:"누구 → 비교할 대상 → 훨씬 → 더 ~하다 차례입니다. 영어로는 much taller가 됩니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘형이 동생보다 훨씬 더 빨리 달린다.’가 되도록 차례를 놓으세요.",
+   parts:["형이","동생보다","훨씬","더 빨리","달린다"],
+   exp:"부사도 ‘더 빨리’처럼 비교급이 됩니다. 영어로는 much faster입니다."}
+];
+
+/* ---------- LEVEL 1 더하기 ---------- */
+var X1 = [
+  {type:"n", tag:"개념", q:"‘높이 날다’의 ‘높이’를 비교급으로 바꾸면?",
+   opts:["더 높이","매우 높이","높은","가장 높이","높이높이"], a:0,
+   exp:"부사 앞에 ‘더’를 붙이면 비교급이 됩니다."},
+
+  {type:"n", tag:"개념", q:"‘작은’을 비교급으로 바꾸면?",
+   opts:["더 작은","아주 작은","가장 작은","작게","작다"], a:0,
+   exp:"‘더’를 붙이면 비교급입니다."},
+
+  {type:"n", tag:"개념", q:"비교급을 쓰려면 반드시 있어야 하는 것은?",
+   opts:["비교할 대상(~보다)","높임말","묻는 말","지난 일","큰 소리"], a:0,
+   exp:"비교할 대상이 있어야 ‘더’가 뜻을 가집니다."},
+
+  {type:"n", tag:"개념", q:"‘매우 예쁜’과 ‘훨씬 더 예쁜’은 무엇이 다를까요?",
+   opts:["앞은 하나를 세게, 뒤는 둘을 비교해서 차이가 크다는 말","앞은 사람, 뒤는 물건에 쓴다","앞은 지난 일, 뒤는 지금 일","뜻이 똑같다","앞이 더 센 말이다"], a:0,
+   exp:"원급을 세게 하는 말과 비교급을 세게 하는 말이 서로 다릅니다."},
+
+  {type:"n", tag:"개념", q:"‘훨씬’은 어디에 설까요?",
+   opts:["‘더’ 앞","‘매우’ 앞","문장 끝","이름 앞","‘~보다’ 앞"], a:0,
+   exp:"훨씬 <b>더</b> 크다처럼 늘 ‘더’ 앞입니다. 영어에서도 much <b>taller</b>처럼 비교급 앞에 섭니다."},
+
+  {type:"n", tag:"개념", q:"키가 150cm인 형과 130cm인 동생을 비교할 때 알맞은 말은?",
+   opts:["형이 동생보다 훨씬 더 크다","형이 동생보다 조금 더 크다","형이 매우 크다","동생이 매우 작다","둘은 키가 같다"], a:0,
+   exp:"차이가 크면 <b>훨씬</b>, 작으면 <b>조금</b>입니다."},
+
+  {type:"n", tag:"개념", q:"영어 낱말 <b>much</b>가 비교급 앞에 서면 어떤 뜻이 될까요?",
+   opts:["훨씬","매우","아직도","멀리","~조차"], a:0,
+   exp:"much bigger = 훨씬 더 큰. 다섯 낱말 much · far · even · still · a lot이 모두 그렇습니다."},
+
+  {type:"n", tag:"개념", q:"우리말 ‘<b>매우</b>’에 해당하는 영어 낱말은 어느 것일까요?",
+   opts:["very","much","far","even","still"], a:0,
+   exp:"very는 원급 앞에만 섭니다. 비교급 앞에는 오지 못해요."},
+
+  {type:"n", tag:"개념", multi:true, q:"비교급 앞에서 ‘<b>훨씬</b>’이 되는 낱말을 모두 고르세요. (여러 개)",
+   opts:["much","far","even","very","so"], ans:[0,1,2],
+   exp:"다섯은 much · far · even · still · a lot입니다. very와 so는 원급 쪽이에요."},
+
+  {type:"n", tag:"개념", multi:true, q:"비교급 앞에서 ‘훨씬’이 되는 낱말을 <b>더</b> 고르세요. (여러 개)",
+   opts:["still","a lot","much","very","really"], ans:[0,1,2],
+   exp:"still과 a lot도 비교급 앞에서는 ‘훨씬’입니다."},
+
+  {type:"n", tag:"개념", q:"다음 다섯 가운데 ‘훨씬’이 <b>아닌</b> 것은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"very만 원급 앞에 섭니다. 시험에서 가장 많이 묻는 곳이에요."},
+
+  {type:"n", tag:"개념", q:"much · far · even · still · a lot 다섯은 어디에 설까요?",
+   opts:["비교급 바로 앞","문장 끝","이름 앞","원급 바로 앞","‘보다’ 뒤"], a:0,
+   exp:"much <b>bigger</b> · far <b>taller</b>처럼 비교급 바로 앞입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘오늘은 춥다.’ — 원급일까요, 비교급일까요?",
+   opts:["원급","비교급","최상급","둘 다 아니다","알 수 없다"], a:0,
+   exp:"비교할 대상도 ‘더’도 없습니다."},
+
+  {type:"a", tag:"가려내기", q:"‘오늘이 어제보다 더 춥다.’ — 원급일까요, 비교급일까요?",
+   opts:["비교급","원급","최상급","둘 다 아니다","알 수 없다"], a:0,
+   exp:"‘어제보다’와 ‘더’가 함께 있습니다."},
+
+  {type:"a", tag:"가려내기", q:"‘이 연필은 ___ 길다.’ 빈칸에 알맞은 말은?",
+   opts:["매우","훨씬 더","한참 더","조금 더","더욱 더"], a:0,
+   exp:"비교할 대상이 없으니 원급 자리입니다. 영어로는 very long이 됩니다."},
+
+  {type:"a", tag:"가려내기", q:"‘이 연필이 저 연필보다 ___ 길다.’ 빈칸에 알맞은 말은?",
+   opts:["훨씬 더","매우","아주","정말","참"], a:0,
+   exp:"비교급 자리입니다. 영어로는 much longer가 됩니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그 아이는 아주 똑똑하다.’를 영어로 옮길 때 쓸 낱말은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"원급을 세게 말하므로 very입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그 아이는 형보다 훨씬 더 똑똑하다.’를 영어로 옮길 때 쓸 수 <b>없는</b> 낱말은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"very는 비교급 앞에 서지 못합니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘이 집이 저 집보다 훨씬 더 넓다.’가 되도록 차례를 놓으세요.",
+   parts:["이 집이","저 집보다","훨씬","더 넓다"],
+   exp:"영어로는 much wider가 됩니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘이 꽃은 매우 예쁘다.’가 되도록 차례를 놓으세요.",
+   parts:["이 꽃은","매우","예쁘다"],
+   exp:"원급 자리에는 ‘매우’가 섭니다. 영어로는 very pretty입니다."}
+];
+
+/* ---------- LEVEL 2 : 훨씬을 영어로 ---------- */
+var L2 = [
+  {type:"n", tag:"원래 뜻", q:"<b>much</b> water의 뜻으로 알맞은 것은?",
+   opts:["많은 물","훨씬 물","먼 물","아직 물","깊은 물"], a:0,
+   exp:"much의 원래 뜻은 <b>많은 · 많이</b>입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"He lives <b>far</b> away.에서 far의 뜻은?",
+   opts:["멀리","훨씬","많이","아직도","~조차"], a:0,
+   exp:"far의 원래 뜻은 <b>먼 · 멀리</b>입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"<b>Even</b> a child knows it.에서 even의 뜻은?",
+   opts:["~조차","훨씬","많이","멀리","아직도"], a:0,
+   exp:"even의 원래 뜻은 <b>~조차 · ~까지도</b>입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"I <b>still</b> love you.에서 still의 뜻은?",
+   opts:["아직도","훨씬","많이","멀리","~조차"], a:0,
+   exp:"still의 원래 뜻은 <b>아직도 · 여전히</b>입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"I eat <b>a lot</b>.에서 a lot의 뜻은?",
+   opts:["많이","훨씬","멀리","아직도","~조차"], a:0,
+   exp:"a lot의 원래 뜻은 <b>많이</b>입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"<b>very</b>의 뜻으로 알맞은 것은?",
+   opts:["매우","훨씬","많이","멀리","아직도"], a:0,
+   exp:"very는 우리말 ‘매우’이고 <b>원급</b> 앞에만 섭니다."},
+
+  {type:"n", tag:"원래 뜻", multi:true, q:"원래 뜻이 ‘<b>많은 · 많이</b>’인 것을 모두 고르세요. (여러 개)",
+   opts:["much","a lot","a lot of","far","even"], ans:[0,1,2],
+   exp:"far는 ‘멀리’, even은 ‘~조차’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>much bigger</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 큰","많은 큰","매우 큰","조금 더 큰","가장 큰"], a:0,
+   exp:"비교급 bigger 앞에 섰으므로 much는 <b>훨씬</b>이 됩니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>far taller</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 큰","멀리 큰","매우 큰","조금 더 큰","가장 큰"], a:0,
+   exp:"비교급 앞에서는 far도 <b>훨씬</b>입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>even bigger</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 큰","큰 것조차","매우 큰","조금 더 큰","가장 큰"], a:0,
+   exp:"비교급 앞에서는 even도 <b>훨씬</b>입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>still faster</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 빠른","아직도 빠른","매우 빠른","조금 더 빠른","가장 빠른"], a:0,
+   exp:"비교급 앞에서는 still도 <b>훨씬</b>입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>a lot older</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 나이 많은","많이 나이 많은","매우 나이 많은","조금 더 나이 많은","가장 나이 많은"], a:0,
+   exp:"비교급 앞에서는 a lot도 <b>훨씬</b>입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"다섯 낱말이 ‘훨씬’으로 바뀌는 때는 언제일까요?",
+   opts:["뒤에 -er이나 more가 붙은 말이 올 때","문장 맨 앞에 올 때","문장 맨 뒤에 올 때","이름 앞에 올 때","묻는 말에 쓸 때"], a:0,
+   exp:"<b>비교급 앞</b>에 설 때만 ‘훨씬’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", multi:true, q:"뜻이 ‘<b>훨씬 더 큰</b>’인 것을 모두 고르세요. (여러 개)",
+   opts:["much bigger","far bigger","even bigger","much water","very big"], ans:[0,1,2],
+   exp:"much water는 ‘많은 물’, very big은 ‘매우 큰’입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"She is ___ prettier than me.",
+   opts:["much","very","so","really","too"], a:0,
+   exp:"prettier가 비교급이므로 much가 옵니다. very는 올 수 없어요."},
+
+  {type:"v", tag:"문장에 넣기", q:"He is ___ taller than his brother.",
+   opts:["far","very","so","really","quite"], a:0,
+   exp:"taller 앞에는 far·much·even·still·a lot이 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"This bag is ___ pretty.",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"pretty는 원급이므로 very가 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 바른 문장은?",
+   opts:["My box is much bigger than yours.","My box is very bigger than yours.","My box is much big than yours.","My box is very big than yours.","My box is much more big than yours."], a:0,
+   exp:"much + 비교급이 바른 모양입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 나보다 훨씬 더 예쁘다.’가 되도록 차례를 놓으세요.",
+   parts:["She is","much","prettier","than me."],
+   exp:"강조말 → 비교급 → than 차례입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 형보다 훨씬 더 크다.’가 되도록 차례를 놓으세요.",
+   parts:["He is","far","taller","than his brother."],
+   exp:"far도 비교급 바로 앞에 섭니다."}
+];
+/* ---------- LEVEL 3 : 중2 학교 시험형 ---------- */
+var L3 = [
+  {type:"n", tag:"빈칸 고르기", q:"This river is ___ longer than that one. 빈칸에 들어갈 수 <b>없는</b> 것은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"longer가 비교급이므로 very는 들어갈 수 없습니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"My bag is ___ heavier than yours. 빈칸에 들어갈 수 <b>없는</b> 것은?",
+   opts:["so","much","far","still","a lot"], a:0,
+   exp:"so는 원급 앞에만 섭니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"This movie is ___ more popular than that one. 빈칸에 들어갈 수 <b>없는</b> 것은?",
+   opts:["really","much","far","even","a lot"], a:0,
+   exp:"really도 원급 쪽 낱말입니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"Winter is ___ colder than fall. 빈칸에 알맞은 것은?",
+   opts:["much","very","so","really","quite"], a:0,
+   exp:"비교급 colder 앞이므로 much입니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"This phone is ___ more expensive than mine. 빈칸에 알맞은 것은?",
+   opts:["far","very","so","too","quite"], a:0,
+   exp:"more expensive 앞에는 far·much·even·still·a lot이 옵니다."},
+
+  {type:"n", tag:"빈칸 고르기", multi:true, q:"‘He is ___ smarter than me.’의 빈칸에 들어갈 수 <b>있는</b> 것을 모두 고르세요. (여러 개)",
+   opts:["much","far","even","very","so"], ans:[0,1,2],
+   exp:"very와 so는 비교급 앞에 서지 못합니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"This box is ___ heavy. 빈칸에 알맞은 것은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"heavy는 원급이므로 very입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘much tall’이 틀린 까닭은 무엇일까요?",
+   opts:["tall이 원급이라서 much가 올 수 없다","tall이 비교급이라서","much가 명사라서","tall이 부사라서","much가 과거형이라서"], a:0,
+   exp:"원급 앞에는 <b>very</b>, 비교급 앞에는 <b>much</b>입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘very taller’를 바르게 고친 것은?",
+   opts:["much taller","very tall","much tall","very more tall","very tallest"], a:0,
+   exp:"taller가 비교급이므로 앞에는 much가 와야 합니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘much tall’을 바르게 고친 것은?",
+   opts:["very tall","much taller than","very taller","much more tall","very much tall"], a:0,
+   exp:"원급을 그대로 두려면 앞을 very로 바꿉니다."},
+
+  {type:"a", tag:"very와 가리기", q:"much를 쓸지 very를 쓸지 가리는 방법은?",
+   opts:["뒤에 -er이나 more가 붙어 있는지 본다","낱말의 길이를 센다","문장의 길이를 본다","주어를 본다","than이 있는지만 본다"], a:0,
+   exp:"-er·more가 있으면 much, 없으면 very입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘lots of bigger’가 틀린 까닭은 무엇일까요?",
+   opts:["비교급을 밀어 주는 것은 a lot이고, lots of는 명사 앞에 쓰기 때문","bigger가 틀렸기 때문","lots가 복수라서","of가 빠져서","비교급에는 아무것도 못 붙이기 때문"], a:0,
+   exp:"<b>a lot bigger</b>(○) · lots of money(○)처럼 자리가 다릅니다."},
+
+  {type:"a", tag:"very와 가리기", multi:true, q:"<b>원급</b> 앞에 서는 낱말을 모두 고르세요. (여러 개)",
+   opts:["very","so","really","much","far"], ans:[0,1,2],
+   exp:"much와 far는 비교급 쪽입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"다음 중 <b>틀린</b> 것은?",
+   opts:["very bigger","very big","much bigger","a lot bigger","even bigger"], a:0,
+   exp:"very는 비교급 앞에 서지 못합니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘He is very stronger than me.’에서 고쳐야 할 낱말은?",
+   opts:["very → much","stronger → strong","than → then","is → was","me → I"], a:0,
+   exp:"비교급 앞에는 much가 옵니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘This room is much warm than that one.’에서 고쳐야 할 낱말은?",
+   opts:["warm → warmer","much → very","than → then","is → are","this → these"], a:0,
+   exp:"than이 있으니 비교급 warmer로 고칩니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘He is taller much than I.’을 바르게 고친 것은?",
+   opts:["He is much taller than I.","He is taller than much I.","He is much than taller I.","He is taller than I much.","He much is taller than I."], a:0,
+   exp:"강조말은 <b>비교급 바로 앞</b>에 섭니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 바른 문장은?",
+   opts:["This bag is a lot cheaper than that one.","This bag is lots of cheaper than that one.","This bag is very cheaper than that one.","This bag is a lot cheap than that one.","This bag is much cheap than that one."], a:0,
+   exp:"a lot + 비교급이 바른 모양입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘이 강은 저 강보다 훨씬 더 길다.’가 되도록 차례를 놓으세요.",
+   parts:["This river is","much","longer","than that one."],
+   exp:"강조말 → 비교급 → than 차례입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘그는 나보다 훨씬 더 똑똑하다.’가 되도록 차례를 놓으세요.",
+   parts:["He is","even","smarter","than me."],
+   exp:"even도 비교급 바로 앞에 섭니다."}
+];
+/* ---------- LEVEL 4 : 전 학년 아우르기 ---------- */
+var L4 = [
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>a little bigger</b>의 뜻으로 알맞은 것은?",
+   opts:["조금 더 큰","훨씬 더 큰","매우 큰","가장 큰","작은"], a:0,
+   exp:"차이가 작으면 <b>a little · a bit</b>, 크면 much·far입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>a bit colder</b>의 뜻으로 알맞은 것은?",
+   opts:["조금 더 추운","훨씬 더 추운","매우 추운","가장 추운","따뜻한"], a:0,
+   exp:"a bit도 ‘조금 더’입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"차이가 <b>크다</b>고 말할 때 쓰는 낱말은?",
+   opts:["much","a little","a bit","a few","very"], a:0,
+   exp:"much·far·even·still·a lot은 차이가 클 때입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘This one is big, but that one is ___ bigger.’ 빈칸에 가장 알맞은 것은?",
+   opts:["even","very","so","too","quite"], a:0,
+   exp:"앞에 이미 센 것이 나왔을 때 even·still을 쓰면 ‘그보다도 더’라는 느낌이 됩니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>by far the best</b>의 뜻으로 알맞은 것은?",
+   opts:["단연코 가장 좋은","훨씬 더 좋은","조금 더 좋은","매우 좋은","멀리 있는 좋은"], a:0,
+   exp:"최상급을 밀어 줄 때는 <b>by far the + 최상급</b>입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘She is the ___ best singer.’ 빈칸에 알맞은 것은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"the 뒤에 very를 넣어 최상급을 밀어 주는 이 자리만 예외입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"‘<b>조금 더</b>’를 뜻하는 것을 모두 고르세요. (여러 개)",
+   opts:["a little","a bit","slightly","much","far"], ans:[0,1,2],
+   exp:"much와 far는 ‘훨씬’입니다."},
+
+  {type:"a", tag:"세 자리", q:"<b>원급</b>을 밀어 주는 낱말은 어느 무리일까요?",
+   opts:["very · so · really","much · far · even","by far the · the very","a little · a bit","than · as"], a:0,
+   exp:"원급은 very 무리, 비교급은 much 무리, 최상급은 by far 무리입니다."},
+
+  {type:"a", tag:"세 자리", q:"<b>최상급</b>을 밀어 주는 말은 어느 것일까요?",
+   opts:["by far the","much","very + 비교급","a little","so"], a:0,
+   exp:"by far the tallest · the very tallest"},
+
+  {type:"a", tag:"세 자리", q:"‘매우 키가 큰’을 영어로 바르게 쓴 것은?",
+   opts:["very tall","much tall","much taller","very taller","by far tall"], a:0,
+   exp:"원급 tall 앞에는 very입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘훨씬 더 키가 큰’을 영어로 바르게 쓴 것은?",
+   opts:["much taller","very taller","much tall","by far taller","so taller"], a:0,
+   exp:"비교급 taller 앞에는 much입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘단연코 가장 키가 큰’을 영어로 바르게 쓴 것은?",
+   opts:["by far the tallest","much the tallest","very the tallest","far tallest","much tallest"], a:0,
+   exp:"최상급 앞에는 by far the가 옵니다."},
+
+  {type:"a", tag:"세 자리", q:"뒤에 붙은 모양으로 강조말을 가리는 방법으로 알맞은 것은?",
+   opts:["그냥 형용사면 very, -er·more면 much, -est·most면 by far the","길이로 가린다","than이 있는지만 본다","주어로 가린다","문장 끝을 본다"], a:0,
+   exp:"붙은 꼬리만 보면 바로 가려집니다."},
+
+  {type:"a", tag:"세 자리", multi:true, q:"<b>비교급</b>을 밀어 주는 낱말을 모두 고르세요. (여러 개)",
+   opts:["much","still","a little","very","by far the"], ans:[0,1,2],
+   exp:"a little도 비교급 앞에 섭니다. 뜻만 ‘조금 더’로 다릅니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["He is a little taller than me.","He is a little tall than me.","He is a little the tallest.","He is very taller than me.","He is a few taller than me."], a:0,
+   exp:"a little + 비교급 + than이 바른 모양입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘She is by far taller than me.’에서 어색한 까닭은?",
+   opts:["by far는 최상급을 밀어 주는 말이기 때문","taller가 틀렸기 때문","than이 빠졌기 때문","She가 틀렸기 때문","is가 틀렸기 때문"], a:0,
+   exp:"비교급 앞에는 much·far를, 최상급 앞에는 by far the를 씁니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘This is much the most popular song.’을 바르게 고친 것은?",
+   opts:["This is by far the most popular song.","This is very the most popular song.","This is much more popular song.","This is far the most popular song.","This is a lot the most popular song."], a:0,
+   exp:"최상급을 밀어 줄 때는 by far the입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["My room is very cleaner than yours.","My room is much cleaner than yours.","My room is a bit cleaner than yours.","My room is very clean.","My room is by far the cleanest."], a:0,
+   exp:"very는 비교급 앞에 서지 못합니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘이것도 큰데 저것은 훨씬 더 크다.’가 되도록 차례를 놓으세요.",
+   parts:["This one is big,","but that one is","even","bigger."],
+   exp:"앞에 센 것이 나왔을 때는 even이 잘 어울립니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그녀는 단연코 가장 좋은 가수다.’가 되도록 차례를 놓으세요.",
+   parts:["She is","by far","the best","singer."],
+   exp:"by far → the + 최상급 차례입니다."}
+];
+/* ---------- LEVEL 2 더하기 ---------- */
+var X2 = [
+  {type:"n", tag:"원래 뜻", q:"<b>a lot of</b> books에서 a lot of의 뜻은?",
+   opts:["많은","훨씬","멀리","아직도","~조차"], a:0,
+   exp:"a lot of는 명사 앞에서 ‘많은’입니다. 비교급 앞에서는 a lot만 써서 ‘훨씬’이 됩니다."},
+
+  {type:"n", tag:"원래 뜻", q:"She is <b>still</b> at school.에서 still의 뜻은?",
+   opts:["아직도","훨씬","많이","멀리","~조차"], a:0,
+   exp:"still의 원래 뜻은 ‘아직도 · 여전히’입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"It is <b>far</b> from here.에서 far의 뜻은?",
+   opts:["먼","훨씬","많은","아직도","~조차"], a:0,
+   exp:"far의 원래 뜻은 ‘먼 · 멀리’입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"<b>Even</b> my teacher was surprised.에서 even의 뜻은?",
+   opts:["~조차","훨씬","많이","아직도","멀리"], a:0,
+   exp:"‘선생님조차 놀랐다’는 뜻입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"How <b>much</b> is it?에서 much의 뜻은?",
+   opts:["얼마","훨씬","멀리","아직도","~조차"], a:0,
+   exp:"How much는 ‘얼마’입니다. much는 ‘많은 · 얼마’로 쓰이다가 비교급 앞에서만 ‘훨씬’이 됩니다."},
+
+  {type:"n", tag:"원래 뜻", multi:true, q:"비교급 앞에서 ‘<b>훨씬</b>’이 되는 낱말을 모두 고르세요. (여러 개)",
+   opts:["still","even","far","very","quite"], ans:[0,1,2],
+   exp:"다섯은 much · far · even · still · a lot입니다."},
+
+  {type:"n", tag:"원래 뜻", q:"비교급을 만드는 두 가지 방법은 무엇일까요?",
+   opts:["짧은 말에 -er, 긴 말 앞에 more","짧은 말에 -est, 긴 말 앞에 most","모두 -er","모두 more","앞에 very를 붙인다"], a:0,
+   exp:"taller · bigger처럼 <b>-er</b>, more difficult처럼 <b>more</b>입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>much more difficult</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 어려운","많이 어려운","매우 어려운","조금 더 어려운","가장 어려운"], a:0,
+   exp:"more difficult가 비교급이므로 much는 ‘훨씬’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>far more important</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 중요한","멀리 중요한","매우 중요한","조금 더 중요한","가장 중요한"], a:0,
+   exp:"more가 붙은 비교급 앞에서도 far는 ‘훨씬’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>even more expensive</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 비싼","비싼 것조차","매우 비싼","조금 더 비싼","가장 비싼"], a:0,
+   exp:"even도 비교급 앞에서는 ‘훨씬’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>much heavier</b>의 뜻으로 알맞은 것은?",
+   opts:["훨씬 더 무거운","많이 무거운","매우 무거운","조금 더 무거운","가장 무거운"], a:0,
+   exp:"heavy → heavier, 그 앞의 much는 ‘훨씬’입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"<b>much water</b>와 <b>much colder</b>에서 much의 뜻은 어떻게 다를까요?",
+   opts:["앞은 ‘많은’, 뒤는 ‘훨씬’","앞은 ‘훨씬’, 뒤는 ‘많은’","둘 다 ‘많은’","둘 다 ‘훨씬’","둘 다 ‘매우’"], a:0,
+   exp:"뒤에 <b>비교급</b>이 오면 ‘훨씬’으로 바뀝니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", multi:true, q:"뜻이 ‘<b>훨씬 더 어려운</b>’인 것을 모두 고르세요. (여러 개)",
+   opts:["much more difficult","far more difficult","even more difficult","very difficult","much difficult"], ans:[0,1,2],
+   exp:"very difficult는 ‘매우 어려운’, much difficult는 쓸 수 없는 모양입니다."},
+
+  {type:"a", tag:"훨씬으로 바뀌기", q:"비교급 앞에 설 수 <b>없는</b> 낱말은?",
+   opts:["very","much","far","even","still"], a:0,
+   exp:"very는 원급 앞에만 섭니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"This book is ___ more interesting than that one.",
+   opts:["much","very","so","really","quite"], a:0,
+   exp:"more interesting이 비교급이므로 much가 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"Today is ___ colder than yesterday.",
+   opts:["a lot","very","so","really","quite"], a:0,
+   exp:"colder 앞에는 a lot·much·far·even·still이 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"This question is ___ difficult.",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"difficult는 원급이므로 very가 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 바른 문장은?",
+   opts:["Health is far more important than money.","Health is very more important than money.","Health is far important than money.","Health is very important than money.","Health is far more importanter than money."], a:0,
+   exp:"far + more important가 바른 모양입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘이 책이 저 책보다 훨씬 더 재미있다.’가 되도록 차례를 놓으세요.",
+   parts:["This book is","much","more interesting","than that one."],
+   exp:"강조말 → more + 형용사 → than 차례입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘오늘이 어제보다 훨씬 더 춥다.’가 되도록 차례를 놓으세요.",
+   parts:["Today is","a lot","colder","than yesterday."],
+   exp:"a lot도 비교급 바로 앞에 섭니다."}
+];
+/* ---------- LEVEL 3 더하기 ---------- */
+var X3 = [
+  {type:"n", tag:"빈칸 고르기", q:"English is ___ easier than math. 빈칸에 들어갈 수 <b>없는</b> 것은?",
+   opts:["too","much","far","even","a lot"], a:0,
+   exp:"too는 ‘너무’로 원급 앞에 섭니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"My brother is ___ busier than me. 빈칸에 알맞은 것은?",
+   opts:["still","very","so","too","quite"], a:0,
+   exp:"busier가 비교급이므로 still이 옵니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"This story is ___ more useful than that one. 빈칸에 알맞은 것은?",
+   opts:["even","very","so","too","really"], a:0,
+   exp:"more useful 앞에는 even이 올 수 있습니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"The test was ___ difficult. 빈칸에 알맞은 것은?",
+   opts:["very","much","far","even","a lot"], a:0,
+   exp:"difficult가 원급이므로 very입니다."},
+
+  {type:"n", tag:"빈칸 고르기", multi:true, q:"‘It is ___ hotter today.’의 빈칸에 들어갈 수 <b>있는</b> 것을 모두 고르세요. (여러 개)",
+   opts:["much","a lot","still","very","really"], ans:[0,1,2],
+   exp:"hotter가 비교급이므로 very와 really는 안 됩니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"She speaks ___ faster than her friend. 빈칸에 알맞은 것은?",
+   opts:["much","very","so","too","quite"], a:0,
+   exp:"부사의 비교급 faster 앞에도 much가 옵니다."},
+
+  {type:"n", tag:"빈칸 고르기", q:"비교급을 밀어 주는 다섯 낱말이 아닌 것은?",
+   opts:["quite","much","far","still","a lot"], a:0,
+   exp:"다섯은 much · far · even · still · a lot입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘very more beautiful’을 바르게 고친 것은?",
+   opts:["much more beautiful","very beautiful than","much beautiful","very more beautifuler","so more beautiful"], a:0,
+   exp:"more beautiful이 비교급이므로 앞은 much입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘much interesting’을 바르게 고친 것은?",
+   opts:["very interesting","much interestinger","far interesting","even interesting","a lot interesting"], a:0,
+   exp:"원급 앞에는 very가 옵니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘a lot of colder’가 틀린 까닭은?",
+   opts:["비교급 앞에는 of 없이 a lot만 쓰기 때문","colder가 틀렸기 때문","a가 빠졌기 때문","lot이 복수가 아니라서","of가 두 개라서"], a:0,
+   exp:"<b>a lot colder</b>(○) · a lot of water(○)"},
+
+  {type:"a", tag:"very와 가리기", q:"다음 중 <b>틀린</b> 것은?",
+   opts:["so stronger","so strong","much stronger","far stronger","still stronger"], a:0,
+   exp:"so는 원급 앞에만 섭니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘He is much more tall than me.’에서 틀린 곳은?",
+   opts:["more tall → taller","much → very","than → then","is → was","me → I"], a:0,
+   exp:"짧은 말 tall은 more가 아니라 <b>-er</b>로 비교급을 만듭니다."},
+
+  {type:"a", tag:"very와 가리기", multi:true, q:"<b>비교급</b> 앞에 서는 낱말을 모두 고르세요. (여러 개)",
+   opts:["much","even","a lot","too","quite"], ans:[0,1,2],
+   exp:"too와 quite는 원급 쪽입니다."},
+
+  {type:"a", tag:"very와 가리기", q:"‘much’가 ‘훨씬’이 아니라 ‘많은’으로 쓰인 것은?",
+   opts:["much snow","much colder","much better","much faster","much stronger"], a:0,
+   exp:"뒤에 명사가 오면 ‘많은’, 비교급이 오면 ‘훨씬’입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘This bag is very heavier than mine.’에서 고쳐야 할 낱말은?",
+   opts:["very → much","heavier → heavy","than → then","is → was","mine → my"], a:0,
+   exp:"비교급 앞에는 much가 옵니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Math is far difficult than English.’에서 고쳐야 할 낱말은?",
+   opts:["difficult → more difficult","far → very","than → then","is → are","Math → Maths"], a:0,
+   exp:"than이 있으니 비교급으로 만들어야 합니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘She runs much than faster me.’을 바르게 고친 것은?",
+   opts:["She runs much faster than me.","She runs faster much than me.","She runs than much faster me.","She much runs faster than me.","She runs faster than much me."], a:0,
+   exp:"강조말 → 비교급 → than 차례입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["This room is very warmer than that one.","This room is much warmer than that one.","This room is very warm.","This room is far warmer than that one.","This room is a lot warmer than that one."], a:0,
+   exp:"very는 비교급 앞에 서지 못합니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘건강이 돈보다 훨씬 더 중요하다.’가 되도록 차례를 놓으세요.",
+   parts:["Health is","far","more important","than money."],
+   exp:"far + more + 형용사 차례입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘이 가방이 내 것보다 훨씬 더 싸다.’가 되도록 차례를 놓으세요.",
+   parts:["This bag is","a lot","cheaper","than mine."],
+   exp:"a lot은 of 없이 비교급 앞에 섭니다."}
+];
+/* ---------- LEVEL 4 더하기 ---------- */
+var X4 = [
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>a little more expensive</b>의 뜻으로 알맞은 것은?",
+   opts:["조금 더 비싼","훨씬 더 비싼","매우 비싼","가장 비싼","값싼"], a:0,
+   exp:"a little은 more가 붙은 비교급 앞에도 섭니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"차이가 <b>작다</b>고 말할 때 쓰는 낱말은?",
+   opts:["a bit","much","far","even","still"], a:0,
+   exp:"a little · a bit · slightly가 ‘조금 더’입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘It was cold yesterday, but it is ___ colder today.’ 빈칸에 가장 알맞은 것은?",
+   opts:["still","very","so","too","quite"], a:0,
+   exp:"앞에 이미 추웠다는 말이 나왔으므로 still(그래도 더)이 어울립니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>the very best</b>와 <b>by far the best</b>의 공통점은?",
+   opts:["둘 다 최상급을 밀어 준다","둘 다 비교급을 밀어 준다","둘 다 원급을 밀어 준다","뜻이 반대다","둘 다 틀린 모양이다"], a:0,
+   exp:"최상급을 세게 말하는 두 가지 모양입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘a few’와 ‘a little’ 가운데 비교급 앞에 서는 것은?",
+   opts:["a little","a few","둘 다 선다","둘 다 서지 못한다","알 수 없다"], a:0,
+   exp:"a few는 셀 수 있는 명사 앞에 섭니다. 비교급 앞에는 <b>a little</b>입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"비교급 앞에 설 수 <b>없는</b> 것은?",
+   opts:["by far the","a little","a bit","much","still"], a:0,
+   exp:"by far the는 최상급 앞에 섭니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"‘<b>훨씬 더</b>’를 뜻하는 것을 모두 고르세요. (여러 개)",
+   opts:["much","far","a lot","a little","a bit"], ans:[0,1,2],
+   exp:"a little과 a bit은 ‘조금 더’입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘매우 어려운’을 영어로 바르게 쓴 것은?",
+   opts:["very difficult","much difficult","much more difficult","very more difficult","by far difficult"], a:0,
+   exp:"원급 앞에는 very입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘훨씬 더 어려운’을 영어로 바르게 쓴 것은?",
+   opts:["much more difficult","very more difficult","much difficult","by far difficult","so more difficult"], a:0,
+   exp:"비교급 more difficult 앞에는 much입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘단연코 가장 어려운’을 영어로 바르게 쓴 것은?",
+   opts:["by far the most difficult","much the most difficult","very the most difficult","far most difficult","a lot the most difficult"], a:0,
+   exp:"최상급 앞에는 by far the입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘조금 더 어려운’을 영어로 바르게 쓴 것은?",
+   opts:["a little more difficult","a few more difficult","a little difficult","much more difficult","very more difficult"], a:0,
+   exp:"a little + 비교급입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘so’는 어느 자리에 설까요?",
+   opts:["원급 앞","비교급 앞","최상급 앞","명사 앞","than 뒤"], a:0,
+   exp:"so는 very와 같은 무리입니다."},
+
+  {type:"a", tag:"세 자리", q:"‘even’은 어느 자리에 설까요?",
+   opts:["비교급 앞","원급 앞","최상급 앞","than 뒤","문장 끝"], a:0,
+   exp:"even bigger처럼 비교급 앞에 섭니다."},
+
+  {type:"a", tag:"세 자리", multi:true, q:"<b>원급</b> 앞에 서는 낱말을 모두 고르세요. (여러 개)",
+   opts:["so","too","quite","much","even"], ans:[0,1,2],
+   exp:"much와 even은 비교급 쪽입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["This is by far the most useful book.","This is much the most useful book.","This is very the most useful book.","This is by far most useful book.","This is far the useful book."], a:0,
+   exp:"by far the + 최상급이 바른 모양입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘My sister is a few years older than me.’에서 a few가 가리키는 것은?",
+   opts:["years라는 명사","older라는 비교급","than이라는 낱말","sister라는 주어","me라는 목적어"], a:0,
+   exp:"a few는 <b>명사</b> years 앞에 붙은 것입니다. 비교급을 밀어 주는 말이 아닙니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘It is a little much colder today.’에서 빼야 할 말은?",
+   opts:["much","a little","colder","today","is"], a:0,
+   exp:"강조말은 <b>하나만</b> 씁니다. a little과 much를 겹쳐 쓰지 않아요."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["She sings very better than me.","She sings much better than me.","She sings a lot better than me.","She sings very well.","She is by far the best singer."], a:0,
+   exp:"better가 비교급이므로 very는 올 수 없습니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘오늘은 어제보다 조금 더 춥다.’가 되도록 차례를 놓으세요.",
+   parts:["It is","a little","colder","than yesterday."],
+   exp:"차이가 작을 때는 a little을 씁니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘이것이 단연코 가장 쓰임새 있는 책이다.’가 되도록 차례를 놓으세요.",
+   parts:["This is","by far","the most useful","book."],
+   exp:"by far → the + 최상급 차례입니다."}
+];
+
+function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.concat(a.filter(function(q){return q.type===t;}), b.filter(function(q){return q.type===t;})); },[]); }
+L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
+
+var LEVELS = {
+  1:{name:"Level 1 · 원급과 비교급", desc:"한글로만 · 개념 24 · 가려내기 16 · 예쁜과 더 예쁜 · 원급(원래 형용사·부사)과 비교급 가려내기 · 매우는 원급 앞, 훨씬 더는 비교급 앞 · much·far·even·still·a lot 눈에 익히기 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  2:{name:"Level 2 · 훨씬을 영어로", desc:"쉬운 영어 · 다섯 낱말의 원래 뜻 · 비교급 앞에 설 때만 ‘훨씬’ · 비교급 만들어 붙이기 · very는 원급 앞 · 초등도 가능", qs:L2, typeLabels:{n:"원래 뜻",a:"훨씬으로 바뀌기",v:"문장에 넣기"}},
+  3:{name:"Level 3 · 중2 학교 시험형", desc:"빈칸에 들어갈 수 없는 것 고르기 · very와 가리기 · much + 원급은 안 됨 · a lot과 lots of · 고치기와 배열", qs:L3, typeLabels:{n:"빈칸 고르기",a:"very와 가리기",v:"고치기와 배열"}},
+  4:{name:"Level 4 · 전 학년 아우르기", desc:"a little·a bit은 조금 더 · by far the 최상급 · the very 최상급 · 원급 강조와 비교급 강조 한자리에서 가리기 · 종합", qs:L4, typeLabels:{n:"비슷한 말과 가리기",a:"세 자리",v:"종합과 고난도"}}
+};
+
+/* ===================== 개념 화면 그림 ===================== */
+
+/* 매우 vs 훨씬 더 */
+function figTwoWays(){
+  return '<svg class="fig" viewBox="0 0 520 124" role="img" aria-label="하나를 세게 말하기와 둘을 비교해서 말하기를 나란히 보여 주는 그림">'+
+    '<rect x="8" y="10" width="238" height="104" rx="12" fill="none" stroke="var(--nn)" stroke-width="2.5"/>'+
+    '<rect x="274" y="10" width="238" height="104" rx="12" fill="none" stroke="var(--rn)" stroke-width="2.5"/>'+
+    '<text x="127" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="var(--nn)">하나를 세게</text>'+
+    '<text x="393" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="var(--rn)">둘을 비교해서</text>'+
+    '<text x="127" y="64" text-anchor="middle" font-size="19" font-weight="700" fill="var(--ink)">매우 예쁜</text>'+
+    '<text x="393" y="64" text-anchor="middle" font-size="19" font-weight="700" fill="var(--ink)">훨씬 더 예쁜</text>'+
+    '<text x="127" y="88" text-anchor="middle" font-size="14" fill="var(--ink)">비교할 대상이 없다</text>'+
+    '<text x="393" y="88" text-anchor="middle" font-size="14" fill="var(--ink)">‘~보다’와 ‘더’가 있다</text>'+
+    '<text x="127" y="106" text-anchor="middle" font-size="13" fill="var(--nn)">매우 · 아주 · 정말</text>'+
+    '<text x="393" y="106" text-anchor="middle" font-size="13" fill="var(--rn)">훨씬 · 한참 · 더욱</text>'+
+  '</svg>';
+}
+
+/* 다섯 낱말이 비교급 앞에 서는 그림 */
+function figFive2(){
+  return '<svg class="fig" viewBox="0 0 520 118" role="img" aria-label="much far even still a lot 다섯 낱말이 비교급 앞에 서는 그림">'+
+    '<defs><marker id="arec" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">'+
+    '<path d="M0,0 L9,4.5 L0,9 z" fill="var(--rn)"/></marker></defs>'+
+    [["much",46],["far",146],["even",246],["still",336],["a lot",440]].map(function(x){
+      return '<text x="'+x[1]+'" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="var(--rn)">'+x[0]+'</text>';
+    }).join('')+
+    '<line x1="260" y1="40" x2="260" y2="68" stroke="var(--rn)" stroke-width="2.5" marker-end="url(#arec)"/>'+
+    '<rect x="150" y="72" width="220" height="34" rx="9" fill="none" stroke="var(--ink)" stroke-width="2.5"/>'+
+    '<text x="260" y="95" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink)">비교급 (-er · more ~)</text>'+
+  '</svg>';
+}
+
+/* ===================== 개념 읽기 ===================== */
+
+function learn1(){
+  return ''+
+  '<h2>LEVEL 1 · 원급과 비교급</h2>'+
+  '<p class="lead">‘예쁜’과 ‘<b>더</b> 예쁜’. 이 둘을 가려내는 것이 오늘 할 일입니다. 원래 모습 그대로면 <b>원급(원래 형용사·부사)</b>, ‘더’가 붙어 둘을 비교하면 <b>비교급(둘을 비교해서 더 ~한)</b>이에요.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 원급과 비교급</span>'+
+    '<div class="swap"><span>예쁜 · 큰 · 똑똑한 · 빠른</span><span class="ar">+ 더</span><span class="good">더 예쁜 · 더 큰 · 더 똑똑한 · 더 빠른</span></div>'+
+    '<div class="swap"><span>빨리 · 높이</span><span class="ar">+ 더</span><span class="good">더 빨리 · 더 높이</span></div>'+
+    '<p><b>형용사[어떠한지를 나타내는 말]</b>도 <b>부사[어떻게를 나타내는 말]</b>도 모두 원급이 되고, 앞에 ‘더’가 붙으면 비교급이 됩니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>② 한글 문장에서 찾아보기</span>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px"><b>예쁜</b> 꽃<span class="k">원급 — ‘더’가 붙지 않은 원래 모습</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">저 꽃보다 <b>더 예쁜</b> 꽃<span class="k">비교급 — ~보다와 더가 있다</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">동생이 <b>빨리</b> 달린다.<span class="k">원급(부사)</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">형이 동생보다 <b>더 빨리</b> 달린다.<span class="k">비교급(부사)</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>③ 강조말도 갈라집니다</span>'+
+    figTwoWays()+
+    '<div class="swap"><span>매우 예쁜</span><span class="ar">↔</span><span class="good">훨씬 더 예쁜</span></div>'+
+    '<div class="swap"><span>매우 똑똑한</span><span class="ar">↔</span><span class="good">훨씬 더 똑똑한</span></div>'+
+    '<div class="swap"><span>매우 큰</span><span class="ar">↔</span><span class="good">훨씬 더 큰</span></div>'+
+    '<div class="swap"><span class="bad">매우 더 예쁜</span><span class="ar">→</span><span class="good">훨씬 더 예쁜</span></div>'+
+    '<p>‘매우 · 아주 · 정말’은 <b>원급 앞</b>, ‘훨씬 · 한참 · 더욱 · 조금’은 <b>‘더’ 앞</b>입니다. 자리를 바꿔 쓰면 어색해져요.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>④ 영어 낱말을 눈에 익혀 둡시다</span>'+
+    figFive2()+
+    '<div class="swap"><span>매우</span><span class="ar">→</span><span class="good">very</span></div>'+
+    '<div class="swap"><span>훨씬 더</span><span class="ar">→</span><span class="good">much · far · even · still · a lot</span></div>'+
+    '<p>다섯 낱말은 모두 <b>비교급 앞</b>에 섭니다. very만 <b>원급 앞</b>에 서요. 뜻과 쓰는 법은 2단계에서 하나씩 풀어 봅니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">차이의 크기까지</span>150cm와 130cm는 <b>훨씬</b> 더 크다, 150cm와 148cm는 <b>조금</b> 더 크다. 같은 ‘더’라도 앞에 무엇이 붙느냐로 차이가 얼마나 나는지를 알려 줍니다.</div>'+
+  '<div class="tip"><span class="h">이 단계에서 할 일</span>우리말 문장에서 <b>원급과 비교급</b>을 가려내고, ‘매우’ 자리와 ‘훨씬 더’ 자리를 구별합니다. 영어 다섯 낱말은 눈에 익히기만 하면 됩니다.</div>';
+}
+
+function learn2(){
+  return ''+
+  '<h2>LEVEL 2 · 훨씬을 영어로</h2>'+
+  '<p class="lead">다섯 낱말에는 <b>원래 뜻</b>이 따로 있습니다. 그런데 <b>비교급 앞에 서는 순간</b>에만 ‘훨씬’으로 바뀌어요. 이 한 가지만 잡으면 됩니다.</p>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-n"></i>① 다섯 낱말의 원래 뜻</span>'+
+    '<div class="ex">much water<span class="k">많은 물</span></div>'+
+    '<div class="ex">far away<span class="k">멀리 떨어진</span></div>'+
+    '<div class="ex">Even a child knows it.<span class="k">아이조차 그것을 안다</span></div>'+
+    '<div class="ex">I still love you.<span class="k">나는 아직도 너를 좋아한다</span></div>'+
+    '<div class="ex">I eat a lot.<span class="k">나는 많이 먹는다</span></div>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-a"></i>② 비교급 앞에 서면 ‘훨씬’으로 바뀝니다</span>'+
+    '<div class="swap"><span>much water <i>많은 물</i></span><span class="ar">→</span><span class="good">much bigger <i>훨씬 더 큰</i></span></div>'+
+    '<div class="swap"><span>far away <i>멀리</i></span><span class="ar">→</span><span class="good">far taller <i>훨씬 더 큰</i></span></div>'+
+    '<div class="swap"><span>even a child <i>아이조차</i></span><span class="ar">→</span><span class="good">even bigger <i>훨씬 더 큰</i></span></div>'+
+    '<div class="swap"><span>still love <i>아직도 좋아해</i></span><span class="ar">→</span><span class="good">still faster <i>훨씬 더 빠른</i></span></div>'+
+    '<div class="swap"><span>eat a lot <i>많이 먹다</i></span><span class="ar">→</span><span class="good">a lot older <i>훨씬 더 나이 많은</i></span></div>'+
+    '<p>가리는 법은 하나입니다. <b>뒤에 -er이나 more가 붙어 있는가.</b> 붙어 있으면 그 낱말은 ‘훨씬’이에요.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 비교급 만들어 붙이기</span>'+
+    '<div class="swap"><span>짧은 말</span><span class="ar">→</span><span class="good">-er (taller · bigger · faster)</span></div>'+
+    '<div class="swap"><span>긴 말</span><span class="ar">→</span><span class="good">more (more beautiful)</span></div>'+
+    '<div class="ex">She is <u class="hl a">much</u> prettier than me.<span class="k">그녀는 나보다 훨씬 더 예쁘다</span></div>'+
+    '<div class="ex">He is <u class="hl a">far</u> taller than his brother.<span class="k">그는 형보다 훨씬 더 크다</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>④ very가 서는 자리는 따로 있습니다</span>'+
+    '<div class="swap"><span class="bad">very prettier</span><span class="ar">→</span><span class="good">much prettier</span></div>'+
+    '<div class="swap"><span>very pretty</span><span class="ar">○</span><span class="good">원급을 세게 말할 때</span></div>'+
+    '<p>very는 우리말 ‘<b>매우</b>’입니다. 그래서 <b>원급</b> 앞에만 섭니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">한 줄로 정리</span>매우 → <b>very + 원급</b> · 훨씬 더 → <b>much·far·even·still·a lot + 비교급</b></div>';
+}
+
+function learn3(){
+  return ''+
+  '<h2>LEVEL 3 · 중2 학교 시험형</h2>'+
+  '<p class="lead">시험이 묻는 것은 늘 두 가지입니다. <b>빈칸에 들어갈 수 있는 말과 없는 말</b>, 그리고 <b>very를 어디에 쓰는가</b>.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 빈칸에 들어갈 수 <b>없는</b> 것 고르기</span>'+
+    '<div class="ex">This river is ___ longer than that one.<span class="k">much · far · even · still · a lot ○ / very ✕</span></div>'+
+    '<p>보기 다섯 중 넷은 되고 하나만 안 되는 모양으로 나옵니다. 안 되는 것은 거의 언제나 <b>very</b>예요.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 거꾸로도 묻습니다 — much + 원급은 안 됩니다</span>'+
+    '<div class="swap"><span class="bad">much tall</span><span class="ar">→</span><span class="good">very tall</span></div>'+
+    '<div class="swap"><span class="bad">very taller</span><span class="ar">→</span><span class="good">much taller</span></div>'+
+    '<p>뒤에 <b>-er·more가 붙어 있으면</b> much 쪽, <b>그냥 형용사면</b> very 쪽입니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>③ a lot과 lots of 가리기</span>'+
+    '<div class="swap"><span class="bad">lots of bigger</span><span class="ar">→</span><span class="good">a lot bigger</span></div>'+
+    '<p>비교급을 밀어 주는 것은 <b>a lot</b>입니다. lots of는 ‘많은 ~’이라는 뜻으로 <b>명사</b> 앞에 섭니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>④ 낱말 차례</span>'+
+    '<div class="ex">He is <u class="hl v">much</u> <u class="hl n">taller</u> than I.<span class="k">강조말 → 비교급 → than 차례</span></div>'+
+    '<div class="swap"><span class="bad">He is taller much than I.</span><span class="ar">→</span><span class="good">He is much taller than I.</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">외우는 팁</span>비교급을 밀어 주는 다섯은 <b>much · far · even · still · a lot</b>입니다. 머리글자만 따서 <b>M F E S A</b>로 외워 두면 보기에서 very만 골라낼 수 있어요.</div>';
+}
+
+function learn4(){
+  return ''+
+  '<h2>LEVEL 4 · 전 학년 아우르기</h2>'+
+  '<p class="lead">마지막입니다. ‘훨씬’의 <b>반대쪽</b>과, 최상급을 밀어 주는 말까지 한자리에서 가려 봅니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 조금 더 — a little · a bit</span>'+
+    '<div class="swap"><span>훨씬 더 크다</span><span class="ar">·</span><span class="good">much bigger</span></div>'+
+    '<div class="swap"><span>조금 더 크다</span><span class="ar">·</span><span class="good">a little bigger · a bit bigger</span></div>'+
+    '<p>차이가 크면 much, 작으면 a little입니다. 둘 다 <b>비교급 앞</b>에 섭니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 최상급을 밀어 주는 말</span>'+
+    '<div class="ex">She is <u class="hl a">by far</u> the best singer.<span class="k">단연코 가장 ~한</span></div>'+
+    '<div class="ex">She is the <u class="hl a">very</u> best singer.<span class="k">the 뒤에 very를 넣는 이 자리만 예외</span></div>'+
+    '<p>비교급에는 much, 최상급에는 <b>by far the ~</b> 또는 <b>the very ~</b>입니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>③ even과 still이 ‘그래도 더’로 쓰일 때</span>'+
+    '<div class="ex">This one is big, but that one is <u class="hl a">even</u> bigger.<span class="k">이것도 큰데 저것은 그래도 더 크다</span></div>'+
+    '<p>앞에 이미 센 것이 나왔을 때 <b>even · still</b>을 쓰면 ‘그보다도 더’라는 느낌이 됩니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>④ 세 자리를 한자리에서</span>'+
+    '<div class="trio" style="grid-template-columns:repeat(3,1fr)">'+
+      '<div class="role r-n"><span class="t">원급</span><span class="m">very · so · really</span><span class="e">very tall</span></div>'+
+      '<div class="role r-a"><span class="t">비교급</span><span class="m">much · far · even<br>still · a lot</span><span class="e">much taller</span></div>'+
+      '<div class="role r-v"><span class="t">최상급</span><span class="m">by far the<br>the very</span><span class="e">by far the tallest</span></div>'+
+    '</div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">마지막으로 정리</span>뒤에 붙은 모양만 보면 됩니다. <b>그냥 형용사</b>면 very, <b>-er·more</b>면 much, <b>-est·most</b>면 by far the.</div>';
+}
+
+var LVCHEER = {
+  1:"‘매우’와 ‘훨씬 더’를 우리말로 다 가려냈어요. 2단계에서 영어로 만나 봅시다.",
+  2:"훨씬을 뜻하는 다섯 낱말이 이제 네 것이 되었습니다. 중2 시험 범위로 들어갑니다.",
+  3:"very만 골라낼 수 있으면 다 맞힐 수 있어요. 마지막 한 단계 남았습니다.",
+  4:"비교급 강조를 끝까지 해냈습니다. 원급·비교급·최상급 세 자리가 한눈에 보일 거예요."
+};
+
+function renderLearn(){
+  $("lvnum").textContent="LEVEL "+S.level;
+  $("learnBody").innerHTML = S.level===1?learn1():S.level===2?learn2():S.level===3?learn3():learn4();
+  show("learn");
+}
+
+/* ===================== 상태 ===================== */
+var RKEY="kkumettang_emphcomp_v1", NKEY="kkumettang_name";
+var GAME_SLUG="emphcomp";
+var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "비교급 강조 Level Up", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
+/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
+var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
+var SHARE={rows:null, key:"", at:0};
+function shareFetch(lv, scope, cb){
+  var key=String(scope||"game")+"|"+String(lv);
+  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
+  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
+  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
+  function finish(rows){
+    if(done) return; done=true;
+    try{ delete window[fn]; }catch(e){ window[fn]=null; }
+    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
+    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
+    cb(rows);
+  }
+  window[fn]=function(d){ finish((d&&d.rows)||[]); };
+  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
+  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
+  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
+  sc=document.createElement("script");
+  sc.src=SHARE_URL+q;
+  sc.onerror=function(){ finish(null); };
+  document.head.appendChild(sc);
+  setTimeout(function(){ finish(null); }, 7000);
+}
+
+var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
+       correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
+       round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
+       active:0,resume:"quiz",finished:{}};
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function escA(s){return esc(s).replace(/"/g,"&quot;");}   /* 속성 안에 넣을 때 */
+function unent(s){return String(s).replace(/&nbsp;/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,"&");}
+function rbase(){ return RKEY.replace(/_v\d+$/,""); }
+function loadR(){
+  /* 지금 열쇠와 예전 열쇠(_v1 등)에 남은 기록을 함께 읽어 한 사람의 한 단계에 가장 높은 점수만 남깁니다. */
+  var seen={}, out=[];
+  try{
+    var keys=[RKEY], base=rbase();
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i);
+      if(!k || k===RKEY || /_prog$/.test(k)) continue;
+      if(k===base || k.indexOf(base+"_v")===0) keys.push(k);
+    }
+    keys.forEach(function(k){
+      var r;
+      try{ r=JSON.parse(localStorage.getItem(k)||"[]"); }catch(e){ return; }
+      if(!Array.isArray(r)) return;
+      r.forEach(function(x){
+        if(!x||!x.name||!x.level) return;
+        var id=x.name+"|"+x.level;
+        if(!seen[id] || (+seen[id].score||0) < (+x.score||0)) seen[id]=x;
+      });
+    });
+  }catch(e){ return []; }
+  for(var id in seen) out.push(seen[id]);
+  return out;
+}
+function saveR(r){try{localStorage.setItem(RKEY,JSON.stringify(r));}catch(e){}}
+
+function fmt(s,c){
+  if(!s) return "";
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<u class="hl '+(c||"")+'">$1</u>')
+                  .replace(/___/g,'<span class="blank"></span>');
+}
+function fmtFull(s){
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<span class="hl">$1</span>');
+}
+
+/* ===================== 화면 전환 ===================== */
+var SCREENS=["start","learn","quiz","result","rank"];
+function show(id){
+  SCREENS.forEach(function(s){ $(s).classList.toggle("hide", s!==id); });
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+/* ===================== 시작 화면 ===================== */
+function best(level){
+  var r=loadR();
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name && r[i].level===level) return r[i].score;
+  return null;
+}
+function drawRail(){
+  [1,2,3,4].forEach(function(k){
+    var b=best(k);
+    $("f"+k).style.width=(b==null?0:b)+"%";
+    $("p"+k).textContent=(b==null?"":" "+b);
+  });
+}
+function drawLevels(){
+  var h="";
+  [1,2,3,4].forEach(function(k){
+    var L=LEVELS[k], b=best(k);
+    var locked = false;
+    var here = S.active===k;
+    var right;
+    if(locked) right='<span class="best lock">잠김</span>';
+    else if(here) right='<span class="best go">이어서 풀기</span>';
+    else if(b==null) right='<span class="best"><em>미도전</em></span>';
+    else right='<span class="best">'+b+'점<em>'+(S.finished[k]?'완료':'순위 점수')+'</em></span>';
+    h+='<button class="lvcard'+(here?' resume':'')+'" data-lv="'+k+'"'+(locked?' disabled':'')+'>'+
+        '<span class="rank">'+k+'</span>'+
+        '<span class="body"><span class="name">'+esc(L.name)+' <span>· '+drawCount(L)+'문제</span></span>'+
+        '<span class="desc">'+esc(L.desc)+'</span></span>'+
+        right+
+      '</button>';
+  });
+  $("levelPick").innerHTML=h;
+  Array.prototype.forEach.call($("levelPick").querySelectorAll(".lvcard"),function(b){
+    b.addEventListener("click",function(){ pickLevel(+this.dataset.lv); });
+  });
+}
+function refreshStart(){ drawRail(); drawLevels(); progBanner(); }
+
+function pickLevel(k){
+  var nm=($("nameIn").value||"").trim();
+  if(!nm){ $("nameNote").innerHTML='<b style="color:var(--no)">먼저 이름을 적어 주세요.</b>'; $("nameIn").focus(); return; }
+  S.name=nm; try{localStorage.setItem(NKEY,nm);}catch(e){}
+  if(S.active && S.active!==k) return;
+  if(S.active===k){
+    if(S.resume==="learn") renderLearn();
+    else if(S.resume==="result") show("result");
+    else renderQ();
+    return;
+  }
+  S.level=k;
+  renderLearn();
+}
+
+/* ===================== 보기 섞기 ===================== */
+/* 정답이 늘 1번에 오지 않도록 게임을 열 때 한 번 섞습니다. */
+(function shuffleAll(){
+  [L1,L2,L3,L4].forEach(function(bank){
+    bank.forEach(function(q){
+      if(!q.opts) return;
+      var idx = q.opts.map(function(_,i){ return i; });
+      for(var i=idx.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=idx[i]; idx[i]=idx[j]; idx[j]=t; }
+      q.opts = idx.map(function(k){ return q.opts[k]; });
+      if(q.multi) q.ans = q.ans.map(function(k){ return idx.indexOf(k); }).sort(function(a,b){return a-b;});
+      else q.a = idx.indexOf(q.a);
+    });
+  });
+})();
+
+/* ===================== 문제 ===================== */
+/* 문제 뽑기: 종류(n·a·v) 비율을 지키고, 보스 문제는 하나만 그 종류의 맨 끝에 둡니다.
+   지난 판에 나온 문제는 뒤로 미룹니다. 그래서 같은 단계를 두 판 하면 그 단계 문제를 거의 다 보게 됩니다. */
+var SEENKEY = RKEY + "_seen";
+function loadSeen(){
+  try{ var o=JSON.parse(localStorage.getItem(SEENKEY)||"{}"); return (o && typeof o==="object") ? o : {}; }
+  catch(e){ return {}; }
+}
+function seenList(lv){ var a=loadSeen()["L"+lv]; return Array.isArray(a)?a:[]; }
+function putSeen(lv, list){
+  try{ var o=loadSeen(); o["L"+lv]=list.slice(); localStorage.setItem(SEENKEY, JSON.stringify(o)); }catch(e){}
+}
+function shuffled(a){
+  var p=a.slice();
+  for(var i=p.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var x=p[i]; p[i]=p[j]; p[j]=x; }
+  return p;
+}
+function drawCount(L){ return Math.min(20, L.qs.length); }
+function drawList(L){
+  var qs=L.qs, N=drawCount(L), T=["n","a","v"], lv=S.level;
+  if(qs.length<=N) return qs.map(function(_,i){return i;});
+  var by={}, boss=[], cnt={}, sum=0;
+  T.forEach(function(t){ by[t]=[]; cnt[t]=0; });
+  qs.forEach(function(q,i){ if(q.tag==="보스 문제") boss.push(i); else if(by[q.type]) by[q.type].push(i); });
+  T.forEach(function(t){
+    var p=qs.filter(function(q){ return q.type===t; }).length;
+    cnt[t]=Math.round(p*N/qs.length); sum+=cnt[t];
+  });
+  while(sum>N){ var big=T.slice().sort(function(x,y){return cnt[y]-cnt[x];})[0]; cnt[big]--; sum--; }
+  while(sum<N){ var lot=T.slice().sort(function(x,y){return by[y].length-cnt[y]-(by[x].length-cnt[x]);})[0]; cnt[lot]++; sum++; }
+
+  var all = qs.map(function(_,i){ return i; });
+  var seen = seenList(lv);
+  var isNew = function(i){ return seen.indexOf(i)<0; };
+
+  /* 보스 문제도 아직 안 나온 것을 먼저 고릅니다 */
+  var bF = boss.filter(isNew), bPool = bF.length ? bF : boss;
+  var b = bPool.length ? bPool[Math.floor(Math.random()*bPool.length)] : -1;
+  if(b>=0) cnt[qs[b].type]--;
+
+  var need = N - (b>=0 ? 1 : 0);
+  var pick=[], spare=[];
+  T.forEach(function(t){
+    var k=Math.max(0,cnt[t]), f=shuffled(by[t].filter(isNew));
+    pick=pick.concat(f.slice(0,k));
+    spare=spare.concat(f.slice(k));
+  });
+  /* 아직 안 나온 보스 문제가 더 있으면 그것도 채우는 데 씁니다 */
+  spare = spare.concat(boss.filter(function(i){ return i!==b && isNew(i); }));
+  /* 어느 종류가 모자라면 다른 종류의 새 문제로 채웁니다. 그래도 모자랄 때만 지난 문제를 씁니다. */
+  if(pick.length<need){
+    var add=shuffled(spare).slice(0, need-pick.length);
+    pick=pick.concat(add);
+  }
+  if(pick.length<need){
+    var again=shuffled(all.filter(function(i){
+      return !isNew(i) && boss.indexOf(i)<0 && pick.indexOf(i)<0; }));
+    pick=pick.concat(again.slice(0, need-pick.length));
+  }
+
+  /* 새 문제를 한 바퀴 다 돌았으면 이번 판만 남기고 처음부터 다시 셉니다 */
+  var done = all.filter(isNew).filter(function(i){ return pick.indexOf(i)<0 && i!==b; }).length===0;
+  var nseen = (done ? [] : seen).concat(pick, b>=0 ? [b] : []), keep=[];
+  nseen.forEach(function(i){ if(keep.indexOf(i)<0) keep.push(i); });
+  putSeen(lv, keep);
+
+  var out=[];
+  T.forEach(function(t){
+    var got=pick.filter(function(i){ return qs[i].type===t; }).sort(function(x,y){ return x-y; });
+    if(b>=0 && qs[b].type===t) got.push(b);
+    out=out.concat(got);
+  });
+  return out;
+}
+function startQuiz(){
+  var L=LEVELS[S.level];
+  S.list=drawList(L);
+  S.i=0;S.picked=-1;S.answered=false;
+  S.correct=0;S.wrong=[];S.byType={n:[0,0],a:[0,0],v:[0,0]};
+  S.round=1;S.retryWrong=[];
+  S.active=S.level; S.resume="quiz";
+  clearProg();
+  renderQ();
+}
+function curQ(){ return LEVELS[S.level].qs[ S.list[S.i] ]; }
+
+function renderQ(){
+  var q=curQ(), n=S.list.length, c=q.type||"";
+  $("qnum").textContent=(S.i+1)+" / "+n;
+  $("qlevel").textContent = S.round===1 ? S.level+"단계" : "오답 다시 풀기";
+  $("qlevel").className = "chip"+(c?" "+c:"");
+  var tag = q.tag || "";
+  $("qtag").textContent = tag + (q.hard && tag.indexOf("고난도")<0 ? " · 고난도":"");
+  $("qtag").className = "chip plain"+(q.hard?" hard":"");
+
+  var h="";
+  h+='<p class="ask">'+fmt(q.q,c)+'</p>';
+  if(q.word) h+='<div class="wordcard">'+esc(q.word)+'</div>';
+  else if(q.sent) h+='<p class="sent">'+fmt(q.sent,c)+'</p>';
+  if(q.ko) h+='<p class="ko">'+esc(q.ko)+'</p>';
+  if(q.order){
+    h+='<div class="orderbox">'+
+       '<div class="slotline" id="orderPick" aria-label="고른 차례"></div>'+
+       '<div class="chips" id="orderChips"></div>'+
+       '<div class="multibar"><span class="multihint" id="orderNote">조각을 차례대로 눌러 문장을 만드세요.</span>'+
+       '<button class="btn ghost small" id="orderUndo">되돌리기</button>'+
+       '<button class="btn" id="orderBtn">확인</button></div></div>';
+    h+='<div class="opts hide">';
+  } else if(q.write){
+    h+='<div class="writebox"><input type="text" id="writeIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="여기에 영어로 써 보세요">'+
+       '<button class="btn" id="writeBtn">확인</button></div>';
+    h+='<div class="opts hide">';
+  } else h+='<div class="opts">';
+  (q.opts||[]).forEach(function(o,i){
+    var cls="opt"+(q.eng?"":" kor")+(q.eng&&o.length>26?" long":"");
+    h+='<button class="'+cls+'" data-i="'+i+'"><span class="key">'+(q.multi?"□":(i+1))+'</span>'+
+       '<span class="txt">'+fmt(o,c)+'</span><span class="res"></span></button>';
+  });
+  h+='</div>';
+  if(q.multi) h+='<div class="multibar"><span class="multihint" id="pickNote">정답이 여러 개입니다. 고른 뒤 확인을 누르세요.</span>'+
+                 '<button class="btn" id="checkBtn">확인</button></div>';
+  $("qbody").innerHTML=h;
+  $("qexp").innerHTML="";
+  saveProg();
+  S.answered=false;S.picked=-1;
+
+  Array.prototype.forEach.call($("qbody").querySelectorAll(".opt"),function(b){
+    b.addEventListener("click",function(){
+      if(S.answered) return;
+      if(q.multi){
+        this.classList.toggle("sel");
+        this.querySelector(".key").textContent = this.classList.contains("sel") ? "■" : "□";
+        var cnt=$("qbody").querySelectorAll(".opt.sel").length;
+        $("pickNote").textContent = cnt ? cnt+"개를 골랐어요. 다 골랐으면 확인을 누르세요." : "정답이 여러 개입니다. 고른 뒤 확인을 누르세요.";
+      } else answer(+this.dataset.i);
+    });
+  });
+  if(q.multi) $("checkBtn").addEventListener("click",answerMulti);
+  if(q.write){
+    $("writeBtn").addEventListener("click",answerWrite);
+    $("writeIn").addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); answerWrite(); } });
+    setTimeout(function(){ try{ $("writeIn").focus({preventScroll:true}); }catch(e){} },60);
+  }
+  if(q.order) setupOrder(q);
+  show("quiz");
+}
+
+function buildFull(q){
+  if(q.order) return {en:esc(q.parts.join(" ")), kr:q.ko||""};
+  if(q.full) return {en:fmtFull(q.full), kr:q.fullko||q.ko||""};
+  if(!q.sent) return null;
+  if(q.sent.indexOf("___")>=0){
+    if(q.write) return {en:q.sent.replace("___",'<span class="hl">'+q.ans+'</span>'), kr:q.ko||""};
+    if(!q.opts) return null;
+    if(q.multi) return {en:q.sent.replace("___",'<span class="hl">'+q.ans.map(function(k){return q.opts[k];}).join(" / ")+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    if(/[A-Za-z]/.test(q.opts[q.a]))
+      return {en:q.sent.replace("___",'<span class="hl">'+q.opts[q.a]+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    return null;
+  }
+  return {en:fmtFull(q.sent), kr:q.ko||""};
+}
+
+function answer(pick){
+  if(S.answered) return;
+  var q=curQ(), ok=(pick===q.a);
+  S.answered=true;S.picked=pick;
+
+  var btns=$("qbody").querySelectorAll(".opt");
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    if(i===q.a){ b.classList.add(ok&&i===pick?"pick-ok":"reveal"); b.querySelector(".res").textContent = ok? "○ 정답" : "○ 정답은 이것"; }
+    if(i===pick&&!ok){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 내 답"; }
+  });
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+(q.a+1)+'번 · '+fmt(q.opts[q.a])+'</span>');
+}
+
+function answerMulti(){
+  if(S.answered) return;
+  var q=curQ();
+  var btns=$("qbody").querySelectorAll(".opt");
+  var picked=[];
+  Array.prototype.forEach.call(btns,function(b,i){ if(b.classList.contains("sel")) picked.push(i); });
+  if(!picked.length){ $("pickNote").textContent="하나 이상 골라 주세요."; return; }
+  S.answered=true;
+  var ok = picked.length===q.ans.length && picked.every(function(i){ return q.ans.indexOf(i)>=0; });
+
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    var right=q.ans.indexOf(i)>=0, chose=picked.indexOf(i)>=0;
+    if(right){ b.classList.add(chose?"pick-ok":"reveal"); b.querySelector(".res").textContent = chose? "○ 맞게 골랐어요" : "○ 이것도 정답"; }
+    else if(chose){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 아니에요"; }
+  });
+  var cb=$("checkBtn"); if(cb) cb.remove();
+  var pn=$("pickNote"); if(pn) pn.textContent = ok ? "모두 정확히 골랐습니다." : "정답만 초록색으로 표시했어요.";
+  var ansTxt = q.ans.map(function(i){ return q.opts[i]; }).join(" · ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+ansTxt+'</span>');
+}
+
+/* ---------- 조각을 끌어다 놓아 문장 만들기 ---------- */
+var DRAG=null;
+
+function closestEl(el,sel){
+  while(el && el.nodeType===1){
+    if(el.matches ? el.matches(sel) : false) return el;
+    el=el.parentNode;
+  }
+  return null;
+}
+
+function setupOrder(q){
+  S.orderPicked=[];
+  S.orderBag=q.parts.map(function(t,i){ return i; });
+  for(var k=S.orderBag.length-1;k>0;k--){ var r=Math.floor(Math.random()*(k+1)); var tmp=S.orderBag[k];S.orderBag[k]=S.orderBag[r];S.orderBag[r]=tmp; }
+  var same=S.orderBag.every(function(v,i){ return v===i; });
+  if(same) S.orderBag.push(S.orderBag.shift());   /* 그대로 나오면 한 칸 돌립니다 */
+  var box=$("orderPick").parentNode;
+  S.orderDragAt=0;
+  box.addEventListener("pointerdown",onOrderDown);
+  box.addEventListener("click",onOrderClick);
+  $("orderUndo").addEventListener("click",function(){
+    if(S.answered||!S.orderPicked.length) return;
+    S.orderBag.push(S.orderPicked.pop());
+    drawOrder(q);
+  });
+  $("orderBtn").addEventListener("click",function(){ answerOrder(); });
+  drawOrder(q);
+}
+
+function drawOrder(q){
+  var line=$("orderPick"), chips=$("orderChips");
+  line.innerHTML = S.orderPicked.length
+    ? S.orderPicked.map(function(i){ return '<span class="slot" data-i="'+i+'">'+esc(q.parts[i])+'</span>'; }).join("")
+    : '<span class="slot empty">여기로 조각을 끌어다 놓으세요</span>';
+  chips.innerHTML = S.orderBag.map(function(i){
+    return '<button class="chip-w" data-i="'+i+'">'+esc(q.parts[i])+'</button>';
+  }).join("");
+  var note=$("orderNote");
+  if(note) note.textContent = S.orderPicked.length===q.parts.length
+    ? "다 놓았습니다. 확인을 누르세요."
+    : "끌어다 놓거나 눌러서 차례를 만드세요 · "+S.orderPicked.length+" / "+q.parts.length;
+}
+
+function orderSlots(){
+  return Array.prototype.slice.call($("orderPick").querySelectorAll('.slot[data-i]'));
+}
+function orderDropIndex(x,y){
+  var slots=orderSlots(), k;
+  for(k=0;k<slots.length;k++){
+    if(slots[k]===DRAG.ph) continue;
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) return k;
+  }
+  return slots.length;
+}
+function orderPlacePh(x,y){
+  var line=$("orderPick");
+  var em=line.querySelector('.slot.empty'); if(em) em.parentNode.removeChild(em);
+  var slots=orderSlots().filter(function(s){ return s!==DRAG.ph; });
+  var at=0, k;
+  for(k=0;k<slots.length;k++){
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) break;
+    at=k+1;
+  }
+  if(at>=slots.length) line.appendChild(DRAG.ph);
+  else line.insertBefore(DRAG.ph, slots[at]);
+}
+
+function onOrderDown(e){
+  if(S.answered) return;
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  DRAG={el:el, from:el.classList.contains("chip-w")?"bag":"pick", idx:+el.dataset.i,
+        x0:e.clientX, y0:e.clientY, moved:false, ghost:null, ph:null, id:e.pointerId};
+  var box=$("orderPick").parentNode;
+  box.addEventListener("pointermove",onOrderMove);
+  box.addEventListener("pointerup",onOrderUp);
+  box.addEventListener("pointercancel",onOrderUp);
+}
+
+function onOrderMove(e){
+  if(!DRAG) return;
+  if(!DRAG.moved){
+    if(Math.abs(e.clientX-DRAG.x0)+Math.abs(e.clientY-DRAG.y0) < 7) return;
+    DRAG.moved=true;
+    try{ $("orderPick").parentNode.setPointerCapture(DRAG.id); }catch(err){}
+    var q=curQ(), r=DRAG.el.getBoundingClientRect();
+    var g=DRAG.el.cloneNode(true);
+    g.className=DRAG.el.className.replace("chip-w","chip-w")+" dragghost";
+    g.style.width=r.width+"px"; g.style.height=r.height+"px";
+    document.body.appendChild(g); DRAG.ghost=g;
+    var ph=document.createElement("span");
+    ph.className="slot ph"; ph.setAttribute("data-i",DRAG.idx); ph.textContent=q.parts[DRAG.idx];
+    DRAG.ph=ph;
+    if(DRAG.from==="pick"){ DRAG.el.parentNode.removeChild(DRAG.el); }
+    else { DRAG.el.classList.add("lifted"); }
+  }
+  if(e.cancelable) e.preventDefault();
+  DRAG.ghost.style.left=e.clientX+"px"; DRAG.ghost.style.top=e.clientY+"px";
+  var line=$("orderPick"), lr=line.getBoundingClientRect();
+  var near = e.clientX>=lr.left-30 && e.clientX<=lr.right+30 && e.clientY>=lr.top-30 && e.clientY<=lr.bottom+30;
+  if(near) orderPlacePh(e.clientX,e.clientY);
+  else if(DRAG.ph.parentNode) DRAG.ph.parentNode.removeChild(DRAG.ph);
+}
+
+function onOrderUp(e){
+  var box=$("orderPick").parentNode;
+  box.removeEventListener("pointermove",onOrderMove);
+  box.removeEventListener("pointerup",onOrderUp);
+  box.removeEventListener("pointercancel",onOrderUp);
+  if(!DRAG) return;
+  if(DRAG.moved){ try{ box.releasePointerCapture(DRAG.id); }catch(err){} }
+  var q=curQ(), d=DRAG, at=-1;
+  if(d.moved && d.ph && d.ph.parentNode===$("orderPick")){
+    at=0;
+    var slots=orderSlots(), k;
+    for(k=0;k<slots.length;k++){ if(slots[k]===d.ph) break; at=k+1; }
+  }
+  if(d.ghost && d.ghost.parentNode) d.ghost.parentNode.removeChild(d.ghost);
+  if(d.ph && d.ph.parentNode) d.ph.parentNode.removeChild(d.ph);
+  DRAG=null;
+  if(!d.moved){ return; }                         /* 그냥 눌렀으면 click이 맡습니다 */
+  S.orderDragAt=Date.now();
+  if(at>=0){                                      /* 차례 줄에 놓았을 때 */
+    takeFromBag(d.idx); takeFromPick(d.idx);
+    S.orderPicked.splice(at,0,d.idx);
+  } else if(d.from==="pick"){                     /* 줄 밖으로 끌어냈을 때 */
+    takeFromPick(d.idx); S.orderBag.push(d.idx);
+  }
+  drawOrder(q);
+}
+function onOrderClick(e){
+  if(S.answered) return;
+  if(Date.now()-(S.orderDragAt||0) < 320) return;   /* 끌어 놓은 바로 뒤의 click은 지나갑니다 */
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  var i=+el.dataset.i;
+  if(el.classList.contains("chip-w")){ takeFromBag(i); S.orderPicked.push(i); }
+  else { takeFromPick(i); S.orderBag.push(i); }
+  drawOrder(curQ());
+}
+function takeFromBag(i){ var k=S.orderBag.indexOf(i); if(k>=0) S.orderBag.splice(k,1); }
+function takeFromPick(i){ var k=S.orderPicked.indexOf(i); if(k>=0) S.orderPicked.splice(k,1); }
+
+function answerOrder(){
+  if(S.answered) return;
+  var q=curQ();
+  if(S.orderPicked.length!==q.parts.length){ $("orderNote").textContent="조각을 모두 놓아 주세요."; return; }
+  var ok = S.orderPicked.every(function(v,i){ return v===i; });
+  S.answered=true;
+  Array.prototype.forEach.call($("orderChips").querySelectorAll(".chip-w"),function(b){ b.disabled=true; });
+  $("orderBtn").disabled=true;
+  var ub=$("orderUndo"); if(ub) ub.remove();
+  $("orderPick").className = "slotline " + (ok?"ok":"no");
+  $("orderNote").textContent = ok ? "차례가 모두 맞습니다." : "차례가 맞지 않아요.";
+  var right = q.parts.join(" ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">바른 차례 · '+esc(right)+'</span>');
+}
+
+function normWrite(s){ return String(s||"").toLowerCase().replace(/[^a-z0-9가-힣]/g,""); }
+function answerWrite(){
+  if(S.answered) return;
+  var q=curQ(), box=$("writeIn"), typed=(box.value||"").trim();
+  if(!typed){ box.focus(); return; }
+  var list=[q.ans].concat(q.alt||[]);
+  var ok = list.some(function(a){ return normWrite(a)===normWrite(typed); });
+  S.answered=true;
+  box.disabled=true;
+  $("writeBtn").disabled=true;
+  box.className = ok ? "ok" : "no";
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+esc(q.ans)+' · 내가 쓴 답 '+esc(typed)+'</span>');
+}
+
+function finishAnswer(q, ok, ansHtml){
+  if(S.round===1){
+    if(q.type&&S.byType[q.type]){ S.byType[q.type][1]++; if(ok) S.byType[q.type][0]++; }
+    if(ok) S.correct++; else S.wrong.push(S.list[S.i]);
+  }else{
+    if(!ok) S.retryWrong.push(S.list[S.i]);
+  }
+
+  var f=buildFull(q), last=(S.i+1>=S.list.length);
+  var h='<div class="exp">'+
+    '<div class="verdict '+(ok?"ok":"no")+'">'+(ok?"○ 정답입니다":"✕ 아쉬워요")+ansHtml+'</div>'+
+    (f?'<div class="full"><span class="h">완성 문장</span><span class="en">'+f.en+'</span>'+
+        (f.kr?'<span class="kr">'+esc(f.kr)+'</span>':'')+'</div>':'')+
+    '<div class="tip"><span class="h">왜 그럴까요</span>'+q.exp+'</div>'+
+    '<div class="nav"><button class="btn" id="nextBtn">'+
+      (last?(S.round===1?"결과 보기":"복습 결과 보기"):"다음 문제 →")+'</button></div>'+
+  '</div>';
+  $("qexp").innerHTML=h;
+  $("nextBtn").addEventListener("click",next);
+  $("nextBtn").focus({preventScroll:true});
+  $("qexp").scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+
+function next(){
+  if(S.i+1<S.list.length){ S.i++; renderQ(); }
+  else if(S.round===1) renderResult();
+  else renderRetryResult();
+}
+
+document.addEventListener("keydown",function(e){
+  if($("quiz").classList.contains("hide")) return;
+  if(e.key==="Enter"&&S.answered){ e.preventDefault(); next(); return; }
+  var n=parseInt(e.key,10);
+  if(!S.answered&&!curQ().multi&&!curQ().write&&curQ().opts&&n>=1&&n<=curQ().opts.length){ e.preventDefault(); answer(n-1); }
+});
+
+/* ===================== 결과 ===================== */
+function praise(p){
+  if(p===100) return ["당신이 지존이에요!", LVCHEER[S.level]];
+  if(p>=90)  return ["영어 고수 되기 일보 전!", LVCHEER[S.level]];
+  if(p>=50)  return ["와우, 성장한 나를 칭찬해요", LVCHEER[S.level]];
+  return ["좀 더 노력해요", "개념 화면을 한 번 더 보고 오면 훨씬 쉬워집니다."];
+}
+
+function openPraise(score,total,correct,wrong){
+  var pr=praise(score);
+  $("pmLv").textContent = S.level+"단계 · "+LEVELS[S.level].name+" 1차 완료";
+  $("pmSc").textContent = score;
+  $("pmT").textContent = pr[0];
+  $("pmS").textContent = pr[1];
+  $("pmTally").innerHTML = '<span class="t-ok">○ 맞음 '+correct+'</span> <span class="t-no">✕ 틀림 '+wrong+'</span>'+
+    (S.rankNote? '<span class="note-line">'+S.rankNote+'</span>' : '');
+  $("praiseBox").classList.remove("hide");
+  $("pmClose").focus({preventScroll:true});
+}
+function closePraise(){ $("praiseBox").classList.add("hide"); }
+
+function renderResult(){
+  clearProg();
+  var L=LEVELS[S.level], total=drawCount(L);
+  S.score=Math.round(S.correct/total*100);
+  var pr=praise(S.score);
+
+  $("rtitle").textContent=S.level+"단계 결과 · "+L.name;
+  document.querySelector("#result .of").textContent="/ 100점";
+  $("rscore").textContent=S.score;
+  $("rpraise").textContent=pr[0];
+  $("rsub").textContent=pr[1];
+
+  var tl=L.typeLabels||{};
+  var keys=Object.keys(tl).filter(function(k){ return S.byType[k] && S.byType[k][1]>0; });
+  var bd;
+  if(keys.length<2){
+    bd='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+S.correct+'</div></div>'+
+       '<div class="bd"><div class="t">틀린 문제</div><div class="v">'+S.wrong.length+'</div></div>'+
+       '<div class="bd"><div class="t">전체 문제</div><div class="v">'+total+'</div></div>';
+  }else{
+    bd=keys.map(function(k){
+      var cls = k==="v" ? "v3" : k;
+      return '<div class="bd '+cls+'"><div class="t">'+esc(tl[k])+'</div><div class="v">'+S.byType[k][0]+'/'+S.byType[k][1]+'</div></div>';
+    }).join('');
+  }
+  $("rbreak").style.gridTemplateColumns = "repeat("+(keys.length<2?3:keys.length)+",1fr)";
+  $("rbreak").innerHTML=bd;
+
+  var isAdmin = (S.name==="꾸메땅");
+  /* 순위 점수 — 처음부터 다시 도전하면 그 점수로 고쳐 올립니다.
+     오답 복습 점수는 올라가지 않습니다(renderRetryResult). */
+  var r=loadR(), hadScore=null, at=-1;
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
+  if(!isAdmin){
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
+    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    saveR(r);
+  }
+  S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">'+(hadScore===null?"순위에 올랐습니다":"순위 점수를 고쳤습니다")+'</span>'+
+    '<span class="note">'+(hadScore!==null
+      ? '다시 도전한 <b>'+S.score+'점</b>으로 '+S.level+'단계 순위를 고쳤습니다. 지난 점수는 '+hadScore+'점이었습니다.'
+      : '<b>'+esc(S.name)+'</b> 님의 <b>'+S.score+'점</b>이 '+S.level+'단계 순위에 올랐습니다. 처음부터 다시 도전하면 그때 점수로 고쳐집니다.')+'</span></div>';
+  miniRank(S.level);
+
+  if(S.wrong.length){
+    var w='<h3>틀린 문제 다시 보기</h3><div class="wrongs">';
+    S.wrong.forEach(function(qi,n){
+      var q=L.qs[qi];
+      var shown = q.order ? (q.ko || q.parts.join(" "))
+                : q.word ? q.word
+                : (q.sent? q.sent.replace(/\*\*(.+?)\*\*/g,"$1").replace(/<br>/g," ") : q.q.replace(/<[^>]+>/g," ").replace(/\*\*/g,""));
+      shown = unent(shown).replace(/\s+/g," ").trim();
+      w+='<div class="wrong" data-tag="'+escA(q.tag||"")+'" data-kind="'+escA(q.type||"")+'"><div class="top"><span class="no">'+(n+1)+'</span><span class="q">'+esc(shown)+'</span></div>'+
+         '<div class="a">정답 <b>'+esc(q.order ? q.parts.join(" ")
+            : q.write ? q.ans
+            : q.multi ? q.ans.map(function(k){ return q.opts[k].replace(/\*\*/g,""); }).join(" · ")
+            : q.opts[q.a].replace(/\*\*/g,""))+'</b></div></div>';
+    });
+    w+='</div>';
+    $("rwrong").innerHTML=w;
+  } else $("rwrong").innerHTML="";
+
+  if(!S.wrong.length){ S.finished[S.level]=true; S.active=0; }
+  $("rnext").innerHTML = levelRowHTML();
+  $("ractions").innerHTML=actionsHTML(S.wrong.length, S.wrong.length? "틀린 "+S.wrong.length+"문제 다시 풀기":"");
+  var rb=$("retryBtn");
+  if(rb) rb.addEventListener("click",function(){
+    S.round=2;S.list=S.wrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  wireActions();
+  if(isAdmin){
+    S.rankNote = "";
+    $("rsubmit").innerHTML='<div class="submit-box"><span class="h">관리자 보기</span>'+
+      '<span class="note">선생님 확인용입니다. 순위에는 기록하지 않고, 단계는 아무 데나 들어가실 수 있습니다.</span></div>';
+  }
+  show("result");
+  openPraise(S.score, total, S.correct, S.wrong.length);
+}
+
+function levelRowHTML(){
+  var h='<div class="lvrow"><span class="lvrow-h">단계 고르기</span><div class="lvrow-btns">';
+  [1,2,3,4].forEach(function(k){
+    var on = (k===S.level);
+    var lock = false;
+    h+='<button class="lvchip'+(on?" on":"")+'" data-lv="'+k+'"'+(lock?' disabled':'')+'>'+k+'단계</button>';
+  });
+  h+='</div></div>';
+  return h;
+}
+function actionsHTML(remain, retryLabel){
+  var ac="";
+  if(remain) ac+='<button class="btn" id="retryBtn">'+retryLabel+'</button>';
+  else if(S.level<4) ac+='<button class="btn" id="nextLvBtn">'+(S.level+1)+'단계 도전하기</button>';
+  ac+='<button class="btn '+(remain||S.level<4?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">'+(remain?"잠시 나가기":"단계 선택으로")+'</button>';
+  return ac;
+}
+function wireActions(){
+  var nb=$("nextLvBtn");
+  if(nb) nb.addEventListener("click",function(){ S.level=S.level+1; renderLearn(); });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row=$("rnext");
+  if(row) Array.prototype.forEach.call(row.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){
+      var k=+this.dataset.lv;
+      if(k===S.level) return;
+      S.level=k; renderLearn();
+    });
+  });
+}
+
+function renderRetryResult(){
+  clearProg();
+  var done=S.list.length, still=S.retryWrong.length, got=done-still;
+  if(!still){ S.finished[S.level]=true; S.active=0; }
+  $("rtitle").textContent="오답 복습 결과";
+  $("rscore").textContent=got;
+  $("rpraise").textContent = still===0 ? "오답을 모두 정복했어요" : still+"문제가 아직 남았어요";
+  $("rsub").textContent = still===0 ? S.level+"단계를 깔끔하게 마무리했습니다." : "한 번 더 풀면 확실하게 남습니다.";
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+  $("rbreak").style.gridTemplateColumns = "repeat(3,1fr)";
+  $("rbreak").innerHTML='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+got+'</div></div>'+
+    '<div class="bd"><div class="t">남은 문제</div><div class="v">'+still+'</div></div>'+
+    '<div class="bd"><div class="t">순위 점수</div><div class="v">'+S.score+'</div></div>';
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">순위 안내</span>'+
+    '<span class="note">복습 점수는 순위에 올라가지 않습니다. 순위는 <b>처음부터 다시 푼 도전 점수</b>로 고쳐집니다.</span></div>';
+  miniRank(S.level);
+  $("rwrong").innerHTML="";
+  $("rnext").innerHTML = levelRowHTML();
+  var ac="";
+  if(still) ac+='<button class="btn" id="againBtn">남은 '+still+'문제 또 풀기</button>';
+  ac+='<button class="btn '+(still?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">단계 선택으로</button>';
+  $("ractions").innerHTML=ac;
+  var ab=$("againBtn");
+  if(ab) ab.addEventListener("click",function(){
+    S.list=S.retryWrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row2=$("rnext");
+  if(row2) Array.prototype.forEach.call(row2.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){ var k=+this.dataset.lv; if(k!==S.level){ S.level=k; renderLearn(); } });
+  });
+  show("result");
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+}
+
+/* ===================== 순위 ===================== */
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    /* 종합은 네 단계를 더한 400점 만점입니다 */
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
+      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
+      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
+                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
+  }
+  /* 점수가 같으면 나중에 한 사람이 위로 */
+  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
+  return rows;
+}
+/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
+function withPos(rows){
+  var pos=0, prev=null;
+  rows.forEach(function(x,i){
+    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
+    x.pos=pos;
+  });
+  return rows;
+}
+function rankTableHTML(rows, lv, title, note){
+  withPos(rows);
+  var at=-1;
+  for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
+  var top=rows.slice(0,5);
+  if(at>=5) top.push(rows[at]);
+  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+    '<div class="tablewrap"><table class="rank"><thead><tr>'+
+    '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
+    '</tr></thead><tbody>';
+  top.forEach(function(x){
+    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
+  if(note) h+='<p class="mine">'+note+'</p>';
+  h+='</div>';
+  return h;
+}
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var mine=rankRows(String(lv));
+  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
+  shareFetch(lv, "game", function(rows){
+    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
+    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
+  });
+}
+function rankScopeHTML(){
+  return '<p class="scopenote">'+(S.rankTab==="all"
+    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
+    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
+}
+function rankListHTML(rows, isAll){
+  withPos(rows);
+  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
+    '<th class="num">날짜</th></tr></thead><tbody>';
+  rows.slice(0,20).forEach(function(x){
+    var me = x.name===S.name ? " me":"";
+    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
+       '<td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td>'+
+       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
+       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
+  });
+  return h+'</tbody></table></div>';
+}
+function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
+function renderRank(){
+  Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+    b.classList.toggle("on", b.dataset.t===S.rankTab);
+  });
+  var isAll = S.rankTab==="all";
+  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  show("rank");
+  var tab=S.rankTab;
+  shareFetch(tab, "game", function(rows){
+    if(S.rankTab!==tab) return;
+    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
+    var mine=rankRows(tab);
+    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
+      (mine.length ? rankListHTML(mine,isAll) : ''));
+  });
+}
+
+/* ===================== 시작 배선 ===================== */
+function goHome(){
+  if(S.active){
+    var cur="quiz";
+    for(var i=0;i<SCREENS.length;i++) if(!$(SCREENS[i]).classList.contains("hide")) cur=SCREENS[i];
+    if(cur==="learn"||cur==="quiz"||cur==="result") S.resume=cur;
+  }
+  refreshStart(); show("start");
+}
+
+try{ var sn=localStorage.getItem(NKEY); if(sn){ S.name=sn; $("nameIn").value=sn; } }catch(e){}
+$("saveName").addEventListener("click",function(){
+  var v=($("nameIn").value||"").trim();
+  if(!v){ $("nameNote").innerHTML='<b style="color:var(--no)">이름을 적어 주세요.</b>'; return; }
+  S.name=v; try{localStorage.setItem(NKEY,v);}catch(e){}
+  $("nameNote").innerHTML='<b style="color:var(--ok)">‘'+esc(v)+'’ 이름으로 도전합니다.</b> 순위에는 각 단계의 가장 최근 도전 점수가 올라갑니다.';
+  refreshStart();
+});
+$("nameIn").addEventListener("input",function(){ S.name=this.value.trim(); });
+$("openRank").addEventListener("click",function(){ S.rankTab="all"; renderRank(); });
+$("rankHome").addEventListener("click",goHome);
+$("clearBtn").addEventListener("click",function(){
+  if(confirm("저장된 순위 기록을 모두 지울까요?")){ saveR([]); renderRank(); refreshStart(); }
+});
+Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+  b.addEventListener("click",function(){ S.rankTab=this.dataset.t; renderRank(); });
+});
+$("pmClose").addEventListener("click",closePraise);
+document.addEventListener("keydown",function(e){
+  if(!$("praiseBox").classList.contains("hide")&&(e.key==="Enter"||e.key==="Escape")){ e.preventDefault(); closePraise(); }
+});
+$("toQuiz").addEventListener("click",startQuiz);
+$("learnBack").addEventListener("click",goHome);
+
+/* ===================== 이어서 풀기 ===================== */
+var PKEY = RKEY + "_prog";
+function saveProg(){
+  try{
+    if(!S.level || !S.list || !S.list.length) return;
+    localStorage.setItem(PKEY, JSON.stringify({
+      name:S.name, level:S.level, list:S.list, i:S.i,
+      correct:S.correct, wrong:S.wrong, byType:S.byType,
+      round:S.round, retryWrong:S.retryWrong, t:Date.now()
+    }));
+  }catch(e){}
+}
+function clearProg(){ try{ localStorage.removeItem(PKEY); }catch(e){} }
+function loadProg(){
+  try{
+    var p = JSON.parse(localStorage.getItem(PKEY) || "null");
+    if(!p || !p.list || !p.list.length) return null;
+    if(p.i >= p.list.length) return null;
+    if(Date.now() - (p.t || 0) > 1209600000) return null;   /* 두 주가 지나면 버립니다 */
+    return p;
+  }catch(e){ return null; }
+}
+function resumeProg(){
+  var p = loadProg();
+  if(!p) return;
+  S.name = p.name; S.level = p.level; S.list = p.list; S.i = p.i;
+  S.correct = p.correct || 0; S.wrong = p.wrong || [];
+  S.byType = p.byType || {n:[0,0],a:[0,0],v:[0,0]};
+  S.round = p.round || 1; S.retryWrong = p.retryWrong || [];
+  S.active = S.level; S.resume = "quiz";
+  S.picked = -1; S.answered = false;
+  try{ $("nameIn").value = S.name; }catch(e){}
+  renderQ();
+}
+function progBanner(){
+  var el = $("resumeBar");
+  if(!el) return;
+  var p = loadProg();
+  var typed = (($("nameIn") && $("nameIn").value) || "").trim();
+  if(!p || (typed && p.name !== typed)){ el.className = "hide"; el.innerHTML = ""; return; }
+  el.className = "resumebar";
+  el.innerHTML = '<span class="h">이어서 풀기</span>' +
+    '<span class="note"><b>' + esc(p.name) + '</b> 님, <b>' + p.level + '단계 ' + (p.i + 1) + '번</b> 문제까지 풀었습니다.</span>' +
+    '<div class="row"><button class="btn" id="resumeGo">이어서 풀기</button>' +
+    '<button class="btn ghost small" id="resumeNo">처음부터 하기</button></div>';
+  $("resumeGo").addEventListener("click", resumeProg);
+  $("resumeNo").addEventListener("click", function(){ clearProg(); progBanner(); });
+}
+
+refreshStart();
+
+</script>
+<script src="/kkt.js"></script>
+</body></html>

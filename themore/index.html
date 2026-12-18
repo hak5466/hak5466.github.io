@@ -732,7 +732,7 @@ var L2 = [
 
   {type:"v", tag:"함정 가리기", q:"함정! 두 칸 안에 넣으면 <b>안 되는</b> 말은?",
    opts:["than","the","비교급","주어","동사"], a:0,
-   exp:"견주는 상대를 따로 밝히지 않으므로 than을 쓰지 않습니다."},
+   exp:"비교하는 상대를 따로 밝히지 않으므로 than을 쓰지 않습니다."},
 
   {type:"v", tag:"함정 가리기", q:"밑줄 친 곳을 바르게 고친 것은?<br><span class=\"eng\">The <b>fast</b> you run, the sooner you arrive.</span>",
    opts:["faster","fastest","more fast","fastly","the fast"], a:0,
@@ -1282,7 +1282,7 @@ function renderLearn(){
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_themore_v1", NKEY="kkumettang_name";
 var GAME_SLUG="themore";
-var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
+var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "비교급 강조 Level Up", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
 /* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
 var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
 var SHARE={rows:null, key:"", at:0};

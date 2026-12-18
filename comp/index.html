@@ -437,7 +437,7 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 "use strict";
 
 /* ---------- 그림 만들기 ---------- */
-/* 둘을 견주는 막대 그림 — 문제 안에 바로 넣습니다 */
+/* 둘을 비교하는 막대 그림 — 문제 안에 바로 넣습니다 */
 function two(a,ha,b,hb,alt){
   var base=116;
   var box=function(x,h,n,c){
@@ -447,7 +447,7 @@ function two(a,ha,b,hb,alt){
   return '<svg class="fig" viewBox="0 0 420 152" role="img" aria-label="'+alt+'">'+
     box(72,ha,a,'rn')+box(260,hb,b,'ra')+'</svg>';
 }
-/* 셋을 견주는 막대 그림 */
+/* 셋을 비교하는 막대 그림 */
 function three(a,ha,b,hb,c,hc,alt){
   var base=116;
   var box=function(x,h,n,col){
@@ -458,25 +458,25 @@ function three(a,ha,b,hb,c,hc,alt){
     box(28,ha,a,'rn')+box(171,hb,b,'ra')+box(314,hc,c,'rv')+'</svg>';
 }
 
-/* ---------- LEVEL 1 : 중1 — 개념 12 + 한글로 견주기 8 (더 넣기까지 개념 24 · 견주기 16) ---------- */
+/* ---------- LEVEL 1 : 중1 — 개념 12 + 한글로 비교하기 8 (더 넣기까지 개념 24 · 비교하기 16) ---------- */
 var L1 = [
   {type:"n", tag:"개념", q:"<b>비교급</b>은 언제 쓰는 말일까요?",
-   opts:["두 대상의 우열을 견주어 말할 때","하나만 말할 때","셋 가운데 으뜸을 말할 때","수를 셀 때","느낌을 전할 때"], a:0,
-   exp:"‘누가 더 ~한가’를 말할 때 씁니다. 견주는 것이 <b>둘</b>일 때가 비교급입니다."},
+   opts:["두 대상의 우열을 비교해 말할 때","하나만 말할 때","셋 가운데 으뜸을 말할 때","수를 셀 때","느낌을 전할 때"], a:0,
+   exp:"‘누가 더 ~한가’를 말할 때 씁니다. 비교하는 것이 <b>둘</b>일 때가 비교급입니다."},
 
-  {type:"n", tag:"개념", q:"비교급은 몇 대상을 견줄까요?",
+  {type:"n", tag:"개념", q:"비교급은 몇 대상을 비교할까요?",
    opts:["둘","하나","셋","넷","얼마든지"], a:0,
    exp:"비교급은 <b>둘</b>을 견줍니다. 셋 이상 가운데 으뜸을 말할 때는 최상급을 씁니다."},
 
   {type:"n", tag:"개념", q:"셋 이상 가운데 <b>으뜸</b>을 말할 때 쓰는 말은?",
    opts:["최상급","비교급","원급","부정문","의문문"], a:0,
-   exp:"‘가장 ~한’이 최상급입니다. 둘을 견주는 비교급과 견주는 수가 다릅니다."},
+   exp:"‘가장 ~한’이 최상급입니다. 둘을 비교하는 비교급과 비교하는 수가 다릅니다."},
 
   {type:"n", tag:"개념", q:"우리말에서 비교급은 어떤 꼴로 말할까요?",
    opts:["~보다 더 ~한","가장 ~한","아주 ~한","~만큼 ~한","~하지 않은"], a:0,
    exp:"‘지호보다 더 큰’처럼 <b>~보다</b>와 <b>더</b>가 함께 옵니다."},
 
-  {type:"n", tag:"개념", q:"‘민수는 지호<b>보다</b> 크다’에서 견주는 둘은?",
+  {type:"n", tag:"개념", q:"‘민수는 지호<b>보다</b> 크다’에서 비교하는 둘은?",
    opts:["민수와 지호","민수와 키","지호와 키","크다와 작다","지호와 크다"], a:0,
    exp:"<b>~보다</b> 앞뒤에 있는 둘을 견줍니다. 여기서는 민수와 지호입니다."},
 
@@ -486,7 +486,7 @@ var L1 = [
 
   {type:"n", tag:"개념", q:"‘지호보다’에서 <b>기준</b>이 되는 쪽은 누구일까요?",
    opts:["지호 — ‘~보다’ 앞에 있는 쪽","민수 — ‘~보다’ 뒤에 있는 쪽","둘 다 — 기준은 둘이다","크다 — 꾸미는 말","키 — 재는 것"], a:0,
-   exp:"‘~보다’ 바로 앞에 오는 쪽이 <b>견주는 기준</b>입니다. 그 기준보다 어떠한지를 말합니다."},
+   exp:"‘~보다’ 바로 앞에 오는 쪽이 <b>비교하는 기준</b>입니다. 그 기준보다 어떠한지를 말합니다."},
 
   {type:"n", tag:"개념", q:"둘 가운데 <b>더 큰</b> 쪽은 누구일까요?"+two("민수",96,"지호",56,"민수 막대가 지호 막대보다 높은 그림"),
    opts:["민수","지호","둘이 같다","지호가 가장 크다","민수가 가장 작다"], a:0,
@@ -494,7 +494,7 @@ var L1 = [
 
   {type:"n", tag:"개념", q:"‘크다’와 ‘더 크다’의 차이로 알맞은 것은?",
    opts:["‘크다’는 혼자 말하고, ‘더 크다’는 둘을 견준다","둘이 같은 말이다","‘크다’가 더 크다는 뜻이다","‘더 크다’는 셋을 견준다","‘더 크다’는 가장 크다는 뜻이다"], a:0,
-   exp:"견주는 대상이 있으면 <b>더</b>를 붙입니다. 이것이 원급과 비교급의 갈림길입니다."},
+   exp:"비교하는 대상이 있으면 <b>더</b>를 붙입니다. 이것이 원급과 비교급의 갈림길입니다."},
 
   {type:"n", tag:"개념", q:"‘민수는 지호보다 <b>크지 않다</b>’는 어떤 뜻일까요?",
    opts:["민수가 지호와 같거나 더 작다","민수가 더 크다","둘이 반드시 같다","민수가 반드시 더 작다","민수가 가장 작다"], a:0,
@@ -506,37 +506,37 @@ var L1 = [
 
   {type:"n", tag:"개념", multi:true, q:"비교급을 써야 하는 때를 모두 고르세요. (여러 개)",
    opts:["둘 가운데 누가 더 큰지 말할 때","둘 가운데 어느 것이 더 싼지 말할 때","어제보다 오늘이 더 더운지 말할 때","반에서 가장 큰 사람을 말할 때","사과의 이름을 말할 때"], ans:[0,1,2],
-   exp:"견주는 것이 둘이면 비교급입니다. ‘가장’은 셋 이상을 견주는 최상급입니다."},
+   exp:"비교하는 것이 둘이면 비교급입니다. ‘가장’은 셋 이상을 비교하는 최상급입니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"그림을 보고 빈칸에 알맞은 말은?<br>‘지호는 민수보다 ___’"+two("민수",96,"지호",56,"민수 막대가 지호 막대보다 높은 그림"),
+  {type:"a", tag:"한글로 비교하기", q:"그림을 보고 빈칸에 알맞은 말은?<br>‘지호는 민수보다 ___’"+two("민수",96,"지호",56,"민수 막대가 지호 막대보다 높은 그림"),
    opts:["더 작다","더 크다","똑같다","가장 크다","가장 작다"], a:0,
    exp:"민수가 더 크므로 지호 쪽에서 보면 <b>더 작다</b>가 됩니다. 기준을 바꾸면 말도 아니라고 말하는 문장이 됩니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"그림을 보고 바르게 말한 것은?"+two("사과",60,"수박",100,"수박 막대가 사과 막대보다 높은 그림"),
+  {type:"a", tag:"한글로 비교하기", q:"그림을 보고 바르게 말한 것은?"+two("사과",60,"수박",100,"수박 막대가 사과 막대보다 높은 그림"),
    opts:["수박은 사과보다 더 무겁다","사과는 수박보다 더 무겁다","둘이 똑같이 무겁다","수박이 가장 가볍다","사과가 가장 무겁다"], a:0,
    exp:"수박 쪽이 높으니 수박이 더 무겁습니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"‘민수는 지호보다 크다’를 <b>지호</b>를 앞에 두고 다시 말하면?",
+  {type:"a", tag:"한글로 비교하기", q:"‘민수는 지호보다 크다’를 <b>지호</b>를 앞에 두고 다시 말하면?",
    opts:["지호는 민수보다 작다","지호는 민수보다 크다","지호는 민수만큼 크다","지호가 가장 크다","지호는 크지 않다"], a:0,
-   exp:"견주는 차례를 바꾸면 말도 아니라고 말하는 문장이 됩니다. 뜻은 그대로입니다."},
+   exp:"비교하는 차례를 바꾸면 말도 아니라고 말하는 문장이 됩니다. 뜻은 그대로입니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"셋 가운데 <b>가장 큰</b> 쪽은?"+three("가",100,"나",72,"다",48,"가 나 다 순서로 막대가 낮아지는 그림"),
-   opts:["가","나","다","모두 같다","둘씩은 견줄 수 없다"], a:0,
+  {type:"a", tag:"한글로 비교하기", q:"셋 가운데 <b>가장 큰</b> 쪽은?"+three("가",100,"나",72,"다",48,"가 나 다 순서로 막대가 낮아지는 그림"),
+   opts:["가","나","다","모두 같다","둘씩은 비교할 수 없다"], a:0,
    exp:"가가 나보다 크고, 나가 다보다 큽니다. 그래서 <b>가</b>가 가장 큽니다. 이렇게 셋을 말할 때는 최상급을 씁니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"셋 가운데 <b>가장 작은</b> 쪽은?"+three("가",100,"나",72,"다",48,"가 나 다 순서로 막대가 낮아지는 그림"),
+  {type:"a", tag:"한글로 비교하기", q:"셋 가운데 <b>가장 작은</b> 쪽은?"+three("가",100,"나",72,"다",48,"가 나 다 순서로 막대가 낮아지는 그림"),
    opts:["다","가","나","모두 같다","다가 가장 크다"], a:0,
-   exp:"다가 가장 낮습니다. ‘다는 나보다 작다’처럼 둘씩 견주면 비교급이 됩니다."},
+   exp:"다가 가장 낮습니다. ‘다는 나보다 작다’처럼 둘씩 비교하면 비교급이 됩니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"‘이 가방은 저 가방보다 <b>덜</b> 무겁다’는 어떤 뜻일까요?",
+  {type:"a", tag:"한글로 비교하기", q:"‘이 가방은 저 가방보다 <b>덜</b> 무겁다’는 어떤 뜻일까요?",
    opts:["이 가방이 더 가볍다","이 가방이 더 무겁다","둘이 같다","저 가방이 가장 가볍다","이 가방이 가장 무겁다"], a:0,
    exp:"‘덜 ~한’은 반대쪽이 더하다는 뜻입니다. 저 가방이 더 무겁습니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"다음 가운데 <b>비교급이 아닌</b> 말은?",
+  {type:"a", tag:"한글로 비교하기", q:"다음 가운데 <b>비교급이 아닌</b> 말은?",
    opts:["우리 반에서 가장 큰 사람","나보다 더 큰 사람","형보다 더 빠른 사람","어제보다 더 더운 날","동생보다 더 어린 아이"], a:0,
-   exp:"‘가장’은 셋 이상 가운데 으뜸을 말하는 최상급입니다. 나머지는 둘을 견주는 비교급입니다."},
+   exp:"‘가장’은 셋 이상 가운데 으뜸을 말하는 최상급입니다. 나머지는 둘을 비교하는 비교급입니다."},
 
-  {type:"a", tag:"한글로 견주기", multi:true, q:"뜻이 <b>같은</b> 것을 모두 고르세요. (여러 개)<br>‘민수는 지호보다 크다’",
+  {type:"a", tag:"한글로 비교하기", multi:true, q:"뜻이 <b>같은</b> 것을 모두 고르세요. (여러 개)<br>‘민수는 지호보다 크다’",
    opts:["지호는 민수보다 작다","지호는 민수만큼 크지 않다","민수가 지호보다 키가 더 많이 나간다","지호는 민수보다 크다","둘은 키가 같다"], ans:[0,1,2],
    exp:"기준을 바꾸거나 ‘~만큼 ~하지 않다’로 바꾸어도 뜻은 같습니다."}
 ];
@@ -545,7 +545,7 @@ var L1 = [
 var L2 = [
   {type:"n", tag:"만들기", q:"우리말 ‘<b>~보다</b>’에 해당하는 영어 낱말은?", eng:true,
    opts:["than","then","that","there","this"], a:0,
-   exp:"견주는 기준 앞에 <b>than</b>을 씁니다. then(그다음)과 헷갈리지 않도록 조심합니다."},
+   exp:"비교하는 기준 앞에 <b>than</b>을 씁니다. then(그다음)과 헷갈리지 않도록 조심합니다."},
 
   {type:"n", tag:"만들기", q:"짧은 낱말에 ‘더 ~한’을 만들 때 붙이는 것은?", eng:true,
    opts:["-er","-est","-ing","-ly","-ed"], a:0,
@@ -586,7 +586,7 @@ var L2 = [
    exp:"big &#8594; bigger(자음 겹치기), hot &#8594; hotter, happy &#8594; happier(y를 i로)입니다."},
 
   {type:"a", tag:"모두 고르기", multi:true, q:"비교급 문장에 <b>꼭 있어야 하는</b> 것을 모두 고르세요. (여러 개)",
-   opts:["더 ~한 꼴(-er이나 more)","견주는 기준","than","가장","the"], ans:[0,1,2],
+   opts:["더 ~한 꼴(-er이나 more)","비교하는 기준","than","가장","the"], ans:[0,1,2],
    exp:"비교급은 <b>-er/more</b>와 <b>than + 기준</b>으로 이루어집니다. the와 가장은 최상급 쪽입니다."},
 
   {type:"a", tag:"모두 고르기", multi:true, q:"불규칙 비교급으로 <b>바른</b> 짝을 모두 고르세요. (여러 개)", eng:true,
@@ -607,7 +607,7 @@ var L2 = [
 
   {type:"v", tag:"함정", q:"<b>Minsu is taller Jiho.</b>에서 빠진 것은?", eng:true,
    opts:["than","the","more","very","is"], a:0,
-   exp:"견주는 기준 앞에 <b>than</b>이 있어야 합니다.", hard:true},
+   exp:"비교하는 기준 앞에 <b>than</b>이 있어야 합니다.", hard:true},
 
   {type:"v", tag:"함정", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">This book is **more easy** than that one.</span>",
    opts:["easier","more easier","easiest","easy","most easy"], a:0,
@@ -670,15 +670,15 @@ var L3 = [
 
   {type:"a", tag:"고치기", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">This box is heavier **then** that one.</span>",
    opts:["than","that","there","the","this"], a:0,
-   exp:"견주는 기준 앞에는 <b>than</b>입니다. then은 ‘그다음’입니다."},
+   exp:"비교하는 기준 앞에는 <b>than</b>입니다. then은 ‘그다음’입니다."},
 
   {type:"a", tag:"고치기", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">Your room is **the biggest** than mine.</span>",
    opts:["bigger","big","most big","more big","biggest"], a:0,
-   exp:"than이 있으면 둘을 견주는 비교급입니다. 최상급을 쓸 수 없습니다."},
+   exp:"than이 있으면 둘을 비교하는 비교급입니다. 최상급을 쓸 수 없습니다."},
 
   {type:"a", tag:"고치기", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">Winter is **colder** summer in Korea.</span>",
    opts:["colder than","more cold than","coldest","colder then","the colder"], a:0,
-   exp:"견주는 기준 앞에 than을 넣어야 합니다."},
+   exp:"비교하는 기준 앞에 than을 넣어야 합니다."},
 
   {type:"a", tag:"고치기", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">Today is **more good** than yesterday.</span>",
    opts:["better","gooder","best","more better","good"], a:0,
@@ -694,7 +694,7 @@ var L3 = [
 
   {type:"v", tag:"대화와 배열", q:"대화의 빈칸에 알맞은 것은?<br><span class=\"eng\">A: Who is taller, Minsu or Jiho?<br>B: Minsu is ___ .</span>",
    opts:["taller than Jiho","the tallest","tall than Jiho","more tall","taller then Jiho"], a:0,
-   exp:"둘을 견주었으므로 비교급 + than으로 답합니다."},
+   exp:"둘을 비교했으므로 비교급 + than으로 답합니다."},
 
   {type:"v", tag:"대화와 배열", q:"대화의 빈칸에 알맞은 것은?<br><span class=\"eng\">A: Is this book difficult?<br>B: Yes, it is ___ than the last one.</span>",
    opts:["more difficult","difficulter","most difficult","difficult","more difficulter"], a:0,
@@ -740,7 +740,7 @@ var L4 = [
 
   {type:"n", tag:"넓히기", q:"비교급과 최상급을 바르게 가린 것은?", eng:true,
    opts:["taller는 비교급, tallest는 최상급","taller는 최상급, tallest는 비교급","둘 다 비교급","둘 다 최상급","than이 있으면 최상급이다"], a:0,
-   exp:"-er은 둘을 견주고, -est는 셋 이상 가운데 으뜸을 말합니다."},
+   exp:"-er은 둘을 비교하고, -est는 셋 이상 가운데 으뜸을 말합니다."},
 
   {type:"n", tag:"넓히기", q:"불규칙 비교급 짝이 바르게 묶인 것은?", eng:true,
    opts:["good – better · bad – worse · many – more","good – gooder · bad – badder · many – manyer","good – best · bad – worst · many – most","good – well · bad – ill · many – much","good – more · bad – less · many – few"], a:0,
@@ -791,7 +791,7 @@ var L4 = [
    exp:"more와 -er은 겹쳐 쓰지 않고, 비교급 앞에 very를 쓰지 않습니다.", hard:true},
 
   {type:"v", tag:"종합", q:"다음 설명 중 <b>틀린</b> 것은?",
-   opts:["비교급은 셋 이상을 견줄 때 쓴다","비교급은 둘을 견줄 때 쓴다","짧은 낱말에는 -er을 붙인다","긴 낱말 앞에는 more를 쓴다","견주는 기준 앞에 than을 쓴다"], a:0,
+   opts:["비교급은 셋 이상을 비교할 때 쓴다","비교급은 둘을 비교할 때 쓴다","짧은 낱말에는 -er을 붙인다","긴 낱말 앞에는 more를 쓴다","비교하는 기준 앞에 than을 쓴다"], a:0,
    exp:"셋 이상 가운데 으뜸을 말하는 것은 최상급입니다."},
 
   {type:"v", tag:"종합", q:"다음 설명 중 <b>맞는</b> 것은?",
@@ -818,10 +818,10 @@ var X1 = [
    exp:"‘덜 무겁다’는 ‘더 가볍다’와 같은 말입니다. 반대쪽이 더 무겁습니다."},
 
   {type:"n", tag:"개념", q:"‘가는 나<b>만큼</b> 크다’는 둘이 어떤 사이일까요?",
-   opts:["둘이 비슷하거나 같다","가가 더 크다","나가 더 크다","견줄 수 없다","셋을 견준다"], a:0,
+   opts:["둘이 비슷하거나 같다","가가 더 크다","나가 더 크다","비교할 수 없다","셋을 견준다"], a:0,
    exp:"‘~만큼 ~한’은 저울이 수평인 꼴입니다. 비교급이 아니라 <b>동등</b>입니다."},
 
-  {type:"n", tag:"개념", q:"셋을 견줄 때도 비교급을 쓸 수 있을까요?",
+  {type:"n", tag:"개념", q:"셋을 비교할 때도 비교급을 쓸 수 있을까요?",
    opts:["둘씩 짝지어 말하면 쓸 수 있다","쓸 수 없다","셋에만 쓴다","넷부터 쓴다","최상급과 같은 말이 된다"], a:0,
    exp:"‘가는 나보다 크고, 나는 다보다 크다’처럼 둘씩 나누어 말하면 됩니다."},
 
@@ -831,7 +831,7 @@ var X1 = [
 
   {type:"n", tag:"개념", q:"‘민수는 더 크다’라고만 하면 어떤 점이 아쉬울까요?",
    opts:["누구보다 큰지 알 수 없다","민수가 누구인지 알 수 없다","‘더’를 두 번 써야 한다","비교급이 아니다","아쉬운 점이 없다"], a:0,
-   exp:"비교급에는 <b>견주는 기준</b>이 있어야 뜻이 또렷해집니다."},
+   exp:"비교급에는 <b>비교하는 기준</b>이 있어야 뜻이 또렷해집니다."},
 
   {type:"n", tag:"개념", q:"비교급 문장에 꼭 있어야 하는 두 가지는?",
    opts:["‘더 ~한’과 ‘~보다’","‘가장’과 ‘~보다’","‘더 ~한’과 ‘가장’","이름과 숫자","때와 자리"], a:0,
@@ -850,38 +850,38 @@ var X1 = [
    exp:"‘더’와 ‘덜’이 붙으면 한쪽으로 기운 것입니다. ‘똑같다’는 수평입니다."},
 
   {type:"n", tag:"개념", q:"비교급과 최상급을 바르게 가린 것은?",
-   opts:["둘을 견주면 비교급, 셋 이상 가운데 으뜸이면 최상급","둘을 견주면 최상급","셋을 견주면 비교급","둘 다 같은 말","견주는 수와 상관없다"], a:0,
-   exp:"견주는 <b>수</b>가 갈림길입니다."},
+   opts:["둘을 비교하면 비교급, 셋 이상 가운데 으뜸이면 최상급","둘을 비교하면 최상급","셋을 비교하면 비교급","둘 다 같은 말","비교하는 수와 상관없다"], a:0,
+   exp:"비교하는 <b>수</b>가 갈림길입니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"그림을 보고 빈칸에 알맞은 말은?<br>‘상자는 가방보다 ___’"+two("가방",58,"상자",98,"상자 막대가 가방 막대보다 높은 그림"),
+  {type:"a", tag:"한글로 비교하기", q:"그림을 보고 빈칸에 알맞은 말은?<br>‘상자는 가방보다 ___’"+two("가방",58,"상자",98,"상자 막대가 가방 막대보다 높은 그림"),
    opts:["더 무겁다","더 가볍다","똑같다","가장 가볍다","가장 무겁다"], a:0,
    exp:"상자 쪽이 더 높으므로 더 무겁습니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"그림을 보고 바르게 말한 것은?"+two("여름",102,"봄",62,"여름 막대가 봄 막대보다 높은 그림"),
+  {type:"a", tag:"한글로 비교하기", q:"그림을 보고 바르게 말한 것은?"+two("여름",102,"봄",62,"여름 막대가 봄 막대보다 높은 그림"),
    opts:["여름은 봄보다 더 덥다","봄은 여름보다 더 덥다","봄과 여름은 똑같다","여름이 가장 춥다","봄이 가장 덥다"], a:0,
    exp:"여름 쪽이 더 높으니 여름이 더 덥습니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"‘동생은 나보다 어리다’를 <b>나</b>를 앞에 두고 다시 말하면?",
+  {type:"a", tag:"한글로 비교하기", q:"‘동생은 나보다 어리다’를 <b>나</b>를 앞에 두고 다시 말하면?",
    opts:["나는 동생보다 나이가 더 많다","나는 동생보다 더 어리다","나는 동생만큼 어리다","내가 가장 어리다","다시 말할 수 없다"], a:0,
    exp:"기준을 바꾸면 ‘더 어린’이 ‘나이가 더 많은’으로 아니라고 말하는 문장이 됩니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"‘이 길은 저 길보다 <b>덜</b> 멀다’와 뜻이 같은 말은?",
+  {type:"a", tag:"한글로 비교하기", q:"‘이 길은 저 길보다 <b>덜</b> 멀다’와 뜻이 같은 말은?",
    opts:["이 길이 더 가깝다","이 길이 더 멀다","두 길이 같다","저 길이 가장 가깝다","이 길이 가장 멀다"], a:0,
    exp:"‘덜 멀다’는 ‘더 가깝다’와 같은 말입니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"다음 가운데 <b>비교급</b>으로 말한 것은?",
+  {type:"a", tag:"한글로 비교하기", q:"다음 가운데 <b>비교급</b>으로 말한 것은?",
    opts:["형은 나보다 더 빠르다","형이 반에서 가장 빠르다","형은 빠르다","형은 아주 빠르다","형은 빠르지 않다"], a:0,
    exp:"‘~보다 더’가 있으면 둘을 견준 비교급입니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"다음 가운데 <b>동등</b>을 말한 것은?",
+  {type:"a", tag:"한글로 비교하기", q:"다음 가운데 <b>동등</b>을 말한 것은?",
    opts:["민수는 지호만큼 크다","민수는 지호보다 크다","민수가 가장 크다","민수는 지호보다 작다","민수는 크지 않다"], a:0,
    exp:"‘~만큼 ~한’은 둘이 같다는 뜻입니다. 우열을 가리는 비교급과 다릅니다."},
 
-  {type:"a", tag:"한글로 견주기", q:"‘가는 나보다 크고, 나는 다보다 크다’에서 <b>가장 작은</b> 쪽은?",
+  {type:"a", tag:"한글로 비교하기", q:"‘가는 나보다 크고, 나는 다보다 크다’에서 <b>가장 작은</b> 쪽은?",
    opts:["다","가","나","모두 같다","다가 가장 크다"], a:0,
    exp:"가 &#62; 나 &#62; 다입니다. 둘씩 견준 말을 이어 붙이면 셋의 차례가 나옵니다."},
 
-  {type:"a", tag:"한글로 견주기", multi:true, q:"뜻이 <b>같은</b> 것을 모두 고르세요. (여러 개)<br>‘이 가방은 저 가방보다 가볍다’",
+  {type:"a", tag:"한글로 비교하기", multi:true, q:"뜻이 <b>같은</b> 것을 모두 고르세요. (여러 개)<br>‘이 가방은 저 가방보다 가볍다’",
    opts:["저 가방은 이 가방보다 무겁다","이 가방은 저 가방보다 덜 무겁다","저 가방은 이 가방만큼 가볍지 않다","이 가방은 저 가방보다 무겁다","두 가방은 똑같다"], ans:[0,1,2],
    exp:"기준을 바꾸거나 ‘덜’을 써도 가리키는 사실은 같습니다."}
 ];
@@ -931,7 +931,7 @@ var X2 = [
 
   {type:"a", tag:"모두 고르기", multi:true, q:"than을 <b>써야 하는</b> 문장을 모두 고르세요. (여러 개)", eng:true,
    opts:["He is taller ___ me.","This is cheaper ___ that.","She runs faster ___ I do.","He is the tallest boy.","She is very kind."], ans:[0,1,2],
-   exp:"비교급이 있으면 견주는 기준 앞에 than이 옵니다. 최상급과 원급에는 쓰지 않습니다."},
+   exp:"비교급이 있으면 비교하는 기준 앞에 than이 옵니다. 최상급과 원급에는 쓰지 않습니다."},
 
   {type:"a", tag:"모두 고르기", multi:true, q:"우리말과 영어가 <b>바르게</b> 짝지어진 것을 모두 고르세요. (여러 개)", eng:true,
    opts:["더 큰 — taller","더 예쁜 — more beautiful","더 좋은 — better","가장 큰 — taller","더 나쁜 — badder"], ans:[0,1,2],
@@ -946,7 +946,7 @@ var X2 = [
    exp:"than과 함께 -er이나 more가 보이면 비교급입니다."},
 
   {type:"v", tag:"함정", q:"<b>more beautifuler</b>가 틀린 까닭은?",
-   opts:["more와 -er을 겹쳐 썼기 때문","beautiful이 짧은 낱말이기 때문","than이 없기 때문","the를 붙여야 하기 때문","beautiful은 견줄 수 없는 말이기 때문"], a:0,
+   opts:["more와 -er을 겹쳐 썼기 때문","beautiful이 짧은 낱말이기 때문","than이 없기 때문","the를 붙여야 하기 때문","beautiful은 비교할 수 없는 말이기 때문"], a:0,
    exp:"‘더’는 한 번만 붙입니다. beautiful은 긴 낱말이므로 <b>more beautiful</b>입니다.", hard:true},
 
   {type:"v", tag:"함정", q:"밑줄 친 부분을 바르게 고친 것은?<br><span class=\"eng\">She is **gooder** at math than me.</span>",
@@ -964,7 +964,7 @@ var X2 = [
 
   {type:"v", tag:"함정", q:"다음 중 어법상 <b>틀린</b> 것은?", eng:true,
    opts:["He is taller then me.","He is taller than me.","This is better than that.","She is more careful than him.","My bag is newer than yours."], a:0,
-   exp:"견주는 기준 앞에는 <b>than</b>입니다. then은 ‘그다음’이라는 뜻입니다.", hard:true},
+   exp:"비교하는 기준 앞에는 <b>than</b>입니다. then은 ‘그다음’이라는 뜻입니다.", hard:true},
 
   {type:"v", tag:"함정", q:"다음 설명 중 <b>틀린</b> 것은?",
    opts:["긴 낱말에도 -er을 붙인다","짧은 낱말에는 -er을 붙인다","긴 낱말 앞에는 more를 쓴다","y로 끝나면 y를 i로 바꾼다","good의 비교급은 better다"], a:0,
@@ -1037,7 +1037,7 @@ var X3 = [
 
   {type:"v", tag:"대화와 배열", q:"대화의 빈칸에 알맞은 것은?<br><span class=\"eng\">A: Which is bigger, the sun or the moon?<br>B: The sun is ___ .</span>",
    opts:["bigger than the moon","the biggest","big than the moon","more big","bigger then the moon"], a:0,
-   exp:"둘을 견주었으므로 비교급 + than입니다."},
+   exp:"둘을 비교했으므로 비교급 + than입니다."},
 
   {type:"v", tag:"대화와 배열", q:"대화의 빈칸에 알맞은 것은?<br><span class=\"eng\">A: Is today colder than yesterday?<br>B: No, today is ___ .</span>",
    opts:["warmer","warmest","more warm","warm","more warmer"], a:0,
@@ -1098,11 +1098,11 @@ var X4 = [
 
   {type:"a", tag:"바꿔 쓰기", q:"<b>This is the taller of the two.</b>와 뜻이 같은 것은?", eng:true,
    opts:["둘 가운데 이것이 더 크다","셋 가운데 이것이 가장 크다","이것이 가장 작다","둘이 똑같다","이것보다 큰 것이 더 있다"], a:0,
-   exp:"of the two가 있으면 견주는 것이 둘이므로 비교급입니다.", hard:true},
+   exp:"of the two가 있으면 비교하는 것이 둘이므로 비교급입니다.", hard:true},
 
   {type:"a", tag:"바꿔 쓰기", q:"비교하는 대상을 바르게 맞춘 문장은?", eng:true,
    opts:["My bag is bigger than yours.","My bag is bigger than you.","My bag is bigger than your.","My bag is bigger than you are.","My bag is bigger than yours bag."], a:0,
-   exp:"가방과 가방을 견주어야 하므로 your bag, 곧 <b>yours</b>입니다."},
+   exp:"가방과 가방을 비교해야 하므로 your bag, 곧 <b>yours</b>입니다."},
   {type:"a", tag:"바꿔 쓰기", q:"<b>그녀는 나보다 더 빨리 달린다</b>를 영어로 바르게 쓴 것은?", eng:true,
    opts:["She runs faster than I do.","She runs more fast than I do.","She runs fastest than I do.","She runs faster than I am.","She runs as faster than I do."], a:0,
    exp:"than 뒤에는 앞 문장과 같은 꼴을 세웁니다. than I do 또는 than me입니다.", hard:true},
@@ -1120,19 +1120,19 @@ var X4 = [
 
   {type:"v", tag:"종합", q:"그림을 보고 <b>바르게</b> 말한 것은?"+two("여름",102,"봄",62,"여름 막대가 봄 막대보다 높은 그림"), eng:true,
    opts:["Summer is hotter than spring.","Spring is hotter than summer.","Summer is the hottest.","Spring is as hot as summer.","Summer is not hotter than spring."], a:0,
-   exp:"여름 쪽이 높으므로 여름이 더 덥습니다. 둘을 견주었으니 비교급입니다.", hard:true},
+   exp:"여름 쪽이 높으므로 여름이 더 덥습니다. 둘을 비교했으니 비교급입니다.", hard:true},
 
   {type:"v", tag:"종합", q:"밑줄 친 부분의 쓰임이 <b>나머지와 다른</b> 것은?", eng:true,
    opts:["He is the **tallest** boy in his class.","She is **taller** than me.","This is **cheaper** than that.","Winter is **colder** than fall.","My bag is **bigger** than yours."], a:0,
-   exp:"첫째만 셋 이상 가운데 으뜸을 말하는 <b>최상급</b>이고, 나머지는 둘을 견주는 비교급입니다.", hard:true},
+   exp:"첫째만 셋 이상 가운데 으뜸을 말하는 <b>최상급</b>이고, 나머지는 둘을 비교하는 비교급입니다.", hard:true},
 
   {type:"v", tag:"종합", multi:true, q:"어법상 <b>틀린</b> 문장을 모두 고르세요. (여러 개)", eng:true,
    opts:["She is very taller than me.","He is more smarter than you.","This is gooder than that.","He is taller than me.","This is better than that."], ans:[0,1,2],
    exp:"very는 원급에만, more와 -er은 겹쳐 쓰지 않고, good의 비교급은 better입니다.", hard:true},
 
-  {type:"v", tag:"종합", q:"다음 문장에서 <b>견주는 둘</b>은?<br><span class=\"eng\">My room is cleaner than my brother's room.</span>",
-   opts:["내 방과 형의 방","나와 형","방과 청소","내 방과 나","견주지 않았다"], a:0,
-   exp:"than 앞뒤에 있는 <b>내 방</b>과 <b>형의 방</b>을 견주었습니다."},
+  {type:"v", tag:"종합", q:"다음 문장에서 <b>비교하는 둘</b>은?<br><span class=\"eng\">My room is cleaner than my brother's room.</span>",
+   opts:["내 방과 형의 방","나와 형","방과 청소","내 방과 나","비교하지 않았다"], a:0,
+   exp:"than 앞뒤에 있는 <b>내 방</b>과 <b>형의 방</b>을 비교했습니다."},
 
   {type:"v", tag:"종합", q:"다음 설명 중 <b>맞는</b> 것은?",
    opts:["비교급은 -er이나 more로 만들고 than으로 기준을 밝힌다","비교급은 셋을 견준다","비교급에는 very를 붙인다","비교급에는 the를 꼭 붙인다","비교급과 최상급은 같은 말이다"], a:0,
@@ -1147,7 +1147,7 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 한글로 개념 잡기", desc:"개념 24 · 한글로 견주기 16 · 두 대상의 우열을 견줄 때 쓴다 · 아니라고 말해 말하기와 부정까지 모두 우리말로", qs:L1, typeLabels:{n:"개념",a:"한글로 견주기"}},
+  1:{name:"Level 1 · 한글로 개념 잡기", desc:"개념 24 · 한글로 비교하기 16 · 두 대상의 우열을 비교할 때 쓴다 · 아니라고 말해 말하기와 부정까지 모두 우리말로", qs:L1, typeLabels:{n:"개념",a:"한글로 비교하기"}},
   2:{name:"Level 2 · 그 한글을 영어로", desc:"-er과 more 가려 쓰기 · than · 철자 바뀌는 낱말 · 불규칙 · 겹쳐 쓰는 함정", qs:L2, typeLabels:{n:"만들기",a:"모두 고르기",v:"함정"}},
   3:{name:"Level 3 · 중1 학교 시험형", desc:"빈칸 채우기 · 틀린 곳 고치기 · 대화 완성과 배열 · 서술형", qs:L3, typeLabels:{n:"빈칸",a:"고치기",v:"대화와 배열"}},
   4:{name:"Level 4 · 전 학년 아우르기", desc:"불규칙 비교급 better·worse·less · 비교급 만드는 규칙 · 비교 대상 맞추기 · 최상급과 가리기 · not as ~ as로 바꿔 쓰기 · 고난도", qs:L4, typeLabels:{n:"넓히기",a:"바꿔 쓰기",v:"종합"}}
@@ -1208,18 +1208,18 @@ function figMake(){
 function learn1(){
   return ''+
   '<h2>LEVEL 1 · 한글로 개념 잡기</h2>'+
-  '<p class="lead">비교급은 <b>두 대상의 우열</b>을 견주어 말할 때 씁니다. 1단계는 영어 없이 우리말로만 개념을 잡습니다.</p>'+
+  '<p class="lead">비교급은 <b>두 대상의 우열</b>을 비교해 말할 때 씁니다. 1단계는 영어 없이 우리말로만 개념을 잡습니다.</p>'+
   figScale()+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>견주는 것이 몇이냐가 갈림길</span>'+
-    '<div class="ex">둘을 견주면<span class="k">비교급 — 민수는 지호보다 더 크다</span></div>'+
+    '<span class="bh"><i class="dot d-n"></i>비교하는 것이 몇이냐가 갈림길</span>'+
+    '<div class="ex">둘을 비교하면<span class="k">비교급 — 민수는 지호보다 더 크다</span></div>'+
     '<div class="ex">셋 이상 가운데 으뜸이면<span class="k">최상급 — 민수가 가장 크다</span></div>'+
     '<div class="ex">둘이 같으면<span class="k">동등 — 민수는 지호만큼 크다</span></div>'+
   '</div>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-a"></i>비교급에 꼭 있어야 하는 둘</span>'+
     '<div class="ex">더 ~한<span class="k">한쪽으로 기울었다는 표시</span></div>'+
-    '<div class="ex">~보다<span class="k">견주는 기준 — 이것이 없으면 뜻이 흐려집니다</span></div>'+
+    '<div class="ex">~보다<span class="k">비교하는 기준 — 이것이 없으면 뜻이 흐려집니다</span></div>'+
     '<p>‘민수는 더 크다’라고만 하면 누구보다 큰지 알 수 없습니다. <b>지호보다</b>가 있어야 말이 완성됩니다.</p>'+
   '</div>'+
   '<div class="block">'+
@@ -1232,7 +1232,7 @@ function learn1(){
     '<div class="ex">지호<b>만큼</b> 크지 않다<span class="k">지호에 못 미친다 — 더 작다</span></div>'+
     '<div class="ex"><b>덜</b> 무겁다<span class="k">반대쪽이 더 무겁다 — 더 가볍다와 같은 말</span></div>'+
   '</div>'+
-  '<div class="tip"><span class="h">1단계에서 챙길 것</span>견주는 것이 <b>둘</b>이면 비교급입니다. <b>더 ~한</b>과 <b>~보다</b>, 이 둘만 챙기면 됩니다.</div>';
+  '<div class="tip"><span class="h">1단계에서 챙길 것</span>비교하는 것이 <b>둘</b>이면 비교급입니다. <b>더 ~한</b>과 <b>~보다</b>, 이 둘만 챙기면 됩니다.</div>';
 }
 
 function learn2(){
@@ -1309,11 +1309,11 @@ function learn4(){
     '<div class="ex">the tallest<span class="k">최상급 — 셋 이상 가운데 으뜸</span></div>'+
     '<p>not as tall as는 비교급으로 바꿀 수 있습니다. A is not as tall as B = B is taller than A입니다.</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">마지막 한마디</span>견주는 것이 <b>몇</b>인지부터 세어 보세요. 둘이면 비교급, 셋 이상이면 최상급입니다.</div>';
+  '<div class="tip"><span class="h">마지막 한마디</span>비교하는 것이 <b>몇</b>인지부터 세어 보세요. 둘이면 비교급, 셋 이상이면 최상급입니다.</div>';
 }
 
 var LVCHEER = {
-  1:"두 대상의 우열을 견주는 것이 비교급이라는 것을 우리말로 잡았어요. 2단계에서는 영어로 옮겨 봅니다.",
+  1:"두 대상의 우열을 비교하는 것이 비교급이라는 것을 우리말로 잡았어요. 2단계에서는 영어로 옮겨 봅니다.",
   2:"-er과 more를 가려 쓰고 than까지 익혔습니다. 3단계는 중1 학교 시험형입니다.",
   3:"빈칸과 고치기, 대화까지 해냈어요. 마지막 단계만 남았습니다.",
   4:"훨씬·점점 더와 최상급까지 아울렀습니다. 비교급은 이제 든든합니다!"
@@ -1328,7 +1328,7 @@ function renderLearn(){
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_comp_v1", NKEY="kkumettang_name";
 var GAME_SLUG="comp";
-var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
+var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "비교급 강조 Level Up", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
 /* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
 var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
 var SHARE={rows:null, key:"", at:0};

@@ -1115,7 +1115,7 @@ var LEVELS = {
 
 /* 확실하게 말하기와 짐작해서 말하기 */
 function figSure(){
-  return '<svg class="fig" viewBox="0 0 520 112" role="img" aria-label="확실하게 말하기와 짐작해서 말하기를 견주어 보여 주는 그림">'+
+  return '<svg class="fig" viewBox="0 0 520 112" role="img" aria-label="확실하게 말하기와 짐작해서 말하기를 비교해 보여 주는 그림">'+
     '<rect x="8" y="10" width="238" height="92" rx="12" fill="none" stroke="var(--nn)" stroke-width="2.5"/>'+
     '<rect x="274" y="10" width="238" height="92" rx="12" fill="none" stroke="var(--rn)" stroke-width="2.5"/>'+
     '<text x="127" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="var(--nn)">확실하게 말하기</text>'+
@@ -1162,7 +1162,7 @@ function learn1(){
   '<h2>LEVEL 1 · ~해 보인다, ~인 것 같다</h2>'+
   '<p class="lead">우리는 하루에도 몇 번씩 <b>짐작해서</b> 말합니다. 친구 얼굴을 보고 “오늘 좀 피곤해 보여”라고 하지요. 다 알고 말하는 것이 아니라, <b>보고 나서 그런 것 같다</b>고 말하는 것입니다. 이 말이 영어로 <b>seem</b>이에요.</p>'+
   '<div class="block">'+
-    '<span class="bh"><i class="dot d-n"></i>두 가지 말하기를 견주어 봅시다</span>'+
+    '<span class="bh"><i class="dot d-n"></i>두 가지 말하기를 비교해 봅시다</span>'+
     figSure()+
     '<p>왼쪽은 <b>사실</b>을 그대로 말합니다. 오른쪽은 <b>내가 본 것으로 짐작</b>해서 말합니다. 오른쪽처럼 말할 때 쓰는 것이 seem이에요.</p>'+
   '</div>'+
@@ -1305,7 +1305,7 @@ function renderLearn(){
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_seem_v1", NKEY="kkumettang_name";
 var GAME_SLUG="seem";
-var AREA_NO=0, AREA_NAME="", AREA_GAMES=[];
+var AREA_NO=3, AREA_NAME="문장의 형식", AREA_GAMES=["1~5형식 Level Up", "감각동사 GAME", "수여동사 뽀개기", "CALL A B 뽀개기", "5형식 뽀개기", "SEEM Level Up"];
 /* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
 var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
 var SHARE={rows:null, key:"", at:0};
