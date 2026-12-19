@@ -152,6 +152,7 @@
     "gerinf": familyA("동명사와 TO부정사 명사적 용법 Level Up"),
     "seem": familyA("SEEM Level Up"),
     "emphcomp": familyA("비교급 강조 Level Up"),
+    "correl": familyA("상관접속사 Level Up"),
     "tense": familyA("시제 뽀개기"),
     "freq": familyA("빈도부사 뽀개기"),
     "participle": familyA("분사 뽀개기"),

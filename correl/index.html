@@ -1,0 +1,2183 @@
+<!doctype html><html data-theme="light"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found]){display:none!important}</style></head><body>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="꾸메땅">
+<meta name="theme-color" content="#0F6E5C">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
+<script src="/theme.js"></script>
+<title>꾸메땅 영문법 Level Up · 01-13 상관접속사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Black+Han+Sans&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6F1;
+  --card:#FFFFFF;
+  --ink:#15201D;
+  --muted:#54615D;
+  --line:#E1E5DD;
+  --line-strong:#C9D1C8;
+  --accent:#0F6E5C;
+  --accent-soft:#E1F0EA;
+  --mark:#F3D74B;
+  --ok:#1C7A5B;
+  --ok-soft:#E3F1EA;
+  --no:#BC443A;
+  --no-soft:#FAE6E3;
+  --rn:#0F6E5C; --rn-soft:#E1F0EA;
+  --ra:#8C6410; --ra-soft:#F7ECD2;
+  --rv:#3B5C99; --rv-soft:#E4EBF7;
+  --shadow:0 1px 2px rgba(21,32,29,.05), 0 12px 28px -18px rgba(21,32,29,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+    --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+    --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+    --rn:#5AC6A8; --rn-soft:#15302A;
+    --ra:#E0BC63; --ra-soft:#332B14;
+    --rv:#93B4EC; --rv-soft:#1B2740;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+  --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+  --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+  --rn:#5AC6A8; --rn-soft:#15302A;
+  --ra:#E0BC63; --ra-soft:#332B14;
+  --rv:#93B4EC; --rv-soft:#1B2740;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:19px;line-height:1.62;-webkit-text-size-adjust:100%;
+}
+.wrap{max-width:720px;margin:0 auto;padding:24px 14px 72px;display:flex;flex-direction:column;gap:18px}
+@media (min-width:600px){ .wrap{padding:28px 18px 72px} }
+h1,h2,h3{margin:0;text-wrap:balance}
+
+.masthead{display:flex;flex-direction:column;gap:6px}
+h1{word-break:keep-all;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(27px,7vw,39px);letter-spacing:-.02em;line-height:1.08}
+h1 .mark{background:var(--mark);color:#15201D;padding:0 .12em;border-radius:5px}
+h1 .pre{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:.44em;line-height:1.3;letter-spacing:-.01em;color:var(--accent);margin-bottom:7px}
+h1 .up{white-space:nowrap}
+h1 .up em{font-style:normal;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;color:var(--accent);letter-spacing:-.01em}
+h1 .brand{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;display:inline-block;white-space:nowrap;font-size:1.3em;font-weight:400;letter-spacing:-.02em;background:var(--mark);color:#15201D;padding:0 .13em .04em;border-radius:7px;transform:rotate(-2deg);box-shadow:0 7px 0 -4px rgba(15,110,92,.2)}
+.sub{color:var(--muted);font-size:16.5px}
+
+.rail{display:flex;gap:10px;align-items:flex-end}
+.seg{display:flex;flex-direction:column;gap:7px;flex:1}
+.seg .lab{font-size:17px;letter-spacing:.02em;color:var(--muted);font-weight:700}
+.seg .bar{height:11px;border-radius:99px;background:var(--line);overflow:hidden}
+.seg .fill{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+.pct{font-style:normal;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;color:var(--accent);margin-left:5px;font-variant-numeric:tabular-nums}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px}
+@media (min-width:600px){ .card{padding:24px} }
+h2{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:700;font-size:25px;letter-spacing:-.01em}
+h3{font-size:17.5px;font-weight:700}
+.lead{font-size:18px;color:var(--muted);line-height:1.7}
+.foot{font-size:15px;color:var(--muted);text-align:center;line-height:1.7;margin:0}
+.hide{display:none !important}
+/* ---------- 칭찬 팝업 ---------- */
+.modal{position:fixed;inset:0;background:rgba(21,32,29,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:60;animation:fade .18s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px -20px rgba(0,0,0,.5);max-width:400px;width:100%;padding:26px 22px 22px;text-align:center;display:flex;flex-direction:column;gap:8px;animation:pop .24s ease both}
+.modal .lv{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.modal .sc{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(56px,16vw,72px);line-height:1.05;font-variant-numeric:tabular-nums;color:var(--accent)}
+.modal .sc small{font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;color:var(--muted);font-weight:600;margin-left:5px}
+.modal .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(23px,6.4vw,28px);line-height:1.3;color:var(--ink);text-wrap:balance}
+.modal .s{font-size:16.5px;color:var(--muted);line-height:1.6}
+.modal .tally{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.modal .tally span{font-size:14px;font-weight:800;padding:4px 12px;border-radius:99px;border:1px solid}
+.modal .t-ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.modal .t-no{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.modal .tally .note-line{flex:0 0 100%;border:0;background:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:2px 0 0}
+.modal .btn{margin-top:10px}
+
+
+.namebar{display:flex;flex-direction:column;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.namebar .h{font-size:17px;font-weight:700}
+.namebar .row{display:flex;gap:8px}
+.namebar .note{font-size:16px;color:var(--muted);line-height:1.55}
+input[type=text]{flex:1;min-width:0;font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;padding:11px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+
+.btn{font-family:"IBM Plex Sans KR",sans-serif;font-size:18px;font-weight:700;padding:12px 20px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer;transition:opacity .15s ease,transform .08s ease}
+.btn:hover{opacity:.88}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.small{font-size:16px;padding:8px 14px;border-radius:9px}
+.btn:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions .btn{flex:1;min-width:140px;text-align:center;white-space:normal;word-break:keep-all}
+.nav{display:flex;justify-content:flex-end}
+
+.levels{display:flex;flex-direction:column;gap:10px}
+.lvcard{display:flex;align-items:center;gap:13px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:15px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.lvcard:hover{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard:active{transform:translateY(1px)}
+.lvcard .rank{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;width:46px;height:46px;flex:none;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent)}
+.lvcard .body{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.lvcard .name{font-weight:700;font-size:19.5px}
+.lvcard .name span{font-weight:500;color:var(--muted);font-size:16px}
+.lvcard .desc{font-size:16px;color:var(--muted);line-height:1.5}
+.lvcard .best{flex:none;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:18px;color:var(--ok);font-variant-numeric:tabular-nums;text-align:right}
+.lvcard .best em{display:block;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.lvcard:disabled{opacity:.55;cursor:not-allowed;background:var(--paper)}
+.lvcard:disabled:hover{border-color:var(--line);background:var(--paper)}
+.lvcard:disabled .rank{background:var(--line);color:var(--muted)}
+.lvcard.resume{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard .best.lock{color:var(--muted);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lvcard .best.go{color:var(--accent);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lockmsg{font-size:16px;color:var(--no);font-weight:700;line-height:1.55;margin:0}
+
+/* ---------- 개념 화면 ---------- */
+.concept{display:flex;flex-direction:column;gap:14px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+@media (max-width:560px){ .trio{grid-template-columns:1fr} }
+.role{border:1.5px solid;border-radius:12px;padding:13px 12px;display:flex;flex-direction:column;gap:3px}
+.role .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:21px;line-height:1.2}
+.role .m{font-size:15px;font-weight:700}
+.role .e{font-family:"Newsreader",serif;font-size:18px;color:var(--ink);line-height:1.4;margin-top:3px}
+.r-n{border-color:var(--rn);background:var(--rn-soft)} .r-n .t,.r-n .m{color:var(--rn)}
+.r-a{border-color:var(--ra);background:var(--ra-soft)} .r-a .t,.r-a .m{color:var(--ra)}
+.r-v{border-color:var(--rv);background:var(--rv-soft)} .r-v .t,.r-v .m{color:var(--rv)}
+
+.tobox{align-self:center;font-family:"Newsreader",serif;font-weight:500;font-size:27px;background:var(--ink);color:var(--paper);border-radius:99px;padding:7px 24px}
+svg.fig{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+
+.block{border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;background:var(--paper)}
+.block .bh{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700}
+.block .bh .dot{width:12px;height:12px;border-radius:99px;flex:none}
+.d-n{background:var(--rn)} .d-a{background:var(--ra)} .d-v{background:var(--rv)}
+.block p{margin:0;font-size:17px;color:var(--muted);line-height:1.6}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:20px;line-height:1.45}
+.ex .k{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-size:15.5px;color:var(--muted);line-height:1.5;margin-top:3px}
+.ex b{font-weight:500}
+u.hl{text-decoration:none;padding:0 .12em;border-radius:4px;font-weight:500;background:var(--rn-soft);color:var(--rn);box-shadow:inset 0 -2px 0 var(--rn)}
+u.hl.a{background:var(--ra-soft);color:var(--ra);box-shadow:inset 0 -2px 0 var(--ra)}
+u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(--rv)}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:19px}
+.swap .ar{font-family:"IBM Plex Sans KR",sans-serif;font-weight:800;color:var(--muted);font-size:16px}
+.swap .bad{color:var(--no);text-decoration:line-through}
+.swap .good{color:var(--ok);font-weight:500}
+@media (max-width:520px){ .swap{grid-template-columns:1fr;gap:4px} .swap .ar{transform:rotate(90deg);width:1em} }
+.tip{background:var(--accent-soft);border-radius:11px;padding:14px 15px;font-size:17.5px;line-height:1.6}
+.tip .h{display:block;font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+
+/* ---------- 문제 ---------- */
+.qhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qnum{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:19px;color:var(--accent);font-variant-numeric:tabular-nums}
+.chip{font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);border:1px solid transparent}
+.chip.plain{background:transparent;color:var(--muted);border-color:var(--line)}
+.chip.n{background:var(--rn-soft);color:var(--rn)}
+.chip.a{background:var(--ra-soft);color:var(--ra)}
+.chip.v{background:var(--rv-soft);color:var(--rv)}
+.chip.hard{background:var(--mark);color:#15201D}
+#qlevel{font-size:17px;font-weight:800;padding:5px 13px}
+.qbody{display:flex;flex-direction:column;gap:14px}
+.ask{font-size:20px;font-weight:700;color:var(--ink)}
+.ask .eng{font-family:"Newsreader",serif;font-weight:500;font-size:23px;display:inline-block;margin-top:4px}
+.sent{font-family:"Newsreader","Times New Roman",serif;font-size:clamp(24px,6.6vw,31px);line-height:1.45;letter-spacing:.005em}
+.blank{display:inline-block;min-width:2.6em;border-bottom:2px solid var(--line-strong);vertical-align:baseline}
+.ko{font-size:17.5px;color:var(--muted);line-height:1.6}
+.wordcard{font-family:"Newsreader",serif;font-size:clamp(40px,12.5vw,58px);font-weight:500;text-align:center;padding:16px 10px;border:2px dashed var(--line-strong);border-radius:12px;background:var(--paper);line-height:1.15}
+
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:11px;padding:13px 14px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.opt:active:not(:disabled){transform:translateY(1px)}
+.opt:disabled{cursor:default}
+.opt .key{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:14px;min-width:24px;height:24px;line-height:23px;text-align:center;border-radius:6px;background:var(--paper);color:var(--muted);border:1px solid var(--line);flex:none;margin-top:4px}
+.opt .txt{font-family:"Newsreader",serif;font-size:25px;line-height:1.35}
+.opt.long .txt{font-size:20.5px}
+.opt.kor .txt{font-family:"IBM Plex Sans KR",sans-serif;font-size:18.5px;line-height:1.5}
+.opt.pick-ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.pick-no{border-color:var(--no);background:var(--no-soft)}
+.opt.reveal{border-color:var(--ok);border-style:dashed}
+.opt .res{margin-left:auto;font-weight:800;font-size:15.5px;flex:none;padding-left:8px;line-height:1.6;white-space:nowrap;margin-top:2px}
+.opt.pick-ok .res,.opt.reveal .res{color:var(--ok)}
+.opt.pick-no .res{color:var(--no)}
+
+.exp{border-top:1px solid var(--line);padding-top:15px;display:flex;flex-direction:column;gap:12px;animation:rise .25s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+.verdict{display:flex;align-items:baseline;gap:9px;font-weight:800;font-size:20.5px;flex-wrap:wrap}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
+.verdict .ans{font-family:"Newsreader",serif;font-size:22px;color:var(--ink);font-weight:500}
+.full{border:2px solid var(--accent);border-radius:12px;padding:14px 15px;display:flex;flex-direction:column;gap:7px;background:var(--card)}
+.full .h{font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.full .en{font-family:"Newsreader",serif;font-size:clamp(22px,6.2vw,28px);line-height:1.42}
+.full .en .hl{background:var(--mark);color:#15201D;border-radius:4px;padding:0 .14em;font-weight:500}
+.full .kr{font-size:18.5px;line-height:1.6}
+
+/* ---------- 결과 ---------- */
+.score{display:flex;align-items:baseline;gap:10px;justify-content:center;padding:6px 0 2px}
+.score .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(64px,19vw,90px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score .of{font-size:21px;color:var(--muted);font-weight:600}
+.praise{text-align:center;display:flex;flex-direction:column;gap:6px;padding:2px 0 4px}
+.praise .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(26px,7.4vw,34px);letter-spacing:-.01em;color:var(--accent);line-height:1.28}
+.praise .s{font-size:17.5px;color:var(--muted);line-height:1.6}
+.breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bd{border:1px solid var(--line);border-radius:11px;padding:12px 8px;text-align:center}
+.bd .t{font-size:14px;color:var(--muted);font-weight:600}
+.bd .v{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px;font-variant-numeric:tabular-nums;margin-top:2px}
+.bd.n .t{color:var(--rn)} .bd.a .t{color:var(--ra)} .bd.v3 .t{color:var(--rv)}
+.wrongs{display:flex;flex-direction:column;gap:10px}
+.wrong{border:1px solid var(--line);border-left:4px solid var(--no);border-radius:9px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.wrong .top{display:flex;gap:8px;align-items:baseline}
+.wrong .no{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.wrong .q{font-family:"Newsreader",serif;font-size:19px;line-height:1.4}
+.wrong .a{font-size:16.5px;color:var(--muted);line-height:1.55}
+.wrong .a b{color:var(--ok);font-family:"Newsreader",serif;font-size:19px;font-weight:500}
+.submit-box{display:flex;flex-direction:column;gap:8px;border:2px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:15px}
+.submit-box .h{font-size:17.5px;font-weight:800;color:var(--accent)}
+.submit-box .note{font-size:16.5px;color:var(--ink);line-height:1.55}
+
+/* ---------- 순위 ---------- */
+.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
+.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
+  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
+  border-radius:99px;padding:7px 16px;line-height:1.2}
+.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
+.minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
+.minirank .mh b{font-size:17px;font-weight:800}
+.minirank .mh i{font-style:normal;font-size:14.5px;color:var(--muted)}
+.minirank table.rank td,.minirank table.rank th{padding:8px 7px;font-size:16.5px}
+.minirank table.rank .pt{font-size:18px}
+.minirank table.rank tr.me td{background:var(--accent-soft)}
+.minirank .mine{margin-top:9px;font-size:15.5px;color:var(--muted)}
+.minirank .mine b{color:var(--accent)}
+.tablewrap{overflow-x:auto}
+table.rank{width:100%;border-collapse:collapse;font-size:17.5px}
+table.rank th{text-align:left;font-size:14px;color:var(--muted);font-weight:600;padding:0 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td{padding:11px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td.num,table.rank th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.rank .pos{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--muted);width:36px;font-size:18px}
+table.rank tr.top .pos{color:var(--accent)}
+table.rank .who{font-weight:700;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+table.rank .pt{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:19.5px}
+table.rank .when{color:var(--muted);font-size:15px}
+table.rank tr.me{background:var(--accent-soft)}
+table.rank tr.me .who{color:var(--accent)}
+.empty{font-size:17px;color:var(--muted);text-align:center;padding:24px 0;line-height:1.7}
+.toast{background:var(--ok-soft);border:1.5px solid var(--ok);color:var(--ok);border-radius:11px;padding:13px 15px;font-size:17px;font-weight:700;line-height:1.5}
+
+h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:19px;letter-spacing:0;color:var(--muted)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .key{background:var(--accent);color:#fff;border-color:var(--accent)}
+.multibar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.multihint{font-size:16px;color:var(--muted);flex:1 1 160px;line-height:1.5}
+.lvrow{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.lvrow-h{font-size:16px;font-weight:700;color:var(--muted)}
+.lvrow-btns{display:flex;gap:8px;flex-wrap:wrap}
+.lvchip{flex:1 1 90px;font-family:inherit;font-size:17px;font-weight:700;padding:11px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lvchip:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.lvchip.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.lvchip:disabled{opacity:.45;cursor:not-allowed}
+
+.resumebar{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:14px}
+.resumebar .h{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:19px;color:var(--accent)}
+.resumebar .note{font-size:16.5px;color:var(--ink);line-height:1.5}
+.resumebar .row{display:flex;gap:8px;flex-wrap:wrap}
+.resumebar .row .btn{flex:1 1 130px}
+
+/* 조각을 차례대로 눌러 문장 만들기 */
+.orderbox{display:flex;flex-direction:column;gap:12px}
+.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper)}
+.slotline.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.slotline.no{border-style:solid;border-color:var(--no);background:var(--no-soft)}
+.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.slotline .slot.empty{font-family:inherit;font-size:15.5px;color:var(--muted);background:none;border:0;padding:0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.orderbox .multibar{justify-content:flex-end}
+.orderbox .multihint{flex:1 1 100%;margin-bottom:-4px}
+.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s}
+.chip-w:hover:not(:disabled){background:var(--paper);transform:translateY(-1px)}
+.chip-w:active:not(:disabled){transform:translateY(0)}
+.chip-w.used{opacity:.28;border-style:dashed;cursor:default}
+.chip-w:disabled{cursor:default}
+.chip-w,.slotline .slot{touch-action:none;-webkit-user-select:none;user-select:none}
+.slotline .slot[data-i]{cursor:grab}
+.slotline .slot.ph{border:1.5px dashed var(--line-strong);background:var(--paper);color:transparent}
+.chip-w.lifted{opacity:.22}
+.dragghost{position:fixed;z-index:999;margin:0;pointer-events:none;opacity:.96;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.writebox{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.writebox input{flex:1 1 180px;font-family:"Newsreader",Georgia,serif;font-size:22px;padding:12px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+.writebox input:focus{outline:none;border-color:var(--accent)}
+.writebox input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.writebox input.no{border-color:var(--no);background:var(--no-soft)}
+.writebox input:disabled{opacity:1}
+.writebox .btn{flex:0 0 auto}
+.opts.hide{display:none}
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-13 · 상관접속사 Level Up · 초등</span></h1>
+    <p class="sub">both A and B · not only A but also B · B as well as A · either or · neither nor · not A but B · 동사 수 맞추기 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 넓히기와 함정, 3단계 초등 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
+  </header>
+
+  <div class="rail" id="rail" aria-hidden="true">
+    <div class="seg"><span class="lab">LEVEL 1<em class="pct" id="p1"></em></span><div class="bar"><div class="fill" id="f1"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 2<em class="pct" id="p2"></em></span><div class="bar"><div class="fill" id="f2"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 3<em class="pct" id="p3"></em></span><div class="bar"><div class="fill" id="f3"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 4<em class="pct" id="p4"></em></span><div class="bar"><div class="fill" id="f4"></div></div></div>
+  </div>
+
+  <!-- 시작 -->
+  <section class="card" id="start">
+    <h2>단계를 골라 도전해 보세요</h2>
+    <p class="lead">단계마다 따로 채점합니다. 문제를 풀면 바로 ○ ✕ 로 알려 주고, 한 단계가 끝나면 <b>틀린 문제만 다시</b> 풀어 마무리합니다. 순위에는 각 단계의 <b>첫 도전 점수</b>만 올라갑니다.</p>
+    <div class="namebar">
+      <span class="h">이름</span>
+      <div class="row">
+        <input type="text" id="nameIn" maxlength="12" autocomplete="off" placeholder="예: 김하늘">
+        <button class="btn small" id="saveName">저장</button>
+      </div>
+      <span class="note" id="nameNote">이름을 저장하면 순위에 점수를 올릴 수 있습니다.</span>
+    </div>
+    <div id="resumeBar" class="hide"></div>
+    <div class="levels" id="levelPick"></div>
+    <div class="actions">
+      <button class="btn ghost" id="openRank">순위 보기</button>
+    </div>
+    <p class="foot">PC에서는 숫자 키 1~5로 답을 고르고, Enter로 다음 문제로 넘어갈 수 있습니다.</p>
+  </section>
+
+  <!-- 개념 -->
+  <section class="card hide" id="learn">
+    <div class="qhead"><span class="qnum" id="lvnum">LEVEL 1</span><span class="chip plain" id="lvtag">개념 익히기</span></div>
+    <div class="concept" id="learnBody"></div>
+    <div class="actions">
+      <button class="btn" id="toQuiz">이해했어요, 문제 풀기</button>
+      <button class="btn ghost" id="learnBack">단계 선택으로</button>
+    </div>
+  </section>
+
+  <!-- 문제 -->
+  <section class="card hide" id="quiz">
+    <div class="qhead">
+      <span class="qnum" id="qnum">1 / 20</span>
+      <span class="chip" id="qlevel">1단계</span>
+      <span class="chip plain" id="qtag"></span>
+    </div>
+    <div class="qbody" id="qbody"></div>
+    <div id="qexp"></div>
+  </section>
+
+  <!-- 결과 -->
+  <section class="card hide" id="result">
+    <h2 id="rtitle">1단계 결과</h2>
+    <div class="score"><span class="big" id="rscore">0</span><span class="of">/ 100점</span></div>
+    <div class="praise"><span class="t" id="rpraise"></span><span class="s" id="rsub"></span></div>
+    <div class="breakdown" id="rbreak"></div>
+    <div id="rnext"></div>
+    <div id="rsubmit"></div>
+    <div id="rrank"></div>
+    <div id="rwrong"></div>
+    <div class="actions" id="ractions"></div>
+  </section>
+
+  <!-- 순위 -->
+  <section class="card hide" id="rank">
+    <div class="subhead">
+      <h2>도전 순위</h2>
+      <button class="btn ghost small" id="clearBtn">기록 초기화</button>
+    </div>
+    <div id="rankToast"></div>
+    <div class="tabs" id="rankTabs">
+      <button class="tab on" data-t="all">종합</button>
+      <button class="tab" data-t="1">1단계</button>
+      <button class="tab" data-t="2">2단계</button>
+      <button class="tab" data-t="3">3단계</button>
+      <button class="tab" data-t="4">4단계</button>
+    </div>
+    <div id="rankBody"></div>
+    <div class="actions">
+      <button class="btn ghost" id="rankHome">단계 선택으로</button>
+    </div>
+    <p class="foot">순위는 이 기기에 저장되며, 각 단계의 첫 도전 점수만 기록됩니다.</p>
+  </section>
+
+  <p class="foot"><img src="/logo.png" alt="꾸메땅" style="display:block;height:56px;width:auto;margin:0 auto 10px;padding:6px 10px;background:#fff;border-radius:10px">국어로 이해하고 푸는 꾸메땅 영문법 Level Up · 01-13 상관접속사<br>© 꾸메땅 학습코칭학원 · 무단 복제와 배포를 금합니다.<br>☎ 010.5851.8209</p>
+</div>
+
+
+<div class="modal hide" id="praiseBox" role="dialog" aria-modal="true" aria-labelledby="pmT">
+  <div class="box">
+    <span class="lv" id="pmLv"></span>
+    <span class="sc"><span id="pmSc">0</span><small>/ 100점</small></span>
+    <span class="t" id="pmT"></span>
+    <span class="s" id="pmS"></span>
+    <div class="tally" id="pmTally"></div>
+    <button class="btn" id="pmClose">결과 자세히 보기</button>
+  </div>
+</div>
+
+
+<script>
+"use strict";
+
+/* ===================== 01-13 상관접속사 Level Up =====================
+   1·2단계 초등 · 3·4단계 중3
+================================================================= */
+
+/* ---------- LEVEL 1 : 짝을 이루는 말 (한글로만) ---------- */
+var L1 = [
+  {type:"n", tag:"개념", q:"<b>상관접속사[짝을 이루어 쓰는 접속사]</b>를 바르게 말한 것은?",
+   opts:["접속사 2개가 두 자리를 이어 준다","접속사 1개가 두 자리를 이어 준다","접속사 2개가 한 자리를 이어 준다","이름을 나타내는 말이다","묻는 말을 만드는 말이다"], a:0,
+   exp:"접속사도 둘, 잇는 자리도 둘입니다. ‘둘 다 ~와 ~’, ‘~뿐만 아니라 ~도’처럼 <b>앞말과 뒷말이 짝</b>을 이룹니다."},
+
+  {type:"n", tag:"개념", q:"‘민수와 철수가 왔다.’는 어떤 말일까요?",
+   opts:["둘을 그냥 나란히 이은 말","둘 다임을 콕 집은 말","철수에 무게를 둔 말","둘 중 하나라는 말","둘 다 아니라는 말"], a:0,
+   exp:"‘~와’는 그냥 잇는 말입니다. 영어로는 and 하나면 됩니다."},
+
+  {type:"n", tag:"개념", q:"‘민수와 철수 <b>둘 다</b> 왔다.’는 무엇을 짚은 말일까요?",
+   opts:["한 명만 온 것이 아니라는 것","철수가 더 중요하다는 것","둘 중 하나만 왔다는 것","아무도 안 왔다는 것","민수가 안 왔다는 것"], a:0,
+   exp:"‘둘 다’를 콕 집어 말합니다. 영어로는 <b>both A and B</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수<b>뿐만 아니라</b> 철수<b>도</b> 왔다.’에서 더 놀라운 쪽은 누구일까요?",
+   opts:["철수","민수","둘 다 똑같다","아무도 아니다","알 수 없다"], a:0,
+   exp:"뒤에 오는 쪽에 무게가 실립니다. 영어로는 <b>not only A but also B</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수나 철수 <b>둘 중 하나</b>가 간다.’는 무엇을 말할까요?",
+   opts:["둘 가운데 한 명만 간다","둘 다 간다","둘 다 안 간다","민수만 간다","철수만 간다"], a:0,
+   exp:"영어로는 <b>either A or B</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수<b>도</b> 철수<b>도</b> 안 왔다.’는 무엇을 말할까요?",
+   opts:["둘 다 오지 않았다","둘 다 왔다","한 명만 왔다","민수만 왔다","철수만 왔다"], a:0,
+   exp:"영어로는 <b>neither A nor B</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수<b>가 아니라</b> 철수가 왔다.’는 무엇을 말할까요?",
+   opts:["온 사람은 철수다","온 사람은 민수다","둘 다 왔다","둘 다 안 왔다","아무도 모른다"], a:0,
+   exp:"앞을 지우고 뒤를 세우는 말입니다. 영어로는 <b>not A but B</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘둘 다’와 ‘뿐만 아니라 ~도’는 어떻게 다를까요?",
+   opts:["앞은 둘이 대등하고, 뒤는 뒤쪽에 무게가 실린다","앞은 과거, 뒤는 현재다","앞은 사람, 뒤는 물건에 쓴다","뜻이 똑같다","앞이 더 센 말이다"], a:0,
+   exp:"‘둘 다’는 순서를 바꿔도 되지만, ‘~뿐만 아니라 ~도’는 바꾸면 뜻이 달라집니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>둘 다</b>를 뜻하는 우리말을 모두 고르세요. (여러 개)",
+   opts:["민수와 철수 둘 다","민수도 철수도 모두","민수뿐만 아니라 철수도","민수나 철수 둘 중 하나","민수가 아니라 철수"], ans:[0,1,2],
+   exp:"앞의 셋은 둘을 다 데려오는 말, 뒤의 둘은 하나만 고르는 말입니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>하나만</b> 가리키는 우리말을 모두 고르세요. (여러 개)",
+   opts:["민수나 철수 둘 중 하나","민수가 아니라 철수","민수 대신 철수","민수와 철수 둘 다","민수뿐만 아니라 철수도"], ans:[0,1,2],
+   exp:"뒤의 둘은 두 사람을 다 데려옵니다."},
+
+  {type:"n", tag:"개념", q:"순서를 바꿔도 뜻이 거의 같은 말은 어느 것일까요?",
+   opts:["민수와 철수 둘 다","민수뿐만 아니라 철수도","민수가 아니라 철수","민수 대신 철수","철수만"], a:0,
+   exp:"‘둘 다’는 A와 B가 <b>대등</b>합니다."},
+
+  {type:"n", tag:"개념", q:"순서를 바꾸면 뜻이 달라지는 말은 어느 것일까요?",
+   opts:["민수뿐만 아니라 철수도","민수와 철수 둘 다","민수와 철수 모두","민수도 철수도 다","민수랑 철수랑"], a:0,
+   exp:"‘~뿐만 아니라 ~도’는 뒤쪽이 더 중요한 쪽이라 자리를 바꾸면 뜻이 달라집니다."},
+
+  {type:"a", tag:"가려내기", q:"‘언니와 동생 둘 다 학교에 간다.’는 어느 짝일까요?",
+   opts:["둘 다","뿐만 아니라 ~도","둘 중 하나","둘 다 아니다","A가 아니라 B"], a:0,
+   exp:"영어로는 both A and B입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘언니뿐만 아니라 동생도 학교에 간다.’는 어느 짝일까요?",
+   opts:["뿐만 아니라 ~도","둘 다","둘 중 하나","둘 다 아니다","A가 아니라 B"], a:0,
+   exp:"영어로는 not only A but also B입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘언니와 동생 둘 다 학교에 간다.’에서 이어진 두 자리는 어디일까요?",
+   opts:["주어[주인] 자리","목적어[~을·~를] 자리","동사[움직임을 나타내는 말] 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
+   exp:"누가 가는지를 말하는 <b>주어 자리</b> 둘을 이었습니다."},
+
+  {type:"a", tag:"가려내기", q:"‘언니도 동생도 학교에 안 간다.’는 어느 짝일까요?",
+   opts:["둘 다 아니다","둘 다","뿐만 아니라 ~도","둘 중 하나","A가 아니라 B"], a:0,
+   exp:"영어로는 neither A nor B입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘언니가 아니라 동생이 학교에 간다.’에서 학교에 가는 사람은?",
+   opts:["동생","언니","둘 다","아무도 없다","알 수 없다"], a:0,
+   exp:"앞을 지우고 뒤를 세웁니다."},
+
+  {type:"a", tag:"가려내기", q:"‘민수뿐만 아니라 철수도 왔다.’를 ‘철수뿐만 아니라 민수도 왔다.’로 바꾸면?",
+   opts:["무게가 실리는 사람이 바뀐다","뜻이 똑같다","둘 다 안 온 것이 된다","묻는 말이 된다","지난 일이 된다"], a:0,
+   exp:"뒤에 오는 쪽이 더 중요한 쪽이기 때문입니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘민수와 철수 둘 다 왔다.’가 되도록 차례를 놓으세요.",
+   parts:["민수와 철수","둘 다","왔다"],
+   exp:"영어로는 Both Minsu and Cheolsu came.가 됩니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘민수뿐만 아니라 철수도 왔다.’가 되도록 차례를 놓으세요.",
+   parts:["민수뿐만 아니라","철수도","왔다"],
+   exp:"영어로는 Not only Minsu but also Cheolsu came.가 됩니다."}
+];
+
+/* ---------- LEVEL 1 더하기 ---------- */
+var X1 = [
+  {type:"n", tag:"개념", q:"등위접속사와 상관접속사는 무엇이 다를까요?",
+   opts:["등위접속사는 접속사 1개, 상관접속사는 접속사 2개로 잇는다","등위접속사는 자리가 하나다","상관접속사는 자리가 셋이다","등위접속사가 더 긴 말이다","다르지 않다"], a:0,
+   exp:"‘민수와 철수’는 잇는 말이 하나, ‘민수와 철수 <b>둘 다</b>’는 앞말과 뒷말 <b>둘</b>이서 잇습니다. 그래서 뜻이 더 또렷해집니다."},
+
+  {type:"n", tag:"개념", q:"‘둘 다’ 뒤에 오는 동사는 몇을 말할까요?",
+   opts:["두 사람이니 여럿","한 사람","아무도 아님","알 수 없음","셋 이상"], a:0,
+   exp:"both A and B는 늘 <b>복수</b>로 받습니다. 3단계에서 영어로 확인합니다."},
+
+  {type:"n", tag:"개념", q:"‘민수뿐만 아니라 철수도 착하다.’에서 착한 사람은 몇 명일까요?",
+   opts:["두 명","한 명","세 명","아무도 없다","알 수 없다"], a:0,
+   exp:"둘 다 착하지만 말하는 사람은 <b>철수</b>를 더 내세운 것입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수나 철수 둘 중 하나가 반장이다.’에서 반장은 몇 명일까요?",
+   opts:["한 명","두 명","세 명","없다","알 수 없다"], a:0,
+   exp:"either A or B는 둘 가운데 <b>하나</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수도 철수도 반장이 아니다.’에서 반장인 사람은?",
+   opts:["둘 다 아니다","민수","철수","둘 다","알 수 없다"], a:0,
+   exp:"neither A nor B는 <b>둘 다 아니다</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘민수도 철수도 안 왔다.’에 <b>부정어[아니라는 뜻을 가진 말]</b>를 한 번 더 넣으면 어떻게 될까요?",
+   opts:["이미 부정어가 들어 있어 두 번 쓰지 않는다","뜻이 더 세진다","묻는 말이 된다","지난 일이 된다","둘 다 왔다는 뜻이 된다"], a:0,
+   exp:"영어에서도 neither nor 안에 이미 부정어가 들어 있어 not을 또 쓰지 않습니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"짝을 이루는 우리말을 모두 고르세요. (여러 개)",
+   opts:["~와 ~ 둘 다","~뿐만 아니라 ~도","~나 ~ 둘 중 하나","~니까","~지만"], ans:[0,1,2],
+   exp:"뒤의 둘은 앞뒤가 짝을 이루지 않습니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있는 말을 모두 고르세요. (여러 개)",
+   opts:["민수도 철수도 아니다","민수가 아니라 철수","민수도 철수도 안 왔다","민수와 철수 둘 다","민수나 철수 둘 중 하나"], ans:[0,1,2],
+   exp:"neither nor와 not A but B에는 부정어가 들어 있습니다."},
+
+  {type:"n", tag:"개념", q:"‘A뿐만 아니라 B도’와 뜻이 같은 우리말은?",
+   opts:["A는 물론이고 B까지","A가 아니라 B","A 대신 B","A나 B 중 하나","A도 B도 아니다"], a:0,
+   exp:"둘 다 데려오면서 B를 내세우는 말입니다."},
+
+  {type:"n", tag:"개념", q:"‘A가 아니라 B’에서 말하는 사람이 지우고 싶은 쪽은?",
+   opts:["A","B","둘 다","아무것도 아니다","알 수 없다"], a:0,
+   exp:"앞을 지우고 뒤를 세웁니다."},
+
+  {type:"n", tag:"개념", q:"접속사 2개가 잇는 <b>두 자리</b>는 어떠해야 할까요?",
+   opts:["서로 같은 자리여야 한다","서로 다른 자리여야 한다","앞이 더 길어야 한다","뒤가 더 길어야 한다","상관없다"], a:0,
+   exp:"주어 자리끼리, 동사 자리끼리, 목적어 자리끼리 묶습니다. 이것을 <b>병렬 구조</b>라고 해요."},
+
+  {type:"n", tag:"개념", q:"접속사 2개가 이어 주는 <b>자리</b>로 알맞지 <b>않은</b> 것은?",
+   opts:["마침표 자리","주어[주인] 자리","동사[움직임을 나타내는 말] 자리","목적어[~을·~를] 자리","전치사구[앞에 놓이는 말 덩어리] 자리"], a:0,
+   exp:"주어·동사·목적어·보어·전치사구처럼 <b>문장 속 자리</b>를 이어 줍니다."},
+
+  {type:"a", tag:"가려내기", q:"‘빵과 우유 둘 다 샀다.’는 어느 짝일까요?",
+   opts:["둘 다","뿐만 아니라 ~도","둘 중 하나","둘 다 아니다","A가 아니라 B"], a:0,
+   exp:"both A and B입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘빵뿐만 아니라 우유도 샀다.’에서 더 내세운 것은?",
+   opts:["우유","빵","둘 다 똑같다","아무것도 아니다","알 수 없다"], a:0,
+   exp:"뒤에 오는 쪽입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘빵도 우유도 사지 않았다.’에서 산 것은?",
+   opts:["아무것도 사지 않았다","빵","우유","둘 다","알 수 없다"], a:0,
+   exp:"neither A nor B는 둘 다 아니라는 뜻입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘빵이 아니라 우유를 샀다.’에서 산 것은?",
+   opts:["우유","빵","둘 다","아무것도 아니다","알 수 없다"], a:0,
+   exp:"앞을 지우고 뒤를 세웁니다."},
+
+  {type:"a", tag:"가려내기", q:"‘빵이나 우유 둘 중 하나를 사라.’는 몇 개를 사라는 말일까요?",
+   opts:["하나","둘","셋","없다","모두"], a:0,
+   exp:"either A or B입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘나는 빵과 우유 둘 다 샀다.’에서 이어진 두 자리는 어디일까요?",
+   opts:["목적어[~을·~를] 자리","주어[주인] 자리","동사[움직임을 나타내는 말] 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
+   exp:"무엇을 샀는지를 말하는 <b>목적어 자리</b> 둘을 이었습니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘민수도 철수도 안 왔다.’가 되도록 차례를 놓으세요.",
+   parts:["민수도","철수도","안 왔다"],
+   exp:"영어로는 Neither Minsu nor Cheolsu came.가 됩니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘민수가 아니라 철수가 왔다.’가 되도록 차례를 놓으세요.",
+   parts:["민수가 아니라","철수가","왔다"],
+   exp:"영어로는 Not Minsu but Cheolsu came.가 됩니다."}
+];
+
+/* ---------- LEVEL 2 : 여섯 짝을 영어로 ---------- */
+var L2 = [
+  {type:"n", tag:"짝 맞추기", q:"both A ___ B",
+   opts:["and","or","nor","but","so"], a:0,
+   exp:"<b>both A and B</b> = A와 B 둘 다"},
+
+  {type:"n", tag:"짝 맞추기", q:"either A ___ B",
+   opts:["or","and","nor","but","so"], a:0,
+   exp:"<b>either A or B</b> = A나 B 둘 중 하나"},
+
+  {type:"n", tag:"짝 맞추기", q:"neither A ___ B",
+   opts:["nor","or","and","but","so"], a:0,
+   exp:"<b>neither A nor B</b> = A도 B도 아니다"},
+
+  {type:"n", tag:"짝 맞추기", q:"not only A ___ also B",
+   opts:["but","and","or","nor","so"], a:0,
+   exp:"<b>not only A but also B</b> = A뿐만 아니라 B도"},
+
+  {type:"n", tag:"짝 맞추기", q:"not A ___ B",
+   opts:["but","and","or","nor","so"], a:0,
+   exp:"<b>not A but B</b> = A가 아니라 B"},
+
+  {type:"n", tag:"짝 맞추기", q:"B ___ well as A",
+   opts:["as","so","too","very","and"], a:0,
+   exp:"<b>B as well as A</b> = A뿐만 아니라 B도"},
+
+  {type:"n", tag:"짝 맞추기", multi:true, q:"짝이 바르게 맞은 것을 모두 고르세요. (여러 개)",
+   opts:["both ~ and","either ~ or","neither ~ nor","both ~ or","either ~ nor"], ans:[0,1,2],
+   exp:"both는 and, either는 or, neither는 nor와 짝입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>both A and B</b>의 뜻은?",
+   opts:["A와 B 둘 다","A나 B 둘 중 하나","A도 B도 아니다","A가 아니라 B","A뿐만 아니라 B도"], a:0,
+   exp:"둘을 모두 데려옵니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>either A or B</b>의 뜻은?",
+   opts:["A나 B 둘 중 하나","A와 B 둘 다","A도 B도 아니다","A가 아니라 B","A뿐만 아니라 B도"], a:0,
+   exp:"둘 가운데 하나입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>neither A nor B</b>의 뜻은?",
+   opts:["A도 B도 아니다","A와 B 둘 다","A나 B 둘 중 하나","A가 아니라 B","A뿐만 아니라 B도"], a:0,
+   exp:"둘 다 아니라는 뜻입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>not only A but also B</b>의 뜻은?",
+   opts:["A뿐만 아니라 B도","A와 B 둘 다","A나 B 둘 중 하나","A도 B도 아니다","A가 아니라 B"], a:0,
+   exp:"뒤의 B에 무게가 실립니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>not A but B</b>의 뜻은?",
+   opts:["A가 아니라 B","A와 B 둘 다","A나 B 둘 중 하나","A도 B도 아니다","A뿐만 아니라 B도"], a:0,
+   exp:"앞을 지우고 뒤를 세웁니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"<b>B as well as A</b>의 뜻은?",
+   opts:["A뿐만 아니라 B도","B뿐만 아니라 A도","A와 B 둘 다 아니다","A나 B 둘 중 하나","A가 아니라 B"], a:0,
+   exp:"<b>앞에 오는 B</b>가 더 중요한 쪽입니다. not only A but also B와 A·B 자리가 뒤바뀝니다."},
+
+  {type:"a", tag:"뜻과 모양", multi:true, q:"뜻이 ‘<b>A뿐만 아니라 B도</b>’인 것을 모두 고르세요. (여러 개)",
+   opts:["not only A but also B","not only A but B","B as well as A","both A and B","either A or B"], ans:[0,1,2],
+   exp:"also는 생략할 수 있습니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"___ Tom and Ann are my friends. (톰과 앤 둘 다)",
+   opts:["Both","Either","Neither","Not only","Not"], a:0,
+   exp:"뒤에 and가 있으니 Both입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"Either Tom ___ Ann has to go. (둘 중 하나)",
+   opts:["or","and","nor","but","so"], a:0,
+   exp:"Either는 or와 짝입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"Neither Tom ___ Ann came. (둘 다 안 왔다)",
+   opts:["nor","or","and","but","so"], a:0,
+   exp:"Neither는 nor와 짝입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 바른 문장은?",
+   opts:["Both Tom and Ann are kind.","Both Tom or Ann are kind.","Both Tom nor Ann are kind.","Both Tom but Ann are kind.","Both Tom as Ann are kind."], a:0,
+   exp:"both의 짝은 and입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘톰과 앤 둘 다 내 친구다.’가 되도록 차례를 놓으세요.",
+   parts:["Both","Tom and Ann","are","my friends."],
+   exp:"Both A and B는 둘을 다 데려옵니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘톰도 앤도 오지 않았다.’가 되도록 차례를 놓으세요.",
+   parts:["Neither","Tom","nor Ann","came."],
+   exp:"neither nor 안에 이미 부정어가 들어 있어 not을 또 쓰지 않습니다."}
+];
+
+/* ---------- LEVEL 2 더하기 ---------- */
+var X2 = [
+  {type:"n", tag:"짝 맞추기", q:"‘A뿐만 아니라 B도’를 쓸 때 also를 빼면 어떻게 될까요?",
+   opts:["빼도 된다","쓸 수 없는 문장이 된다","뜻이 반대가 된다","묻는 말이 된다","지난 일이 된다"], a:0,
+   exp:"not only A but B로도 씁니다."},
+
+  {type:"n", tag:"짝 맞추기", q:"not only의 짝으로 올 수 <b>없는</b> 것은?",
+   opts:["and also","but also","but","but ~ as well","but also ~ too"], a:0,
+   exp:"not only의 짝은 <b>but</b>입니다."},
+
+  {type:"n", tag:"짝 맞추기", q:"as well as에서 <b>더 중요한 쪽</b>은 어디일까요?",
+   opts:["as well as 앞","as well as 뒤","둘 다 똑같다","문장 끝","문장 맨 앞"], a:0,
+   exp:"B as well as A에서 앞에 있는 <b>B</b>가 중요한 쪽입니다."},
+
+  {type:"n", tag:"짝 맞추기", q:"both의 짝은 무엇일까요?",
+   opts:["and","or","nor","but","as"], a:0,
+   exp:"both A and B"},
+
+  {type:"n", tag:"짝 맞추기", q:"neither에 어울리는 짝은 무엇일까요?",
+   opts:["nor","or","and","but","as"], a:0,
+   exp:"neither A nor B"},
+
+  {type:"n", tag:"짝 맞추기", multi:true, q:"짝이 <b>잘못</b> 맞은 것을 모두 고르세요. (여러 개)",
+   opts:["both ~ or","either ~ nor","neither ~ or","both ~ and","either ~ or"], ans:[0,1,2],
+   exp:"both는 and, either는 or, neither는 nor입니다."},
+
+  {type:"n", tag:"짝 맞추기", q:"‘A가 아니라 B’의 짝은 무엇일까요?",
+   opts:["not A but B","not A and B","not A or B","not A nor B","not A as B"], a:0,
+   exp:"not A but B"},
+
+  {type:"a", tag:"뜻과 모양", q:"‘He as well as I is kind.’의 뜻은?",
+   opts:["나뿐만 아니라 그도 착하다","그뿐만 아니라 나도 착하다","그도 나도 안 착하다","그나 나 둘 중 하나가 착하다","그가 아니라 내가 착하다"], a:0,
+   exp:"앞의 He가 중요한 쪽입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"‘Not only I but also he is kind.’의 뜻은?",
+   opts:["나뿐만 아니라 그도 착하다","그뿐만 아니라 나도 착하다","나도 그도 안 착하다","나나 그 둘 중 하나가 착하다","내가 아니라 그가 착하다"], a:0,
+   exp:"뒤의 he가 중요한 쪽입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"‘Neither he nor I am tall.’의 뜻은?",
+   opts:["그도 나도 키가 크지 않다","그와 나 둘 다 키가 크다","그나 나 둘 중 하나가 크다","그가 아니라 내가 크다","그뿐만 아니라 나도 크다"], a:0,
+   exp:"둘 다 아니라는 뜻입니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"‘Not he but I am wrong.’의 뜻은?",
+   opts:["그가 아니라 내가 틀렸다","그뿐만 아니라 나도 틀렸다","그와 나 둘 다 틀렸다","그도 나도 안 틀렸다","그나 나 둘 중 하나가 틀렸다"], a:0,
+   exp:"앞을 지우고 뒤를 세웁니다."},
+
+  {type:"a", tag:"뜻과 모양", q:"‘Both my father and my mother like music.’의 뜻은?",
+   opts:["아버지와 어머니 두 분 다 음악을 좋아하신다","아버지만 좋아하신다","어머니만 좋아하신다","두 분 다 안 좋아하신다","두 분 중 한 분만 좋아하신다"], a:0,
+   exp:"both A and B는 둘 다입니다."},
+
+  {type:"a", tag:"뜻과 모양", multi:true, q:"뜻이 ‘<b>둘 다 아니다</b>’인 것을 모두 고르세요. (여러 개)",
+   opts:["neither A nor B","not either A or B","A도 B도 아니다","both A and B","either A or B"], ans:[0,1,2],
+   exp:"neither A nor B = not either A or B"},
+
+  {type:"a", tag:"뜻과 모양", q:"다음 중 뜻이 <b>다른</b> 하나는?",
+   opts:["both you and he","not only you but also he","he as well as you","not only you but he","you와 he 둘 다 데려오는 말"], a:0,
+   exp:"both는 둘이 대등하고, 나머지는 한쪽에 무게가 실립니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"Not only you ___ also he is wrong.",
+   opts:["but","and","or","nor","as"], a:0,
+   exp:"not only의 짝은 but입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"He ___ well as you is my friend.",
+   opts:["as","so","too","very","and"], a:0,
+   exp:"B as well as A"},
+
+  {type:"v", tag:"문장에 넣기", q:"___ you nor he is wrong. (둘 다 아니다)",
+   opts:["Neither","Either","Both","Not only","Not"], a:0,
+   exp:"nor가 있으니 Neither입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["Either you nor he has to go.","Either you or he has to go.","Neither you nor he is wrong.","Both you and he are wrong.","Not you but he is wrong."], a:0,
+   exp:"either의 짝은 or입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘너뿐만 아니라 그도 틀렸다.’가 되도록 차례를 놓으세요.",
+   parts:["Not only","you","but also he","is wrong."],
+   exp:"not only A but also B 차례입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘너나 그 둘 중 하나가 가야 한다.’가 되도록 차례를 놓으세요.",
+   parts:["Either","you","or he","has to go."],
+   exp:"either A or B 차례입니다."}
+];
+
+/* ---------- LEVEL 3 : 중3 학교 시험형 ---------- */
+var L3 = [
+  {type:"n", tag:"동사 수 맞추기", q:"Both Tom and Ann ___ my friends.",
+   opts:["are","is","was","has","am"], a:0,
+   exp:"both A and B는 늘 <b>복수</b>로 받습니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Not only you but also he ___ wrong.",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"동사에 가까운 <b>he</b>에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"He as well as you ___ wrong.",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"as well as 앞의 <b>He</b>에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Either you or he ___ to go.",
+   opts:["has","have","is","are","had"], a:0,
+   exp:"가까운 <b>he</b>에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Neither you nor he ___ wrong.",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"가까운 <b>he</b>에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Not you but he ___ wrong.",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"가까운 <b>he</b>에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"상관접속사의 동사 수 맞추기를 한 줄로 정리하면?",
+   opts:["both A and B만 복수, 나머지는 B에 맞춘다","모두 복수로 받는다","모두 단수로 받는다","A에 맞춘다","주어가 길면 복수다"], a:0,
+   exp:"다섯은 <b>동사에 가까운 쪽</b>에 맞춥니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Not only you but also he is wrong.’과 뜻이 같은 문장은?",
+   opts:["He as well as you is wrong.","You as well as he is wrong.","Both you and he are wrong.","Neither you nor he is wrong.","Not you but he is wrong."], a:0,
+   exp:"A·B 자리가 뒤바뀌는 것이 핵심입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He as well as you is kind.’와 뜻이 같은 문장은?",
+   opts:["Not only you but also he is kind.","Not only he but also you are kind.","Both he and you are kind.","Neither he nor you are kind.","Not he but you are kind."], a:0,
+   exp:"as well as 앞의 말이 but also 뒤로 갑니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Neither you nor he is wrong.’과 뜻이 같은 문장은?",
+   opts:["Not either you or he is wrong.","Either you or he is wrong.","Both you and he are wrong.","Not only you but also he is wrong.","You as well as he is wrong."], a:0,
+   exp:"neither nor = not either or"},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Not only she but also I am late.’을 as well as로 바꾼 것은?",
+   opts:["I as well as she am late.","She as well as I is late.","I as well as she is late.","She as well as I am late.","I and she as well are late."], a:0,
+   exp:"but also 뒤의 I가 앞으로 가고, 동사도 I에 맞춥니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Both Tom and Ann are kind.’를 두 문장으로 풀면?",
+   opts:["Tom is kind. Ann is kind.","Tom is kind. Ann is not kind.","Tom is not kind. Ann is kind.","Neither is kind.","Only Ann is kind."], a:0,
+   exp:"둘 다 그렇다는 뜻입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Neither Tom nor Ann came.’을 풀어 쓰면?",
+   opts:["Tom didn’t come. Ann didn’t come.","Tom came. Ann didn’t come.","Tom didn’t come. Ann came.","Both came.","One of them came."], a:0,
+   exp:"둘 다 오지 않았습니다."},
+
+  {type:"a", tag:"바꿔 쓰기", multi:true, q:"‘너뿐만 아니라 그도 바쁘다.’를 바르게 쓴 것을 모두 고르세요. (여러 개)",
+   opts:["Not only you but also he is busy.","Not only you but he is busy.","He as well as you is busy.","You as well as he is busy.","Both you and he is busy."], ans:[0,1,2],
+   exp:"네 번째는 무게가 바뀌고, 다섯 번째는 동사가 틀렸습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Both Tom and Ann is my friends.’에서 고쳐야 할 낱말은?",
+   opts:["is → are","Both → Either","and → or","my → mine","friends → friend"], a:0,
+   exp:"both A and B는 복수로 받습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Neither you nor he are wrong.’에서 고쳐야 할 낱말은?",
+   opts:["are → is","Neither → Either","nor → or","he → him","you → your"], a:0,
+   exp:"가까운 he에 맞춰 is로 씁니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Either you or he have to go.’에서 고쳐야 할 낱말은?",
+   opts:["have → has","Either → Neither","or → nor","he → him","go → goes"], a:0,
+   exp:"가까운 he에 맞춥니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 바른 문장은?",
+   opts:["He as well as you is my teacher.","He as well as you are my teacher.","You as well as he are my teacher.","He as well as you am my teacher.","He as well as you be my teacher."], a:0,
+   exp:"as well as 앞의 He에 맞춥니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘너도 그도 틀리지 않았다.’가 되도록 차례를 놓으세요.",
+   parts:["Neither","you","nor he","is wrong."],
+   exp:"가까운 he에 맞춰 is를 씁니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘톰과 앤 둘 다 내 친구다.’가 되도록 차례를 놓으세요.",
+   parts:["Both Tom","and Ann","are","my friends."],
+   exp:"both A and B는 복수 are로 받습니다."}
+];
+
+/* ---------- LEVEL 3 더하기 ---------- */
+var X3 = [
+  {type:"n", tag:"동사 수 맞추기", q:"Both my father and my mother ___ music.",
+   opts:["like","likes","is liking","has liked","was liking"], a:0,
+   exp:"both A and B는 복수로 받습니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Not only my friends but also my brother ___ soccer.",
+   opts:["plays","play","are playing","have played","were playing"], a:0,
+   exp:"가까운 my brother에 맞춰 plays입니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"My brother as well as my friends ___ soccer.",
+   opts:["plays","play","are playing","have played","were playing"], a:0,
+   exp:"as well as 앞의 My brother에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Either my sister or my parents ___ at home.",
+   opts:["are","is","am","was","be"], a:0,
+   exp:"가까운 my parents에 맞춰 are입니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Neither the students nor the teacher ___ here.",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"가까운 the teacher에 맞춰 is입니다."},
+
+  {type:"n", tag:"동사 수 맞추기", q:"Not my parents but my sister ___ the dishes.",
+   opts:["washes","wash","are washing","have washed","were washing"], a:0,
+   exp:"가까운 my sister에 맞춥니다."},
+
+  {type:"n", tag:"동사 수 맞추기", multi:true, q:"동사를 <b>B에 맞추는</b> 것을 모두 고르세요. (여러 개)",
+   opts:["either A or B","neither A nor B","not only A but also B","both A and B","A and B"], ans:[0,1,2],
+   exp:"both A and B만 늘 복수입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Not only Tom but also Ann likes music.’을 as well as로 바꾼 것은?",
+   opts:["Ann as well as Tom likes music.","Tom as well as Ann likes music.","Ann as well as Tom like music.","Tom as well as Ann like music.","Ann and Tom as well likes music."], a:0,
+   exp:"but also 뒤의 Ann이 앞으로 갑니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘You as well as I am tired.’를 not only로 바꾼 것은?",
+   opts:["Not only I but also you are tired.","Not only you but also I am tired.","Not only I but also you am tired.","Not only you but also I are tired.","Not only I and you are tired."], a:0,
+   exp:"as well as 앞의 You가 but also 뒤로 가고 동사도 you에 맞춥니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Not either Tom or Ann came.’과 뜻이 같은 문장은?",
+   opts:["Neither Tom nor Ann came.","Either Tom or Ann came.","Both Tom and Ann came.","Not Tom but Ann came.","Tom as well as Ann came."], a:0,
+   exp:"not either or = neither nor"},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Tom is kind. Ann is kind.’를 한 문장으로 묶으면?",
+   opts:["Both Tom and Ann are kind.","Either Tom or Ann is kind.","Neither Tom nor Ann is kind.","Not Tom but Ann is kind.","Tom as well as Ann is kind."], a:0,
+   exp:"둘 다이므로 both A and B입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘Tom didn’t come. Ann didn’t come.’을 한 문장으로 묶으면?",
+   opts:["Neither Tom nor Ann came.","Both Tom and Ann came.","Either Tom or Ann came.","Not Tom but Ann came.","Tom as well as Ann came."], a:0,
+   exp:"둘 다 아니므로 neither A nor B입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘운동장이 아니라 교실에서 만나자.’에 알맞은 짝은?",
+   opts:["not A but B","both A and B","either A or B","neither A nor B","A as well as B"], a:0,
+   exp:"앞을 지우고 뒤를 세우는 자리입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", multi:true, q:"‘톰도 앤도 오지 않았다.’를 바르게 쓴 것을 모두 고르세요. (여러 개)",
+   opts:["Neither Tom nor Ann came.","Not either Tom or Ann came.","Tom didn’t come, and Ann didn’t, either.","Neither Tom nor Ann didn’t come.","Either Tom nor Ann came."], ans:[0,1,2],
+   exp:"neither nor 안에 이미 부정어가 들어 있어 not을 또 쓰지 않습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Not only you but also I is late.’에서 고쳐야 할 낱말은?",
+   opts:["is → am","but → and","also → too","only → just","I → me"], a:0,
+   exp:"가까운 I에 맞춰 am입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Neither Tom nor Ann didn’t come.’에서 빼야 할 말은?",
+   opts:["didn’t","Neither","nor","Ann","come"], a:0,
+   exp:"neither nor 안에 이미 부정어가 들어 있습니다. (Neither Tom nor Ann came.)"},
+
+  {type:"v", tag:"고치기와 배열", q:"‘Both Tom and Ann likes music.’에서 고쳐야 할 낱말은?",
+   opts:["likes → like","Both → Either","and → or","music → musics","Ann → Ann’s"], a:0,
+   exp:"both A and B는 복수로 받습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["Either Tom or Ann are my friend.","Either Tom or Ann is my friend.","Both Tom and Ann are my friends.","Neither Tom nor Ann is my friend.","Tom as well as Ann is my friend."], a:0,
+   exp:"가까운 Ann에 맞춰 is여야 합니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘내 친구들뿐만 아니라 형도 축구를 한다.’가 되도록 차례를 놓으세요.",
+   parts:["Not only my friends","but also","my brother","plays soccer."],
+   exp:"가까운 my brother에 맞춰 plays입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘언니나 부모님 중 한쪽이 집에 계신다.’가 되도록 차례를 놓으세요.",
+   parts:["Either my sister","or my parents","are","at home."],
+   exp:"가까운 my parents에 맞춰 are입니다."}
+];
+
+/* ---------- LEVEL 4 : 전 학년 아우르기 ---------- */
+var L4 = [
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>between A and B</b>는 무엇일까요?",
+   opts:["전치사 짝 — A와 B 사이에","상관접속사 — A와 B 둘 다","상관접속사 — A나 B","부사 짝","동사 짝"], a:0,
+   exp:"짝처럼 보이지만 <b>접속사가 아니라 전치사</b>입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"<b>from A to B</b>는 무엇일까요?",
+   opts:["전치사 짝 — A부터 B까지","상관접속사 — A와 B 둘 다","상관접속사 — A도 B도 아니다","감탄사 짝","조동사 짝"], a:0,
+   exp:"이것도 전치사 짝입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘Neither do I.’는 어떤 뜻일까요?",
+   opts:["나도 아니다","나도 그렇다","나는 그렇다","나는 아니다고 묻는 말","나만 그렇다"], a:0,
+   exp:"앞의 부정에 맞장구치는 말입니다. 긍정일 때는 So do I.입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘I don’t like it.’에 맞장구치는 말로 알맞은 것은?",
+   opts:["Neither do I.","So do I.","Either do I.","Both do I.","Not do I."], a:0,
+   exp:"부정에는 Neither, 긍정에는 So로 받습니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"either가 ‘<b>~도 또한 아니다</b>’로 쓰이는 자리는?",
+   opts:["부정문 끝에 쓸 때 — I don’t, either.","문장 맨 앞에 올 때","or와 함께 쓸 때","and와 함께 쓸 때","명사 앞에 올 때"], a:0,
+   exp:"부정문 끝의 either는 ‘~도 또한’입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"neither nor에 not을 또 쓰면 어떻게 될까요?",
+   opts:["이미 부정어가 들어 있으므로 쓰지 않는다","뜻이 더 세진다","묻는 말이 된다","긍정이 된다","지난 일이 된다"], a:0,
+   exp:"Neither Tom nor Ann came.(○) · didn’t come(✕)"},
+
+  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"<b>상관접속사가 아닌</b> 것을 모두 고르세요. (여러 개)",
+   opts:["between A and B","from A to B","so ~ that","both A and B","neither A nor B"], ans:[0,1,2],
+   exp:"앞의 셋은 전치사 짝이거나 다른 구문입니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"상관접속사로 묶는 A와 B는 어떠해야 할까요?",
+   opts:["같은 모양이어야 한다","서로 달라야 한다","A가 더 길어야 한다","B가 더 길어야 한다","상관없다"], a:0,
+   exp:"이것을 <b>병렬 구조</b>라고 합니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘He likes not only singing but also to dance.’에서 고쳐야 할 말은?",
+   opts:["to dance → dancing","singing → to sing","not only → both","but also → and","likes → like"], a:0,
+   exp:"앞이 -ing이면 뒤도 -ing로 모양을 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘She is both kind and a smart girl.’에서 어색한 까닭은?",
+   opts:["앞은 형용사, 뒤는 명사라 모양이 다르기 때문","both가 틀렸기 때문","and가 틀렸기 때문","is가 틀렸기 때문","girl이 틀렸기 때문"], a:0,
+   exp:"both kind and smart처럼 <b>같은 품사</b>로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘I want either to read or playing games.’을 바르게 고친 것은?",
+   opts:["either to read or to play","either reading or playing","both to read and playing","either to read or play games only","either read or to play"], a:0,
+   exp:"to부정사면 양쪽 다 to부정사로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘Not only he but also his brothers ___ here.’ 빈칸에 알맞은 것은?",
+   opts:["are","is","am","was","be"], a:0,
+   exp:"가까운 his brothers에 맞춰 are입니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘Both reading and ___ are fun.’ 빈칸에 알맞은 것은?",
+   opts:["writing","to write","write","writes","wrote"], a:0,
+   exp:"앞이 reading이므로 뒤도 -ing로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", multi:true, q:"모양이 <b>바르게</b> 맞은 것을 모두 고르세요. (여러 개)",
+   opts:["both fast and strong","either by bus or by subway","not only singing but also dancing","both kind and a girl","either to read or playing"], ans:[0,1,2],
+   exp:"형용사는 형용사끼리, 전치사구는 전치사구끼리 맞춥니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["Neither he nor I am ready.","Neither he nor I is ready.","Neither he nor I are ready.","Neither he nor I be ready.","Neither he nor I was ready now."], a:0,
+   exp:"가까운 I에 맞춰 am입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘Both you and I is a student.’에서 고칠 곳 두 군데 가운데 <b>동사</b>는?",
+   opts:["is → are","Both → Either","and → or","you → your","I → me"], a:0,
+   exp:"both A and B는 복수 are로 받습니다. (students로도 고쳐야 합니다.)"},
+
+  {type:"v", tag:"종합과 고난도", q:"‘He can speak not only English but also he speaks Chinese.’을 바르게 고친 것은?",
+   opts:["not only English but also Chinese","not only English but he speaks Chinese","not only speaks English but Chinese","both English and he speaks Chinese","either English or he speaks Chinese"], a:0,
+   exp:"A와 B를 <b>같은 모양</b>(낱말과 낱말)으로 맞춥니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["Neither Tom nor Ann don’t like it.","Neither Tom nor Ann likes it.","Both Tom and Ann like it.","Either Tom or Ann likes it.","Not Tom but Ann likes it."], a:0,
+   exp:"neither nor 안에 이미 부정어가 들어 있어 don’t를 또 쓰지 않습니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그도 나도 준비가 안 되었다.’가 되도록 차례를 놓으세요.",
+   parts:["Neither he","nor I","am","ready."],
+   exp:"가까운 I에 맞춰 am입니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그는 노래뿐만 아니라 춤도 좋아한다.’가 되도록 차례를 놓으세요.",
+   parts:["He likes","not only singing","but also","dancing."],
+   exp:"-ing와 -ing로 모양을 맞춥니다."}
+];
+
+/* ---------- LEVEL 4 더하기 ---------- */
+var X4 = [
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘Choose between red and blue.’에서 between and는 무엇일까요?",
+   opts:["전치사 짝","상관접속사","부사 짝","동사 짝","감탄사 짝"], a:0,
+   exp:"‘A와 B 사이에서’라는 전치사 짝입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘We study from nine to five.’에서 from to는 무엇일까요?",
+   opts:["전치사 짝 — ~부터 ~까지","상관접속사 — 둘 다","상관접속사 — 둘 중 하나","조동사 짝","의문사 짝"], a:0,
+   exp:"시간이나 자리의 처음과 끝을 말하는 전치사 짝입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘I am tired.’에 맞장구치는 말로 알맞은 것은?",
+   opts:["So am I.","Neither am I.","Either am I.","Both am I.","Not am I."], a:0,
+   exp:"긍정에는 So, 부정에는 Neither로 받습니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘I’m not tired.’에 맞장구치는 말로 알맞은 것은?",
+   opts:["Neither am I.","So am I.","Either am I.","Both am I.","Not am I."], a:0,
+   exp:"부정에는 Neither로 받습니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘I don’t like it, ___.’ 빈칸에 알맞은 것은?",
+   opts:["either","too","also","neither","both"], a:0,
+   exp:"부정문 끝에서는 too가 아니라 <b>either</b>입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", q:"‘I like it, ___.’ 빈칸에 알맞은 것은?",
+   opts:["too","either","neither","both","nor"], a:0,
+   exp:"긍정문 끝에는 too입니다."},
+
+  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"<b>부정어[아니라는 뜻을 가진 말]</b>를 품고 있는 것을 모두 고르세요. (여러 개)",
+   opts:["neither A nor B","not A but B","Neither do I.","both A and B","either A or B"], ans:[0,1,2],
+   exp:"neither와 not이 부정어입니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘She is not only pretty but also kindness.’에서 고쳐야 할 말은?",
+   opts:["kindness → kind","pretty → prettiness","not only → both","but also → and","is → are"], a:0,
+   exp:"앞이 형용사이므로 뒤도 형용사로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘We can go either by bus or ___.’ 빈칸에 알맞은 것은?",
+   opts:["by subway","subway","to subway","subway is","taking subway"], a:0,
+   exp:"앞이 by bus이므로 뒤도 by subway로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘He is both a teacher and ___.’ 빈칸에 알맞은 것은?",
+   opts:["a writer","writes","writing","to write","wrote"], a:0,
+   exp:"앞이 명사이므로 뒤도 명사로 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘Not only the students but also the teacher ___ tired.’ 빈칸에 알맞은 것은?",
+   opts:["is","are","am","were","be"], a:0,
+   exp:"가까운 the teacher에 맞춰 is입니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"‘Neither the teacher nor the students ___ tired.’ 빈칸에 알맞은 것은?",
+   opts:["are","is","am","was","be"], a:0,
+   exp:"가까운 the students에 맞춰 are입니다."},
+
+  {type:"a", tag:"같은 모양으로", q:"같은 짝인데 순서만 바꾸면 동사가 달라지는 까닭은?",
+   opts:["동사에 가까운 쪽에 맞추기 때문","주어가 바뀌기 때문","뜻이 바뀌기 때문","접속사가 바뀌기 때문","시제가 바뀌기 때문"], a:0,
+   exp:"both A and B를 뺀 다섯은 모두 가까운 쪽에 맞춥니다."},
+
+  {type:"a", tag:"같은 모양으로", multi:true, q:"모양이 <b>맞지 않은</b> 것을 모두 고르세요. (여러 개)",
+   opts:["not only pretty but also kindness","both a teacher and writes","either by bus or subway only","both fast and strong","not only singing but also dancing"], ans:[0,1,2],
+   exp:"형용사와 명사, 명사와 동사처럼 모양이 섞이면 안 됩니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["Neither the teacher nor the students were late.","Neither the teacher nor the students was late.","Neither the teacher nor the students weren’t late.","Neither the teacher or the students were late.","Either the teacher nor the students were late."], a:0,
+   exp:"가까운 the students에 맞춰 were입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘Not only she but also I likes music.’에서 고쳐야 할 낱말은?",
+   opts:["likes → like","she → her","I → me","but → and","only → just"], a:0,
+   exp:"가까운 I에 맞춰 like입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘He as well as his friends are kind.’에서 고쳐야 할 낱말은?",
+   opts:["are → is","as well as → and","He → Him","friends → friend","kind → kindly"], a:0,
+   exp:"as well as 앞의 He에 맞춰 is입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["I don’t like it, too.","I don’t like it, either.","Neither do I.","So do I.","I like it, too."], a:0,
+   exp:"부정문 끝에는 either를 씁니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘선생님도 학생들도 늦지 않았다.’가 되도록 차례를 놓으세요.",
+   parts:["Neither the teacher","nor the students","were","late."],
+   exp:"가까운 the students에 맞춰 were입니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그녀는 예쁠 뿐만 아니라 착하다.’가 되도록 차례를 놓으세요.",
+   parts:["She is","not only pretty","but also","kind."],
+   exp:"형용사와 형용사로 모양을 맞춥니다."}
+];
+
+function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.concat(a.filter(function(q){return q.type===t;}), b.filter(function(q){return q.type===t;})); },[]); }
+L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
+
+var LEVELS = {
+  1:{name:"Level 1 · 짝을 이루는 말", desc:"한글로만 · 개념 24 · 가려내기 16 · 그냥 잇기와 둘 다 · ~뿐만 아니라 ~도 · 둘 중 하나 · 둘 다 아니다 · A가 아니라 B · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  2:{name:"Level 2 · 여섯 짝을 영어로", desc:"쉬운 영어 · both~and · not only~but also · B as well as A · either~or · neither~nor · not~but · 짝 맞추기와 뜻 · 초등도 가능", qs:L2, typeLabels:{n:"짝 맞추기",a:"뜻과 모양",v:"문장에 넣기"}},
+  3:{name:"Level 3 · 중3 학교 시험형", desc:"동사 수 맞추기 — both A and B만 복수, 나머지는 B에 맞춤 · not only ↔ as well as 바꿔 쓰기 · neither nor ↔ not either or · 고치기와 배열", qs:L3, typeLabels:{n:"동사 수 맞추기",a:"바꿔 쓰기",v:"고치기와 배열"}},
+  4:{name:"Level 4 · 전 학년 아우르기", desc:"A와 B는 같은 모양으로(병렬 구조) · neither nor에 not을 또 쓰지 않기 · between A and B와 from A to B는 전치사 짝 · So do I.와 Neither do I. · 부정문 끝의 either · 종합", qs:L4, typeLabels:{n:"비슷한 말과 가리기",a:"같은 모양으로",v:"종합과 고난도"}}
+};
+
+/* ===================== 개념 화면 그림 ===================== */
+
+function figPairs(){
+  return '<svg class="fig" viewBox="0 0 520 170" role="img" aria-label="상관접속사 여섯 짝을 모아 보여 주는 그림">'+
+    [["both A and B","A와 B 둘 다",26],["not only A but also B","A뿐만 아니라 B도",52],["B as well as A","A뿐만 아니라 B도",78],
+     ["either A or B","A나 B 둘 중 하나",104],["neither A nor B","A도 B도 아니다",130],["not A but B","A가 아니라 B",156]].map(function(x){
+      return '<text x="18" y="'+x[2]+'" font-size="16" font-weight="700" fill="var(--rn)">'+x[0]+'</text>'+
+             '<text x="300" y="'+x[2]+'" font-size="15" fill="var(--ink)">'+x[1]+'</text>';
+    }).join('')+
+  '</svg>';
+}
+
+function figAgree(){
+  return '<svg class="fig" viewBox="0 0 520 112" role="img" aria-label="both A and B만 복수이고 나머지는 B에 맞춘다는 것을 보여 주는 그림">'+
+    '<rect x="8" y="10" width="238" height="92" rx="12" fill="none" stroke="var(--nn)" stroke-width="2.5"/>'+
+    '<rect x="274" y="10" width="238" height="92" rx="12" fill="none" stroke="var(--rn)" stroke-width="2.5"/>'+
+    '<text x="127" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="var(--nn)">늘 복수</text>'+
+    '<text x="393" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="var(--rn)">B에 맞춤</text>'+
+    '<text x="127" y="64" text-anchor="middle" font-size="17" font-weight="700" fill="var(--ink)">both A and B</text>'+
+    '<text x="393" y="62" text-anchor="middle" font-size="14" fill="var(--ink)">not only ~ but also · as well as</text>'+
+    '<text x="393" y="82" text-anchor="middle" font-size="14" fill="var(--ink)">either ~ or · neither ~ nor · not ~ but</text>'+
+    '<text x="127" y="88" text-anchor="middle" font-size="14" fill="var(--ink)">are · were · like</text>'+
+  '</svg>';
+}
+
+/* ===================== 개념 읽기 ===================== */
+
+function learn1(){
+  return ''+
+  '<h2>LEVEL 1 · 짝을 이루는 말</h2>'+
+  '<p class="lead">접속사 가운데에는 <b>둘이 한 쌍으로</b> 다니는 것이 있습니다. ‘둘 다 ~와 ~’, ‘~뿐만 아니라 ~도’처럼 앞말이 나오면 뒷말이 꼭 따라와요. 이것을 <b>상관접속사[짝을 이루어 쓰는 접속사]</b>라고 합니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 먼저 우리말로 가려 봅시다</span>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수와 철수가 왔다.<span class="k">그냥 나란히 잇기</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수와 철수 <b>둘 다</b> 왔다.<span class="k">둘 다임을 콕 집기</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수<b>뿐만 아니라</b> 철수<b>도</b> 왔다.<span class="k">철수에 무게가 실림</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수<b>나</b> 철수 <b>둘 중 하나</b>가 간다.<span class="k">하나만 고르기</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수<b>도</b> 철수<b>도</b> 안 왔다.<span class="k">둘 다 아니다</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수<b>가 아니라</b> 철수가 왔다.<span class="k">앞을 지우고 뒤를 세우기</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② ‘둘 다’와 ‘~뿐만 아니라 ~도’는 다릅니다</span>'+
+    '<div class="swap"><span>민수와 철수 둘 다 왔다</span><span class="ar">≠</span><span class="good">민수뿐만 아니라 철수도 왔다</span></div>'+
+    '<p>앞은 A와 B가 <b>대등</b>해서 순서를 바꿔도 뜻이 거의 같습니다. 뒤는 <b>뒤에 오는 쪽</b>이 더 중요한 쪽이라, 자리를 바꾸면 말하는 사람의 뜻이 달라져요.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 영어 짝을 눈에 익혀 둡시다</span>'+
+    figPairs()+
+    '<p>여섯 짝입니다. 뜻과 쓰는 법은 2단계에서 하나씩 해 봅니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">미리 알아 두면 좋은 것</span>‘민수도 철수도 안 왔다’에는 이미 <b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있습니다. 그래서 부정어를 한 번 더 넣지 않아요. 영어 <b>neither nor</b>도 마찬가지입니다.</div>'+
+  '<div class="tip"><span class="h">이 단계에서 할 일</span>우리말 문장을 보고 <b>여섯 짝 가운데 어느 것인지</b> 가려냅니다. 영어 낱말은 눈에 익히기만 하면 됩니다.</div>';
+}
+
+function learn2(){
+  return ''+
+  '<h2>LEVEL 2 · 여섯 짝을 영어로</h2>'+
+  '<p class="lead">짝은 외워야 합니다. 앞말이 정해지면 뒷말도 하나로 정해져요. <b>both는 and</b>, <b>either는 or</b>, <b>neither는 nor</b>, <b>not only는 but</b>입니다.</p>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-n"></i>① 여섯 짝</span>'+
+    '<div class="trio" style="grid-template-columns:repeat(3,1fr)">'+
+      '<div class="role r-n"><span class="t">both A and B</span><span class="m">A와 B 둘 다</span><span class="e">Both Tom and Ann</span></div>'+
+      '<div class="role r-a"><span class="t">either A or B</span><span class="m">A나 B 둘 중 하나</span><span class="e">Either Tom or Ann</span></div>'+
+      '<div class="role r-v"><span class="t">neither A nor B</span><span class="m">A도 B도 아니다</span><span class="e">Neither Tom nor Ann</span></div>'+
+    '</div>'+
+    '<div class="trio" style="grid-template-columns:repeat(3,1fr)">'+
+      '<div class="role r-n"><span class="t">not only A but also B</span><span class="m">A뿐만 아니라 B도</span><span class="e">not only you but also he</span></div>'+
+      '<div class="role r-a"><span class="t">B as well as A</span><span class="m">A뿐만 아니라 B도</span><span class="e">he as well as you</span></div>'+
+      '<div class="role r-v"><span class="t">not A but B</span><span class="m">A가 아니라 B</span><span class="e">not you but he</span></div>'+
+    '</div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 가장 헷갈리는 두 가지 — 자리가 뒤바뀝니다</span>'+
+    '<div class="swap"><span>not only <b>you</b> but also <b>he</b></span><span class="ar">=</span><span class="good"><b>he</b> as well as <b>you</b></span></div>'+
+    '<p>뜻은 같은데 A와 B의 <b>자리가 서로 바뀝니다.</b> as well as는 <b>앞에 오는 쪽</b>이 중요한 쪽이에요.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 알아 두면 편한 것</span>'+
+    '<div class="swap"><span>not only A but also B</span><span class="ar">=</span><span class="good">not only A but B</span></div>'+
+    '<p><b>also는 빼도 됩니다.</b> 그리고 neither nor 안에는 이미 <b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있어 not을 또 쓰지 않습니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">짝 외우기</span>both—and · either—or · neither—nor · not only—but also · not—but. 앞말만 보면 뒷말이 바로 나오도록 익혀 둡니다.</div>';
+}
+
+function learn3(){
+  return ''+
+  '<h2>LEVEL 3 · 중3 학교 시험형</h2>'+
+  '<p class="lead">시험이 묻는 것은 거의 둘입니다. <b>동사를 무엇에 맞추는가</b>, 그리고 <b>다른 짝으로 바꿔 쓰기</b>.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 동사 수 맞추기 — 한 줄 규칙</span>'+
+    figAgree()+
+    '<div class="ex">Both Tom and Ann <u class="hl n">are</u> my friends.<span class="k">둘 다이므로 늘 복수</span></div>'+
+    '<div class="ex">Not only you but also he <u class="hl a">is</u> wrong.<span class="k">가까운 he에 맞춤</span></div>'+
+    '<div class="ex">He as well as you <u class="hl a">is</u> wrong.<span class="k">앞의 He에 맞춤</span></div>'+
+    '<div class="ex">Either you or he <u class="hl a">has</u> to go.<span class="k">가까운 he에 맞춤</span></div>'+
+    '<div class="ex">Neither you nor he <u class="hl a">is</u> wrong.<span class="k">가까운 he에 맞춤</span></div>'+
+    '<div class="ex">Not you but he <u class="hl a">is</u> wrong.<span class="k">가까운 he에 맞춤</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 바꿔 쓰기 — 자리가 뒤바뀌는 것에 주의</span>'+
+    '<div class="swap"><span>Not only you but also he is wrong.</span><span class="ar">=</span><span class="good">He as well as you is wrong.</span></div>'+
+    '<div class="swap"><span>Neither you nor he is wrong.</span><span class="ar">=</span><span class="good">Not either you or he is wrong.</span></div>'+
+    '<p>바꿔 쓴 뒤에는 <b>동사도 다시 맞춰야 합니다.</b> 가까운 쪽이 바뀌었을 수 있으니까요.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 고치기 문제에서 보는 세 자리</span>'+
+    '<div class="ex">Both Tom and Ann is ~ <span class="k">both인데 단수를 썼으니 ✕</span></div>'+
+    '<div class="ex">Neither you nor he are ~ <span class="k">가까운 he인데 복수를 썼으니 ✕</span></div>'+
+    '<div class="ex">Neither Tom nor Ann didn’t come. <span class="k">부정어를 두 번 썼으니 ✕</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">외우는 팁</span><b>both만 둘, 나머지는 가까운 쪽.</b> 이 한 줄이면 수 맞추기 문제는 거의 다 맞힙니다.</div>';
+}
+
+function learn4(){
+  return ''+
+  '<h2>LEVEL 4 · 전 학년 아우르기</h2>'+
+  '<p class="lead">마지막입니다. <b>A와 B의 모양 맞추기</b>와, 짝처럼 보이지만 상관접속사가 아닌 것들을 가려 봅니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① A와 B는 같은 모양으로 — 병렬 구조</span>'+
+    '<div class="swap"><span class="bad">not only singing but also to dance</span><span class="ar">→</span><span class="good">not only singing but also dancing</span></div>'+
+    '<div class="swap"><span class="bad">both kind and a girl</span><span class="ar">→</span><span class="good">both kind and smart</span></div>'+
+    '<p>형용사는 형용사끼리, -ing는 -ing끼리, 전치사구는 전치사구끼리 묶습니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 짝처럼 보이지만 접속사가 아닌 것</span>'+
+    '<div class="ex">Choose <u class="hl a">between</u> red <u class="hl a">and</u> blue.<span class="k">between A and B — 전치사 짝</span></div>'+
+    '<div class="ex">We study <u class="hl a">from</u> nine <u class="hl a">to</u> five.<span class="k">from A to B — 전치사 짝</span></div>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 맞장구치는 말</span>'+
+    '<div class="swap"><span>I am tired.</span><span class="ar">→</span><span class="good">So am I.</span></div>'+
+    '<div class="swap"><span>I’m not tired.</span><span class="ar">→</span><span class="good">Neither am I.</span></div>'+
+    '<p>긍정에는 So, 부정에는 Neither로 받습니다. 부정문 끝에는 too가 아니라 <b>either</b>를 씁니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">마지막으로 정리</span>짝을 맞추고(both—and …), 모양을 맞추고(형용사—형용사), 동사를 맞춥니다(both만 둘, 나머지는 가까운 쪽). 이 세 가지가 전부입니다.</div>';
+}
+
+var LVCHEER = {
+  1:"여섯 짝을 우리말로 다 가려냈어요. 2단계에서 영어로 만나 봅시다.",
+  2:"짝이 이제 입에 붙었습니다. 중3 시험 범위로 들어갑니다.",
+  3:"동사 수 맞추기까지 해냈어요. 마지막 한 단계 남았습니다.",
+  4:"상관접속사를 끝까지 해냈습니다. 짝·모양·동사 세 가지가 한눈에 보일 거예요."
+};
+
+function renderLearn(){
+  $("lvnum").textContent="LEVEL "+S.level;
+  $("learnBody").innerHTML = S.level===1?learn1():S.level===2?learn2():S.level===3?learn3():learn4();
+  show("learn");
+}
+
+/* ===================== 상태 ===================== */
+var RKEY="kkumettang_correl_v1", NKEY="kkumettang_name";
+var GAME_SLUG="correl";
+var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "명사의 수와 양 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "상관접속사 Level Up", "감탄사 뽀개기", "구동사 Level Up"];
+/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
+var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
+var SHARE={rows:null, key:"", at:0};
+function shareFetch(lv, scope, cb){
+  var key=String(scope||"game")+"|"+String(lv);
+  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
+  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
+  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
+  function finish(rows){
+    if(done) return; done=true;
+    try{ delete window[fn]; }catch(e){ window[fn]=null; }
+    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
+    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
+    cb(rows);
+  }
+  window[fn]=function(d){ finish((d&&d.rows)||[]); };
+  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
+  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
+  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
+  sc=document.createElement("script");
+  sc.src=SHARE_URL+q;
+  sc.onerror=function(){ finish(null); };
+  document.head.appendChild(sc);
+  setTimeout(function(){ finish(null); }, 7000);
+}
+
+var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
+       correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
+       round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
+       active:0,resume:"quiz",finished:{}};
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function escA(s){return esc(s).replace(/"/g,"&quot;");}   /* 속성 안에 넣을 때 */
+function unent(s){return String(s).replace(/&nbsp;/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,"&");}
+function rbase(){ return RKEY.replace(/_v\d+$/,""); }
+function loadR(){
+  /* 지금 열쇠와 예전 열쇠(_v1 등)에 남은 기록을 함께 읽어 한 사람의 한 단계에 가장 높은 점수만 남깁니다. */
+  var seen={}, out=[];
+  try{
+    var keys=[RKEY], base=rbase();
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i);
+      if(!k || k===RKEY || /_prog$/.test(k)) continue;
+      if(k===base || k.indexOf(base+"_v")===0) keys.push(k);
+    }
+    keys.forEach(function(k){
+      var r;
+      try{ r=JSON.parse(localStorage.getItem(k)||"[]"); }catch(e){ return; }
+      if(!Array.isArray(r)) return;
+      r.forEach(function(x){
+        if(!x||!x.name||!x.level) return;
+        var id=x.name+"|"+x.level;
+        if(!seen[id] || (+seen[id].score||0) < (+x.score||0)) seen[id]=x;
+      });
+    });
+  }catch(e){ return []; }
+  for(var id in seen) out.push(seen[id]);
+  return out;
+}
+function saveR(r){try{localStorage.setItem(RKEY,JSON.stringify(r));}catch(e){}}
+
+function fmt(s,c){
+  if(!s) return "";
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<u class="hl '+(c||"")+'">$1</u>')
+                  .replace(/___/g,'<span class="blank"></span>');
+}
+function fmtFull(s){
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<span class="hl">$1</span>');
+}
+
+/* ===================== 화면 전환 ===================== */
+var SCREENS=["start","learn","quiz","result","rank"];
+function show(id){
+  SCREENS.forEach(function(s){ $(s).classList.toggle("hide", s!==id); });
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+/* ===================== 시작 화면 ===================== */
+function best(level){
+  var r=loadR();
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name && r[i].level===level) return r[i].score;
+  return null;
+}
+function drawRail(){
+  [1,2,3,4].forEach(function(k){
+    var b=best(k);
+    $("f"+k).style.width=(b==null?0:b)+"%";
+    $("p"+k).textContent=(b==null?"":" "+b);
+  });
+}
+function drawLevels(){
+  var h="";
+  [1,2,3,4].forEach(function(k){
+    var L=LEVELS[k], b=best(k);
+    var locked = false;
+    var here = S.active===k;
+    var right;
+    if(locked) right='<span class="best lock">잠김</span>';
+    else if(here) right='<span class="best go">이어서 풀기</span>';
+    else if(b==null) right='<span class="best"><em>미도전</em></span>';
+    else right='<span class="best">'+b+'점<em>'+(S.finished[k]?'완료':'순위 점수')+'</em></span>';
+    h+='<button class="lvcard'+(here?' resume':'')+'" data-lv="'+k+'"'+(locked?' disabled':'')+'>'+
+        '<span class="rank">'+k+'</span>'+
+        '<span class="body"><span class="name">'+esc(L.name)+' <span>· '+drawCount(L)+'문제</span></span>'+
+        '<span class="desc">'+esc(L.desc)+'</span></span>'+
+        right+
+      '</button>';
+  });
+  $("levelPick").innerHTML=h;
+  Array.prototype.forEach.call($("levelPick").querySelectorAll(".lvcard"),function(b){
+    b.addEventListener("click",function(){ pickLevel(+this.dataset.lv); });
+  });
+}
+function refreshStart(){ drawRail(); drawLevels(); progBanner(); }
+
+function pickLevel(k){
+  var nm=($("nameIn").value||"").trim();
+  if(!nm){ $("nameNote").innerHTML='<b style="color:var(--no)">먼저 이름을 적어 주세요.</b>'; $("nameIn").focus(); return; }
+  S.name=nm; try{localStorage.setItem(NKEY,nm);}catch(e){}
+  if(S.active && S.active!==k) return;
+  if(S.active===k){
+    if(S.resume==="learn") renderLearn();
+    else if(S.resume==="result") show("result");
+    else renderQ();
+    return;
+  }
+  S.level=k;
+  renderLearn();
+}
+
+/* ===================== 보기 섞기 ===================== */
+/* 정답이 늘 1번에 오지 않도록 게임을 열 때 한 번 섞습니다. */
+(function shuffleAll(){
+  [L1,L2,L3,L4].forEach(function(bank){
+    bank.forEach(function(q){
+      if(!q.opts) return;
+      var idx = q.opts.map(function(_,i){ return i; });
+      for(var i=idx.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=idx[i]; idx[i]=idx[j]; idx[j]=t; }
+      q.opts = idx.map(function(k){ return q.opts[k]; });
+      if(q.multi) q.ans = q.ans.map(function(k){ return idx.indexOf(k); }).sort(function(a,b){return a-b;});
+      else q.a = idx.indexOf(q.a);
+    });
+  });
+})();
+
+/* ===================== 문제 ===================== */
+/* 문제 뽑기: 종류(n·a·v) 비율을 지키고, 보스 문제는 하나만 그 종류의 맨 끝에 둡니다.
+   지난 판에 나온 문제는 뒤로 미룹니다. 그래서 같은 단계를 두 판 하면 그 단계 문제를 거의 다 보게 됩니다. */
+var SEENKEY = RKEY + "_seen";
+function loadSeen(){
+  try{ var o=JSON.parse(localStorage.getItem(SEENKEY)||"{}"); return (o && typeof o==="object") ? o : {}; }
+  catch(e){ return {}; }
+}
+function seenList(lv){ var a=loadSeen()["L"+lv]; return Array.isArray(a)?a:[]; }
+function putSeen(lv, list){
+  try{ var o=loadSeen(); o["L"+lv]=list.slice(); localStorage.setItem(SEENKEY, JSON.stringify(o)); }catch(e){}
+}
+function shuffled(a){
+  var p=a.slice();
+  for(var i=p.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var x=p[i]; p[i]=p[j]; p[j]=x; }
+  return p;
+}
+function drawCount(L){ return Math.min(20, L.qs.length); }
+function drawList(L){
+  var qs=L.qs, N=drawCount(L), T=["n","a","v"], lv=S.level;
+  if(qs.length<=N) return qs.map(function(_,i){return i;});
+  var by={}, boss=[], cnt={}, sum=0;
+  T.forEach(function(t){ by[t]=[]; cnt[t]=0; });
+  qs.forEach(function(q,i){ if(q.tag==="보스 문제") boss.push(i); else if(by[q.type]) by[q.type].push(i); });
+  T.forEach(function(t){
+    var p=qs.filter(function(q){ return q.type===t; }).length;
+    cnt[t]=Math.round(p*N/qs.length); sum+=cnt[t];
+  });
+  while(sum>N){ var big=T.slice().sort(function(x,y){return cnt[y]-cnt[x];})[0]; cnt[big]--; sum--; }
+  while(sum<N){ var lot=T.slice().sort(function(x,y){return by[y].length-cnt[y]-(by[x].length-cnt[x]);})[0]; cnt[lot]++; sum++; }
+
+  var all = qs.map(function(_,i){ return i; });
+  var seen = seenList(lv);
+  var isNew = function(i){ return seen.indexOf(i)<0; };
+
+  /* 보스 문제도 아직 안 나온 것을 먼저 고릅니다 */
+  var bF = boss.filter(isNew), bPool = bF.length ? bF : boss;
+  var b = bPool.length ? bPool[Math.floor(Math.random()*bPool.length)] : -1;
+  if(b>=0) cnt[qs[b].type]--;
+
+  var need = N - (b>=0 ? 1 : 0);
+  var pick=[], spare=[];
+  T.forEach(function(t){
+    var k=Math.max(0,cnt[t]), f=shuffled(by[t].filter(isNew));
+    pick=pick.concat(f.slice(0,k));
+    spare=spare.concat(f.slice(k));
+  });
+  /* 아직 안 나온 보스 문제가 더 있으면 그것도 채우는 데 씁니다 */
+  spare = spare.concat(boss.filter(function(i){ return i!==b && isNew(i); }));
+  /* 어느 종류가 모자라면 다른 종류의 새 문제로 채웁니다. 그래도 모자랄 때만 지난 문제를 씁니다. */
+  if(pick.length<need){
+    var add=shuffled(spare).slice(0, need-pick.length);
+    pick=pick.concat(add);
+  }
+  if(pick.length<need){
+    var again=shuffled(all.filter(function(i){
+      return !isNew(i) && boss.indexOf(i)<0 && pick.indexOf(i)<0; }));
+    pick=pick.concat(again.slice(0, need-pick.length));
+  }
+
+  /* 새 문제를 한 바퀴 다 돌았으면 이번 판만 남기고 처음부터 다시 셉니다 */
+  var done = all.filter(isNew).filter(function(i){ return pick.indexOf(i)<0 && i!==b; }).length===0;
+  var nseen = (done ? [] : seen).concat(pick, b>=0 ? [b] : []), keep=[];
+  nseen.forEach(function(i){ if(keep.indexOf(i)<0) keep.push(i); });
+  putSeen(lv, keep);
+
+  var out=[];
+  T.forEach(function(t){
+    var got=pick.filter(function(i){ return qs[i].type===t; }).sort(function(x,y){ return x-y; });
+    if(b>=0 && qs[b].type===t) got.push(b);
+    out=out.concat(got);
+  });
+  return out;
+}
+function startQuiz(){
+  var L=LEVELS[S.level];
+  S.list=drawList(L);
+  S.i=0;S.picked=-1;S.answered=false;
+  S.correct=0;S.wrong=[];S.byType={n:[0,0],a:[0,0],v:[0,0]};
+  S.round=1;S.retryWrong=[];
+  S.active=S.level; S.resume="quiz";
+  clearProg();
+  renderQ();
+}
+function curQ(){ return LEVELS[S.level].qs[ S.list[S.i] ]; }
+
+function renderQ(){
+  var q=curQ(), n=S.list.length, c=q.type||"";
+  $("qnum").textContent=(S.i+1)+" / "+n;
+  $("qlevel").textContent = S.round===1 ? S.level+"단계" : "오답 다시 풀기";
+  $("qlevel").className = "chip"+(c?" "+c:"");
+  var tag = q.tag || "";
+  $("qtag").textContent = tag + (q.hard && tag.indexOf("고난도")<0 ? " · 고난도":"");
+  $("qtag").className = "chip plain"+(q.hard?" hard":"");
+
+  var h="";
+  h+='<p class="ask">'+fmt(q.q,c)+'</p>';
+  if(q.word) h+='<div class="wordcard">'+esc(q.word)+'</div>';
+  else if(q.sent) h+='<p class="sent">'+fmt(q.sent,c)+'</p>';
+  if(q.ko) h+='<p class="ko">'+esc(q.ko)+'</p>';
+  if(q.order){
+    h+='<div class="orderbox">'+
+       '<div class="slotline" id="orderPick" aria-label="고른 차례"></div>'+
+       '<div class="chips" id="orderChips"></div>'+
+       '<div class="multibar"><span class="multihint" id="orderNote">조각을 차례대로 눌러 문장을 만드세요.</span>'+
+       '<button class="btn ghost small" id="orderUndo">되돌리기</button>'+
+       '<button class="btn" id="orderBtn">확인</button></div></div>';
+    h+='<div class="opts hide">';
+  } else if(q.write){
+    h+='<div class="writebox"><input type="text" id="writeIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="여기에 영어로 써 보세요">'+
+       '<button class="btn" id="writeBtn">확인</button></div>';
+    h+='<div class="opts hide">';
+  } else h+='<div class="opts">';
+  (q.opts||[]).forEach(function(o,i){
+    var cls="opt"+(q.eng?"":" kor")+(q.eng&&o.length>26?" long":"");
+    h+='<button class="'+cls+'" data-i="'+i+'"><span class="key">'+(q.multi?"□":(i+1))+'</span>'+
+       '<span class="txt">'+fmt(o,c)+'</span><span class="res"></span></button>';
+  });
+  h+='</div>';
+  if(q.multi) h+='<div class="multibar"><span class="multihint" id="pickNote">정답이 여러 개입니다. 고른 뒤 확인을 누르세요.</span>'+
+                 '<button class="btn" id="checkBtn">확인</button></div>';
+  $("qbody").innerHTML=h;
+  $("qexp").innerHTML="";
+  saveProg();
+  S.answered=false;S.picked=-1;
+
+  Array.prototype.forEach.call($("qbody").querySelectorAll(".opt"),function(b){
+    b.addEventListener("click",function(){
+      if(S.answered) return;
+      if(q.multi){
+        this.classList.toggle("sel");
+        this.querySelector(".key").textContent = this.classList.contains("sel") ? "■" : "□";
+        var cnt=$("qbody").querySelectorAll(".opt.sel").length;
+        $("pickNote").textContent = cnt ? cnt+"개를 골랐어요. 다 골랐으면 확인을 누르세요." : "정답이 여러 개입니다. 고른 뒤 확인을 누르세요.";
+      } else answer(+this.dataset.i);
+    });
+  });
+  if(q.multi) $("checkBtn").addEventListener("click",answerMulti);
+  if(q.write){
+    $("writeBtn").addEventListener("click",answerWrite);
+    $("writeIn").addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); answerWrite(); } });
+    setTimeout(function(){ try{ $("writeIn").focus({preventScroll:true}); }catch(e){} },60);
+  }
+  if(q.order) setupOrder(q);
+  show("quiz");
+}
+
+function buildFull(q){
+  if(q.order) return {en:esc(q.parts.join(" ")), kr:q.ko||""};
+  if(q.full) return {en:fmtFull(q.full), kr:q.fullko||q.ko||""};
+  if(!q.sent) return null;
+  if(q.sent.indexOf("___")>=0){
+    if(q.write) return {en:q.sent.replace("___",'<span class="hl">'+q.ans+'</span>'), kr:q.ko||""};
+    if(!q.opts) return null;
+    if(q.multi) return {en:q.sent.replace("___",'<span class="hl">'+q.ans.map(function(k){return q.opts[k];}).join(" / ")+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    if(/[A-Za-z]/.test(q.opts[q.a]))
+      return {en:q.sent.replace("___",'<span class="hl">'+q.opts[q.a]+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    return null;
+  }
+  return {en:fmtFull(q.sent), kr:q.ko||""};
+}
+
+function answer(pick){
+  if(S.answered) return;
+  var q=curQ(), ok=(pick===q.a);
+  S.answered=true;S.picked=pick;
+
+  var btns=$("qbody").querySelectorAll(".opt");
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    if(i===q.a){ b.classList.add(ok&&i===pick?"pick-ok":"reveal"); b.querySelector(".res").textContent = ok? "○ 정답" : "○ 정답은 이것"; }
+    if(i===pick&&!ok){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 내 답"; }
+  });
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+(q.a+1)+'번 · '+fmt(q.opts[q.a])+'</span>');
+}
+
+function answerMulti(){
+  if(S.answered) return;
+  var q=curQ();
+  var btns=$("qbody").querySelectorAll(".opt");
+  var picked=[];
+  Array.prototype.forEach.call(btns,function(b,i){ if(b.classList.contains("sel")) picked.push(i); });
+  if(!picked.length){ $("pickNote").textContent="하나 이상 골라 주세요."; return; }
+  S.answered=true;
+  var ok = picked.length===q.ans.length && picked.every(function(i){ return q.ans.indexOf(i)>=0; });
+
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    var right=q.ans.indexOf(i)>=0, chose=picked.indexOf(i)>=0;
+    if(right){ b.classList.add(chose?"pick-ok":"reveal"); b.querySelector(".res").textContent = chose? "○ 맞게 골랐어요" : "○ 이것도 정답"; }
+    else if(chose){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 아니에요"; }
+  });
+  var cb=$("checkBtn"); if(cb) cb.remove();
+  var pn=$("pickNote"); if(pn) pn.textContent = ok ? "모두 정확히 골랐습니다." : "정답만 초록색으로 표시했어요.";
+  var ansTxt = q.ans.map(function(i){ return q.opts[i]; }).join(" · ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+ansTxt+'</span>');
+}
+
+/* ---------- 조각을 끌어다 놓아 문장 만들기 ---------- */
+var DRAG=null;
+
+function closestEl(el,sel){
+  while(el && el.nodeType===1){
+    if(el.matches ? el.matches(sel) : false) return el;
+    el=el.parentNode;
+  }
+  return null;
+}
+
+function setupOrder(q){
+  S.orderPicked=[];
+  S.orderBag=q.parts.map(function(t,i){ return i; });
+  for(var k=S.orderBag.length-1;k>0;k--){ var r=Math.floor(Math.random()*(k+1)); var tmp=S.orderBag[k];S.orderBag[k]=S.orderBag[r];S.orderBag[r]=tmp; }
+  var same=S.orderBag.every(function(v,i){ return v===i; });
+  if(same) S.orderBag.push(S.orderBag.shift());   /* 그대로 나오면 한 칸 돌립니다 */
+  var box=$("orderPick").parentNode;
+  S.orderDragAt=0;
+  box.addEventListener("pointerdown",onOrderDown);
+  box.addEventListener("click",onOrderClick);
+  $("orderUndo").addEventListener("click",function(){
+    if(S.answered||!S.orderPicked.length) return;
+    S.orderBag.push(S.orderPicked.pop());
+    drawOrder(q);
+  });
+  $("orderBtn").addEventListener("click",function(){ answerOrder(); });
+  drawOrder(q);
+}
+
+function drawOrder(q){
+  var line=$("orderPick"), chips=$("orderChips");
+  line.innerHTML = S.orderPicked.length
+    ? S.orderPicked.map(function(i){ return '<span class="slot" data-i="'+i+'">'+esc(q.parts[i])+'</span>'; }).join("")
+    : '<span class="slot empty">여기로 조각을 끌어다 놓으세요</span>';
+  chips.innerHTML = S.orderBag.map(function(i){
+    return '<button class="chip-w" data-i="'+i+'">'+esc(q.parts[i])+'</button>';
+  }).join("");
+  var note=$("orderNote");
+  if(note) note.textContent = S.orderPicked.length===q.parts.length
+    ? "다 놓았습니다. 확인을 누르세요."
+    : "끌어다 놓거나 눌러서 차례를 만드세요 · "+S.orderPicked.length+" / "+q.parts.length;
+}
+
+function orderSlots(){
+  return Array.prototype.slice.call($("orderPick").querySelectorAll('.slot[data-i]'));
+}
+function orderDropIndex(x,y){
+  var slots=orderSlots(), k;
+  for(k=0;k<slots.length;k++){
+    if(slots[k]===DRAG.ph) continue;
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) return k;
+  }
+  return slots.length;
+}
+function orderPlacePh(x,y){
+  var line=$("orderPick");
+  var em=line.querySelector('.slot.empty'); if(em) em.parentNode.removeChild(em);
+  var slots=orderSlots().filter(function(s){ return s!==DRAG.ph; });
+  var at=0, k;
+  for(k=0;k<slots.length;k++){
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) break;
+    at=k+1;
+  }
+  if(at>=slots.length) line.appendChild(DRAG.ph);
+  else line.insertBefore(DRAG.ph, slots[at]);
+}
+
+function onOrderDown(e){
+  if(S.answered) return;
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  DRAG={el:el, from:el.classList.contains("chip-w")?"bag":"pick", idx:+el.dataset.i,
+        x0:e.clientX, y0:e.clientY, moved:false, ghost:null, ph:null, id:e.pointerId};
+  var box=$("orderPick").parentNode;
+  box.addEventListener("pointermove",onOrderMove);
+  box.addEventListener("pointerup",onOrderUp);
+  box.addEventListener("pointercancel",onOrderUp);
+}
+
+function onOrderMove(e){
+  if(!DRAG) return;
+  if(!DRAG.moved){
+    if(Math.abs(e.clientX-DRAG.x0)+Math.abs(e.clientY-DRAG.y0) < 7) return;
+    DRAG.moved=true;
+    try{ $("orderPick").parentNode.setPointerCapture(DRAG.id); }catch(err){}
+    var q=curQ(), r=DRAG.el.getBoundingClientRect();
+    var g=DRAG.el.cloneNode(true);
+    g.className=DRAG.el.className.replace("chip-w","chip-w")+" dragghost";
+    g.style.width=r.width+"px"; g.style.height=r.height+"px";
+    document.body.appendChild(g); DRAG.ghost=g;
+    var ph=document.createElement("span");
+    ph.className="slot ph"; ph.setAttribute("data-i",DRAG.idx); ph.textContent=q.parts[DRAG.idx];
+    DRAG.ph=ph;
+    if(DRAG.from==="pick"){ DRAG.el.parentNode.removeChild(DRAG.el); }
+    else { DRAG.el.classList.add("lifted"); }
+  }
+  if(e.cancelable) e.preventDefault();
+  DRAG.ghost.style.left=e.clientX+"px"; DRAG.ghost.style.top=e.clientY+"px";
+  var line=$("orderPick"), lr=line.getBoundingClientRect();
+  var near = e.clientX>=lr.left-30 && e.clientX<=lr.right+30 && e.clientY>=lr.top-30 && e.clientY<=lr.bottom+30;
+  if(near) orderPlacePh(e.clientX,e.clientY);
+  else if(DRAG.ph.parentNode) DRAG.ph.parentNode.removeChild(DRAG.ph);
+}
+
+function onOrderUp(e){
+  var box=$("orderPick").parentNode;
+  box.removeEventListener("pointermove",onOrderMove);
+  box.removeEventListener("pointerup",onOrderUp);
+  box.removeEventListener("pointercancel",onOrderUp);
+  if(!DRAG) return;
+  if(DRAG.moved){ try{ box.releasePointerCapture(DRAG.id); }catch(err){} }
+  var q=curQ(), d=DRAG, at=-1;
+  if(d.moved && d.ph && d.ph.parentNode===$("orderPick")){
+    at=0;
+    var slots=orderSlots(), k;
+    for(k=0;k<slots.length;k++){ if(slots[k]===d.ph) break; at=k+1; }
+  }
+  if(d.ghost && d.ghost.parentNode) d.ghost.parentNode.removeChild(d.ghost);
+  if(d.ph && d.ph.parentNode) d.ph.parentNode.removeChild(d.ph);
+  DRAG=null;
+  if(!d.moved){ return; }                         /* 그냥 눌렀으면 click이 맡습니다 */
+  S.orderDragAt=Date.now();
+  if(at>=0){                                      /* 차례 줄에 놓았을 때 */
+    takeFromBag(d.idx); takeFromPick(d.idx);
+    S.orderPicked.splice(at,0,d.idx);
+  } else if(d.from==="pick"){                     /* 줄 밖으로 끌어냈을 때 */
+    takeFromPick(d.idx); S.orderBag.push(d.idx);
+  }
+  drawOrder(q);
+}
+function onOrderClick(e){
+  if(S.answered) return;
+  if(Date.now()-(S.orderDragAt||0) < 320) return;   /* 끌어 놓은 바로 뒤의 click은 지나갑니다 */
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  var i=+el.dataset.i;
+  if(el.classList.contains("chip-w")){ takeFromBag(i); S.orderPicked.push(i); }
+  else { takeFromPick(i); S.orderBag.push(i); }
+  drawOrder(curQ());
+}
+function takeFromBag(i){ var k=S.orderBag.indexOf(i); if(k>=0) S.orderBag.splice(k,1); }
+function takeFromPick(i){ var k=S.orderPicked.indexOf(i); if(k>=0) S.orderPicked.splice(k,1); }
+
+function answerOrder(){
+  if(S.answered) return;
+  var q=curQ();
+  if(S.orderPicked.length!==q.parts.length){ $("orderNote").textContent="조각을 모두 놓아 주세요."; return; }
+  var ok = S.orderPicked.every(function(v,i){ return v===i; });
+  S.answered=true;
+  Array.prototype.forEach.call($("orderChips").querySelectorAll(".chip-w"),function(b){ b.disabled=true; });
+  $("orderBtn").disabled=true;
+  var ub=$("orderUndo"); if(ub) ub.remove();
+  $("orderPick").className = "slotline " + (ok?"ok":"no");
+  $("orderNote").textContent = ok ? "차례가 모두 맞습니다." : "차례가 맞지 않아요.";
+  var right = q.parts.join(" ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">바른 차례 · '+esc(right)+'</span>');
+}
+
+function normWrite(s){ return String(s||"").toLowerCase().replace(/[^a-z0-9가-힣]/g,""); }
+function answerWrite(){
+  if(S.answered) return;
+  var q=curQ(), box=$("writeIn"), typed=(box.value||"").trim();
+  if(!typed){ box.focus(); return; }
+  var list=[q.ans].concat(q.alt||[]);
+  var ok = list.some(function(a){ return normWrite(a)===normWrite(typed); });
+  S.answered=true;
+  box.disabled=true;
+  $("writeBtn").disabled=true;
+  box.className = ok ? "ok" : "no";
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+esc(q.ans)+' · 내가 쓴 답 '+esc(typed)+'</span>');
+}
+
+function finishAnswer(q, ok, ansHtml){
+  if(S.round===1){
+    if(q.type&&S.byType[q.type]){ S.byType[q.type][1]++; if(ok) S.byType[q.type][0]++; }
+    if(ok) S.correct++; else S.wrong.push(S.list[S.i]);
+  }else{
+    if(!ok) S.retryWrong.push(S.list[S.i]);
+  }
+
+  var f=buildFull(q), last=(S.i+1>=S.list.length);
+  var h='<div class="exp">'+
+    '<div class="verdict '+(ok?"ok":"no")+'">'+(ok?"○ 정답입니다":"✕ 아쉬워요")+ansHtml+'</div>'+
+    (f?'<div class="full"><span class="h">완성 문장</span><span class="en">'+f.en+'</span>'+
+        (f.kr?'<span class="kr">'+esc(f.kr)+'</span>':'')+'</div>':'')+
+    '<div class="tip"><span class="h">왜 그럴까요</span>'+q.exp+'</div>'+
+    '<div class="nav"><button class="btn" id="nextBtn">'+
+      (last?(S.round===1?"결과 보기":"복습 결과 보기"):"다음 문제 →")+'</button></div>'+
+  '</div>';
+  $("qexp").innerHTML=h;
+  $("nextBtn").addEventListener("click",next);
+  $("nextBtn").focus({preventScroll:true});
+  $("qexp").scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+
+function next(){
+  if(S.i+1<S.list.length){ S.i++; renderQ(); }
+  else if(S.round===1) renderResult();
+  else renderRetryResult();
+}
+
+document.addEventListener("keydown",function(e){
+  if($("quiz").classList.contains("hide")) return;
+  if(e.key==="Enter"&&S.answered){ e.preventDefault(); next(); return; }
+  var n=parseInt(e.key,10);
+  if(!S.answered&&!curQ().multi&&!curQ().write&&curQ().opts&&n>=1&&n<=curQ().opts.length){ e.preventDefault(); answer(n-1); }
+});
+
+/* ===================== 결과 ===================== */
+function praise(p){
+  if(p===100) return ["당신이 지존이에요!", LVCHEER[S.level]];
+  if(p>=90)  return ["영어 고수 되기 일보 전!", LVCHEER[S.level]];
+  if(p>=50)  return ["와우, 성장한 나를 칭찬해요", LVCHEER[S.level]];
+  return ["좀 더 노력해요", "개념 화면을 한 번 더 보고 오면 훨씬 쉬워집니다."];
+}
+
+function openPraise(score,total,correct,wrong){
+  var pr=praise(score);
+  $("pmLv").textContent = S.level+"단계 · "+LEVELS[S.level].name+" 1차 완료";
+  $("pmSc").textContent = score;
+  $("pmT").textContent = pr[0];
+  $("pmS").textContent = pr[1];
+  $("pmTally").innerHTML = '<span class="t-ok">○ 맞음 '+correct+'</span> <span class="t-no">✕ 틀림 '+wrong+'</span>'+
+    (S.rankNote? '<span class="note-line">'+S.rankNote+'</span>' : '');
+  $("praiseBox").classList.remove("hide");
+  $("pmClose").focus({preventScroll:true});
+}
+function closePraise(){ $("praiseBox").classList.add("hide"); }
+
+function renderResult(){
+  clearProg();
+  var L=LEVELS[S.level], total=drawCount(L);
+  S.score=Math.round(S.correct/total*100);
+  var pr=praise(S.score);
+
+  $("rtitle").textContent=S.level+"단계 결과 · "+L.name;
+  document.querySelector("#result .of").textContent="/ 100점";
+  $("rscore").textContent=S.score;
+  $("rpraise").textContent=pr[0];
+  $("rsub").textContent=pr[1];
+
+  var tl=L.typeLabels||{};
+  var keys=Object.keys(tl).filter(function(k){ return S.byType[k] && S.byType[k][1]>0; });
+  var bd;
+  if(keys.length<2){
+    bd='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+S.correct+'</div></div>'+
+       '<div class="bd"><div class="t">틀린 문제</div><div class="v">'+S.wrong.length+'</div></div>'+
+       '<div class="bd"><div class="t">전체 문제</div><div class="v">'+total+'</div></div>';
+  }else{
+    bd=keys.map(function(k){
+      var cls = k==="v" ? "v3" : k;
+      return '<div class="bd '+cls+'"><div class="t">'+esc(tl[k])+'</div><div class="v">'+S.byType[k][0]+'/'+S.byType[k][1]+'</div></div>';
+    }).join('');
+  }
+  $("rbreak").style.gridTemplateColumns = "repeat("+(keys.length<2?3:keys.length)+",1fr)";
+  $("rbreak").innerHTML=bd;
+
+  var isAdmin = (S.name==="꾸메땅");
+  /* 순위 점수 — 처음부터 다시 도전하면 그 점수로 고쳐 올립니다.
+     오답 복습 점수는 올라가지 않습니다(renderRetryResult). */
+  var r=loadR(), hadScore=null, at=-1;
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
+  if(!isAdmin){
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
+    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    saveR(r);
+  }
+  S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">'+(hadScore===null?"순위에 올랐습니다":"순위 점수를 고쳤습니다")+'</span>'+
+    '<span class="note">'+(hadScore!==null
+      ? '다시 도전한 <b>'+S.score+'점</b>으로 '+S.level+'단계 순위를 고쳤습니다. 지난 점수는 '+hadScore+'점이었습니다.'
+      : '<b>'+esc(S.name)+'</b> 님의 <b>'+S.score+'점</b>이 '+S.level+'단계 순위에 올랐습니다. 처음부터 다시 도전하면 그때 점수로 고쳐집니다.')+'</span></div>';
+  miniRank(S.level);
+
+  if(S.wrong.length){
+    var w='<h3>틀린 문제 다시 보기</h3><div class="wrongs">';
+    S.wrong.forEach(function(qi,n){
+      var q=L.qs[qi];
+      var shown = q.order ? (q.ko || q.parts.join(" "))
+                : q.word ? q.word
+                : (q.sent? q.sent.replace(/\*\*(.+?)\*\*/g,"$1").replace(/<br>/g," ") : q.q.replace(/<[^>]+>/g," ").replace(/\*\*/g,""));
+      shown = unent(shown).replace(/\s+/g," ").trim();
+      w+='<div class="wrong" data-tag="'+escA(q.tag||"")+'" data-kind="'+escA(q.type||"")+'"><div class="top"><span class="no">'+(n+1)+'</span><span class="q">'+esc(shown)+'</span></div>'+
+         '<div class="a">정답 <b>'+esc(q.order ? q.parts.join(" ")
+            : q.write ? q.ans
+            : q.multi ? q.ans.map(function(k){ return q.opts[k].replace(/\*\*/g,""); }).join(" · ")
+            : q.opts[q.a].replace(/\*\*/g,""))+'</b></div></div>';
+    });
+    w+='</div>';
+    $("rwrong").innerHTML=w;
+  } else $("rwrong").innerHTML="";
+
+  if(!S.wrong.length){ S.finished[S.level]=true; S.active=0; }
+  $("rnext").innerHTML = levelRowHTML();
+  $("ractions").innerHTML=actionsHTML(S.wrong.length, S.wrong.length? "틀린 "+S.wrong.length+"문제 다시 풀기":"");
+  var rb=$("retryBtn");
+  if(rb) rb.addEventListener("click",function(){
+    S.round=2;S.list=S.wrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  wireActions();
+  if(isAdmin){
+    S.rankNote = "";
+    $("rsubmit").innerHTML='<div class="submit-box"><span class="h">관리자 보기</span>'+
+      '<span class="note">선생님 확인용입니다. 순위에는 기록하지 않고, 단계는 아무 데나 들어가실 수 있습니다.</span></div>';
+  }
+  show("result");
+  openPraise(S.score, total, S.correct, S.wrong.length);
+}
+
+function levelRowHTML(){
+  var h='<div class="lvrow"><span class="lvrow-h">단계 고르기</span><div class="lvrow-btns">';
+  [1,2,3,4].forEach(function(k){
+    var on = (k===S.level);
+    var lock = false;
+    h+='<button class="lvchip'+(on?" on":"")+'" data-lv="'+k+'"'+(lock?' disabled':'')+'>'+k+'단계</button>';
+  });
+  h+='</div></div>';
+  return h;
+}
+function actionsHTML(remain, retryLabel){
+  var ac="";
+  if(remain) ac+='<button class="btn" id="retryBtn">'+retryLabel+'</button>';
+  else if(S.level<4) ac+='<button class="btn" id="nextLvBtn">'+(S.level+1)+'단계 도전하기</button>';
+  ac+='<button class="btn '+(remain||S.level<4?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">'+(remain?"잠시 나가기":"단계 선택으로")+'</button>';
+  return ac;
+}
+function wireActions(){
+  var nb=$("nextLvBtn");
+  if(nb) nb.addEventListener("click",function(){ S.level=S.level+1; renderLearn(); });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row=$("rnext");
+  if(row) Array.prototype.forEach.call(row.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){
+      var k=+this.dataset.lv;
+      if(k===S.level) return;
+      S.level=k; renderLearn();
+    });
+  });
+}
+
+function renderRetryResult(){
+  clearProg();
+  var done=S.list.length, still=S.retryWrong.length, got=done-still;
+  if(!still){ S.finished[S.level]=true; S.active=0; }
+  $("rtitle").textContent="오답 복습 결과";
+  $("rscore").textContent=got;
+  $("rpraise").textContent = still===0 ? "오답을 모두 정복했어요" : still+"문제가 아직 남았어요";
+  $("rsub").textContent = still===0 ? S.level+"단계를 깔끔하게 마무리했습니다." : "한 번 더 풀면 확실하게 남습니다.";
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+  $("rbreak").style.gridTemplateColumns = "repeat(3,1fr)";
+  $("rbreak").innerHTML='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+got+'</div></div>'+
+    '<div class="bd"><div class="t">남은 문제</div><div class="v">'+still+'</div></div>'+
+    '<div class="bd"><div class="t">순위 점수</div><div class="v">'+S.score+'</div></div>';
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">순위 안내</span>'+
+    '<span class="note">복습 점수는 순위에 올라가지 않습니다. 순위는 <b>처음부터 다시 푼 도전 점수</b>로 고쳐집니다.</span></div>';
+  miniRank(S.level);
+  $("rwrong").innerHTML="";
+  $("rnext").innerHTML = levelRowHTML();
+  var ac="";
+  if(still) ac+='<button class="btn" id="againBtn">남은 '+still+'문제 또 풀기</button>';
+  ac+='<button class="btn '+(still?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">단계 선택으로</button>';
+  $("ractions").innerHTML=ac;
+  var ab=$("againBtn");
+  if(ab) ab.addEventListener("click",function(){
+    S.list=S.retryWrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row2=$("rnext");
+  if(row2) Array.prototype.forEach.call(row2.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){ var k=+this.dataset.lv; if(k!==S.level){ S.level=k; renderLearn(); } });
+  });
+  show("result");
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+}
+
+/* ===================== 순위 ===================== */
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    /* 종합은 네 단계를 더한 400점 만점입니다 */
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
+      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
+      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
+                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
+  }
+  /* 점수가 같으면 나중에 한 사람이 위로 */
+  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
+  return rows;
+}
+/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
+function withPos(rows){
+  var pos=0, prev=null;
+  rows.forEach(function(x,i){
+    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
+    x.pos=pos;
+  });
+  return rows;
+}
+function rankTableHTML(rows, lv, title, note){
+  withPos(rows);
+  var at=-1;
+  for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
+  var top=rows.slice(0,5);
+  if(at>=5) top.push(rows[at]);
+  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+    '<div class="tablewrap"><table class="rank"><thead><tr>'+
+    '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
+    '</tr></thead><tbody>';
+  top.forEach(function(x){
+    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
+  if(note) h+='<p class="mine">'+note+'</p>';
+  h+='</div>';
+  return h;
+}
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var mine=rankRows(String(lv));
+  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
+  shareFetch(lv, "game", function(rows){
+    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
+    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
+  });
+}
+function rankScopeHTML(){
+  return '<p class="scopenote">'+(S.rankTab==="all"
+    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
+    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
+}
+function rankListHTML(rows, isAll){
+  withPos(rows);
+  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
+    '<th class="num">날짜</th></tr></thead><tbody>';
+  rows.slice(0,20).forEach(function(x){
+    var me = x.name===S.name ? " me":"";
+    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
+       '<td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td>'+
+       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
+       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
+  });
+  return h+'</tbody></table></div>';
+}
+function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
+function renderRank(){
+  Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+    b.classList.toggle("on", b.dataset.t===S.rankTab);
+  });
+  var isAll = S.rankTab==="all";
+  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  show("rank");
+  var tab=S.rankTab;
+  shareFetch(tab, "game", function(rows){
+    if(S.rankTab!==tab) return;
+    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
+    var mine=rankRows(tab);
+    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
+      (mine.length ? rankListHTML(mine,isAll) : ''));
+  });
+}
+
+/* ===================== 시작 배선 ===================== */
+function goHome(){
+  if(S.active){
+    var cur="quiz";
+    for(var i=0;i<SCREENS.length;i++) if(!$(SCREENS[i]).classList.contains("hide")) cur=SCREENS[i];
+    if(cur==="learn"||cur==="quiz"||cur==="result") S.resume=cur;
+  }
+  refreshStart(); show("start");
+}
+
+try{ var sn=localStorage.getItem(NKEY); if(sn){ S.name=sn; $("nameIn").value=sn; } }catch(e){}
+$("saveName").addEventListener("click",function(){
+  var v=($("nameIn").value||"").trim();
+  if(!v){ $("nameNote").innerHTML='<b style="color:var(--no)">이름을 적어 주세요.</b>'; return; }
+  S.name=v; try{localStorage.setItem(NKEY,v);}catch(e){}
+  $("nameNote").innerHTML='<b style="color:var(--ok)">‘'+esc(v)+'’ 이름으로 도전합니다.</b> 순위에는 각 단계의 가장 최근 도전 점수가 올라갑니다.';
+  refreshStart();
+});
+$("nameIn").addEventListener("input",function(){ S.name=this.value.trim(); });
+$("openRank").addEventListener("click",function(){ S.rankTab="all"; renderRank(); });
+$("rankHome").addEventListener("click",goHome);
+$("clearBtn").addEventListener("click",function(){
+  if(confirm("저장된 순위 기록을 모두 지울까요?")){ saveR([]); renderRank(); refreshStart(); }
+});
+Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+  b.addEventListener("click",function(){ S.rankTab=this.dataset.t; renderRank(); });
+});
+$("pmClose").addEventListener("click",closePraise);
+document.addEventListener("keydown",function(e){
+  if(!$("praiseBox").classList.contains("hide")&&(e.key==="Enter"||e.key==="Escape")){ e.preventDefault(); closePraise(); }
+});
+$("toQuiz").addEventListener("click",startQuiz);
+$("learnBack").addEventListener("click",goHome);
+
+/* ===================== 이어서 풀기 ===================== */
+var PKEY = RKEY + "_prog";
+function saveProg(){
+  try{
+    if(!S.level || !S.list || !S.list.length) return;
+    localStorage.setItem(PKEY, JSON.stringify({
+      name:S.name, level:S.level, list:S.list, i:S.i,
+      correct:S.correct, wrong:S.wrong, byType:S.byType,
+      round:S.round, retryWrong:S.retryWrong, t:Date.now()
+    }));
+  }catch(e){}
+}
+function clearProg(){ try{ localStorage.removeItem(PKEY); }catch(e){} }
+function loadProg(){
+  try{
+    var p = JSON.parse(localStorage.getItem(PKEY) || "null");
+    if(!p || !p.list || !p.list.length) return null;
+    if(p.i >= p.list.length) return null;
+    if(Date.now() - (p.t || 0) > 1209600000) return null;   /* 두 주가 지나면 버립니다 */
+    return p;
+  }catch(e){ return null; }
+}
+function resumeProg(){
+  var p = loadProg();
+  if(!p) return;
+  S.name = p.name; S.level = p.level; S.list = p.list; S.i = p.i;
+  S.correct = p.correct || 0; S.wrong = p.wrong || [];
+  S.byType = p.byType || {n:[0,0],a:[0,0],v:[0,0]};
+  S.round = p.round || 1; S.retryWrong = p.retryWrong || [];
+  S.active = S.level; S.resume = "quiz";
+  S.picked = -1; S.answered = false;
+  try{ $("nameIn").value = S.name; }catch(e){}
+  renderQ();
+}
+function progBanner(){
+  var el = $("resumeBar");
+  if(!el) return;
+  var p = loadProg();
+  var typed = (($("nameIn") && $("nameIn").value) || "").trim();
+  if(!p || (typed && p.name !== typed)){ el.className = "hide"; el.innerHTML = ""; return; }
+  el.className = "resumebar";
+  el.innerHTML = '<span class="h">이어서 풀기</span>' +
+    '<span class="note"><b>' + esc(p.name) + '</b> 님, <b>' + p.level + '단계 ' + (p.i + 1) + '번</b> 문제까지 풀었습니다.</span>' +
+    '<div class="row"><button class="btn" id="resumeGo">이어서 풀기</button>' +
+    '<button class="btn ghost small" id="resumeNo">처음부터 하기</button></div>';
+  $("resumeGo").addEventListener("click", resumeProg);
+  $("resumeNo").addEventListener("click", function(){ clearProg(); progBanner(); });
+}
+
+refreshStart();
+
+</script>
+<script src="/kkt.js"></script>
+</body></html>
