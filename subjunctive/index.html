@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">07-06 · 가정법 Level Up · 중3</span></h1>
@@ -770,13 +764,13 @@ var L2 = [
    ko:"그녀가 내 동생이라면 나는 행복할 텐데.",
    exp:"주어가 she라도 가정법에서는 <b>were</b>입니다."},
 
-  {type:"v", tag:"모양 만들기", multi:true, q:"어법상 <b>틀린</b> 문장을 모두 고르세요. (여러 개)",
-   opts:["If I am you, I would go.","If I were you, I will go.","If I were you, I would go.","If it rains, I will go.","If you are ready, we will start."], ans:[0,1],
-   exp:"가정법은 were와 would가 짝입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘내가 새라면 너에게 날아갈 텐데.’가 되도록 차례를 놓으세요.",
+   parts:["If I", "were", "a bird,", "I would fly to you."],
+   exp:"가정법 과거는 If + 과거형, would + 동사원형입니다."},
 
-  {type:"v", tag:"모양 만들기", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">If I ⓐ ___ a magic pen, I ⓑ ___ write anything.</span>",
-   opts:["ⓐ had – ⓑ could","ⓐ have – ⓑ could","ⓐ had – ⓑ can","ⓐ will have – ⓑ could","ⓐ have – ⓑ can"], a:0,
-   exp:"과거형 had와 짝이 되는 것은 would · <b>could</b> · might입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘돈이 있다면 그것을 살 텐데.’가 되도록 차례를 놓으세요.",
+   parts:["If I", "had", "money,", "I would buy it."],
+   exp:"사실은 돈이 없습니다."}
 ];
 
 /* ---------- LEVEL 3 : 빈칸 14 · 고치기 12 · 바꿔 쓰기 14 ----------
@@ -945,13 +939,13 @@ var L3 = [
    opts:["If I knew his name, I would call him.","If I had known his name, I would have called him.","If I had left early, I would have arrived.","If she had come, we would have started.","If you had asked, I would have helped."], a:0,
    exp:"과거형 + would는 지금을, had + 과거분사 + would have는 지난 일을 아니라고 말합니다."},
 
-  {type:"v", tag:"바꿔 쓰기", sent:"그가 더 조심했더라면 다치지 않았을 텐데.", q:"영어로 바르게 옮긴 것은?",
-   opts:["If he had been more careful, he would not have been hurt.","If he were more careful, he would not be hurt then.","If he is more careful, he will not be hurt.","If he had been more careful, he would not be hurt then.","If he would be more careful, he would not have been hurt."], a:0,
-   exp:"지난 일이므로 had been과 would not have been이 짝입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘내가 더 공부했더라면 붙었을 텐데.’가 되도록 차례를 놓으세요.",
+   parts:["If I", "had studied", "harder,", "I would have passed."],
+   exp:"가정법 과거완료입니다."},
 
-  {type:"v", tag:"바꿔 쓰기", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">If I ⓐ ___ the bus, I would not have been late. But now if I ⓑ ___ a car, I would never be late.</span>",
-   opts:["ⓐ had taken – ⓑ had","ⓐ took – ⓑ had","ⓐ had taken – ⓑ have","ⓐ take – ⓑ had","ⓐ had taken – ⓑ would have"], a:0,
-   exp:"ⓐ는 지난 일(had + 과거분사), ⓑ는 지금(과거형)입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘내가 새라면 좋을 텐데.’가 되도록 차례를 놓으세요.",
+   parts:["I wish", "I", "were", "a bird."],
+   exp:"I wish + 과거형입니다."}
 ];
 
 /* ---------- LEVEL 4 : I wish 14 · as if와 마무리 12 · 종합 14 ----------
@@ -1114,13 +1108,13 @@ var L4 = [
    opts:["If I had a key, I would open the door.","If I had had a key, I would have opened the door.","I wish I had bought it then.","If she had come, we would have met.","If you had asked, I would have said yes."], a:0,
    exp:"과거형 + would는 지금, had + 과거분사 + would have는 지난 일입니다."},
 
-  {type:"v", tag:"종합", sent:"내가 중국어를 할 수 있으면 좋을 텐데.", q:"영어로 바르게 옮긴 것은?",
-   opts:["I wish I could speak Chinese.","I wish I can speak Chinese.","I wish I will speak Chinese.","I wish I had spoken Chinese now.","I wish I speak Chinese."], a:0,
-   exp:"지금을 아쉬워하므로 could를 씁니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 마치 모든 것을 아는 것처럼 말한다.’가 되도록 차례를 놓으세요.",
+   parts:["He talks", "as if", "he knew", "everything."],
+   exp:"as if + 과거형입니다."},
 
-  {type:"v", tag:"종합", hard:true, q:"빈칸에 들어갈 말이 바르게 짝지어진 것은?<br><span class=\"eng\">I wish I ⓐ ___ to the party last night. If I ⓑ ___ there, I ⓒ ___ have met her.</span>",
-   opts:["ⓐ had gone – ⓑ had been – ⓒ would","ⓐ went – ⓑ were – ⓒ would","ⓐ had gone – ⓑ were – ⓒ will","ⓐ go – ⓑ had been – ⓒ would","ⓐ had gone – ⓑ had been – ⓒ will"], a:0,
-   exp:"last night은 지난 일이므로 세 자리가 모두 지난 일의 모양입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘물이 없다면 우리는 살 수 없을 것이다.’가 되도록 차례를 놓으세요.",
+   parts:["Without", "water,", "we", "could not live."],
+   exp:"Without = If it were not for입니다."}
 ];
 
 var LEVELS = {
@@ -1274,34 +1268,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_subjunctive_v1", NKEY="kkumettang_name";
-var GAME_SLUG="subjunctive";
-var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "비교급 강조 Level Up", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1886,9 +1852,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -2004,101 +1970,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

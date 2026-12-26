@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-11 · 전치사 Level Up · 중1</span></h1>
@@ -438,9 +432,9 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 /* ---------- LEVEL 1 : 한글로 이해 + 쉬운 영어 20 ---------- */
 var L1 = [
-  {type:"n", tag:"한글로 이해", q:"명사[사람이나 사물의 이름] 앞에 놓여 <b>어디에 · 언제</b>인지를 알려 주는 말을 무엇이라고 할까요?",
+  {type:"n", tag:"한글로 이해", q:"명사<span class=gl>(이름)</span> 앞에 놓여 <b>어디에 · 언제</b>인지를 알려 주는 말을 무엇이라고 할까요?",
    opts:["전치사","감탄사","접속사","동사","부사"], a:0,
-   exp:"명사[사람이나 사물의 이름] <b>앞(前)</b>에 놓이는 말이라서 <b>전치사[명사 앞]</b>라고 합니다. ‘책상 위에’의 ‘위에’가 그렇습니다."},
+   exp:"명사<span class=gl>(이름)</span> <b>앞(前)</b>에 놓이는 말이라서 <b>전치사<span class=gl>(명사 앞)</span></b>라고 합니다. ‘책상 위에’의 ‘위에’가 그렇습니다."},
 
   {type:"n", tag:"한글로 이해", sent:"고양이가 상자 안에 있다.", q:"‘상자’와 짝이 되어 자리를 알려 주는 말은?",
    opts:["안에","고양이","상자","있다","가"], a:0,
@@ -448,43 +442,43 @@ var L1 = [
 
   {type:"n", tag:"한글로 이해", q:"전치사에 대한 설명으로 <b>맞는</b> 것은?",
    opts:["뒤에 반드시 명사가 따라온다","혼자서도 문장이 된다","동사를 꾸며 주기만 한다","반드시 문장 맨 앞에 온다","뒤에 동사가 따라온다"], a:0,
-   exp:"전치사[명사 앞]는 <b>명사[사람이나 사물의 이름]와 짝</b>입니다. in the box, on the desk 처럼 늘 뒤에 명사가 옵니다."},
+   exp:"전치사<span class=gl>(명사 앞)</span>는 <b>명사<span class=gl>(이름)</span>와 짝</b>입니다. in the box, on the desk 처럼 늘 뒤에 명사가 옵니다."},
 
   {type:"n", tag:"한글로 이해", q:"“고양이가 상자 ___ 있다.”의 빈칸이 바뀌면 무엇이 달라지나요?",
    opts:["고양이가 있는 자리가 달라진다","고양이의 이름이 달라진다","문장이 과거가 된다","동사가 바뀐다","주어가 바뀐다"], a:0,
-   exp:"안에 · 위에 · 아래에 — <b>전치사[명사 앞] 하나만 바뀌어도</b> 그림이 완전히 달라집니다."},
+   exp:"안에 · 위에 · 아래에 — <b>전치사<span class=gl>(명사 앞)</span> 하나만 바뀌어도</b> 그림이 완전히 달라집니다."},
 
   {type:"n", tag:"한글로 이해", sent:"나는 아홉 시에 일어난다.", q:"‘아홉 시에’의 ‘에’가 알려 주는 것은?",
    opts:["언제인지","어디인지","누구인지","어떻게인지","왜인지"], a:0,
-   exp:"전치사[명사 앞]는 <b>자리</b>뿐 아니라 <b>때</b>도 알려 줍니다."},
+   exp:"전치사<span class=gl>(명사 앞)</span>는 <b>자리</b>뿐 아니라 <b>때</b>도 알려 줍니다."},
 
-  {type:"n", tag:"한글로 이해", q:"다음 중 전치사[명사 앞]가 알려 줄 수 있는 것이 <b>아닌</b> 것은?",
+  {type:"n", tag:"한글로 이해", q:"다음 중 전치사<span class=gl>(명사 앞)</span>가 알려 줄 수 있는 것이 <b>아닌</b> 것은?",
    opts:["동사의 과거형","어디에 있는지","언제 일어난 일인지","어디로 가는지","누구와 함께인지"], a:0,
-   exp:"동사[움직임·상태]를 과거로 바꾸는 일은 전치사[명사 앞]가 하지 않습니다."},
+   exp:"동사<span class=gl>(움직임·상태)</span>를 과거로 바꾸는 일은 전치사<span class=gl>(명사 앞)</span>가 하지 않습니다."},
 
   {type:"n", tag:"한글로 이해", q:"‘책상 위에’를 영어로 옮길 때 <b>차례</b>가 바른 것은?",
    opts:["전치사 → 명사 (on the desk)","명사 → 전치사 (the desk on)","명사만 쓴다 (the desk)","전치사만 쓴다 (on)","동사 → 전치사 (is on)"], a:0,
-   exp:"우리말은 ‘책상 위에’지만 영어는 <b>on the desk</b>처럼 전치사[명사 앞]가 <b>앞</b>에 옵니다. 차례가 반대입니다."},
+   exp:"우리말은 ‘책상 위에’지만 영어는 <b>on the desk</b>처럼 전치사<span class=gl>(명사 앞)</span>가 <b>앞</b>에 옵니다. 차례가 반대입니다."},
 
   {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 <b>자리</b>를 알려 주는 말을 모두 고르세요. (여러 개)",
    opts:["위에","안에","아래에","빨리","그리고"], ans:[0,1,2],
-   exp:"위에 · 안에 · 아래에가 자리를 알려 줍니다. ‘빨리’는 부사[어떻게·언제·어디서], ‘그리고’는 접속사[이어 주는 말]입니다."},
+   exp:"위에 · 안에 · 아래에가 자리를 알려 줍니다. ‘빨리’는 부사<span class=gl>(어떻게·언제·어디서)</span>, ‘그리고’는 접속사<span class=gl>(이어 주는 말)</span>입니다."},
 
   {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 <b>때</b>를 알려 주는 말을 모두 고르세요. (여러 개)",
    opts:["아홉 시에","월요일에","봄에","책상 위에","가방 안에"], ans:[0,1,2],
    exp:"시각 · 요일 · 계절은 모두 때입니다. 뒤 두 개는 자리를 알려 줍니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"전치사[명사 앞]에 대한 설명으로 <b>맞는</b> 것을 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"전치사<span class=gl>(명사 앞)</span>에 대한 설명으로 <b>맞는</b> 것을 모두 고르세요. (여러 개)",
    opts:["뒤에 명사가 온다","자리를 알려 준다","때를 알려 준다","혼자서도 문장이 된다","동사의 모양을 바꾼다"], ans:[0,1,2],
-   exp:"전치사[명사 앞]는 <b>명사[사람이나 사물의 이름]와 짝</b>을 이루어야 뜻이 생깁니다."},
+   exp:"전치사<span class=gl>(명사 앞)</span>는 <b>명사<span class=gl>(이름)</span>와 짝</b>을 이루어야 뜻이 생깁니다."},
 
   {type:"n", tag:"한글로 이해", multi:true, q:"‘상자 ___ ’ 에 넣어 자리를 말할 수 있는 말을 모두 고르세요. (여러 개)",
    opts:["안에","위에","옆에","빨리","그러나"], ans:[0,1,2],
    exp:"안에 · 위에 · 옆에는 모두 자리를 나타냅니다."},
 
-  {type:"n", tag:"한글로 이해", hard:true, q:"전치사[명사 앞]를 <b>잘못</b> 쓴 것은?",
+  {type:"n", tag:"한글로 이해", hard:true, q:"전치사<span class=gl>(명사 앞)</span>를 <b>잘못</b> 쓴 것은?",
    opts:["나는 빨리에 달린다.","나는 학교에 간다.","공이 상자 안에 있다.","나는 친구와 논다.","나는 아홉 시에 일어난다."], a:0,
-   exp:"‘빨리’는 부사[어떻게·언제·어디서]라서 전치사가 붙지 않습니다. 전치사 뒤에는 <b>명사[사람이나 사물의 이름]</b>가 와야 합니다."},
+   exp:"‘빨리’는 부사<span class=gl>(어떻게·언제·어디서)</span>라서 전치사가 붙지 않습니다. 전치사 뒤에는 <b>명사<span class=gl>(이름)</span></b>가 와야 합니다."},
 
   {type:"a", tag:"쉬운 영어", q:"‘<b>~ 안에</b>’를 영어로 하면?",
    opts:["in","on","under","to","with"], a:0, eng:true,
@@ -498,9 +492,9 @@ var L1 = [
    opts:["under","on","in","to","with"], a:0, eng:true,
    exp:"아래에 <b>under</b>. under the chair(의자 아래에)"},
 
-  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>전치사[명사 앞]</b>를 모두 고르세요. (여러 개)",
+  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>전치사<span class=gl>(명사 앞)</span></b>를 모두 고르세요. (여러 개)",
    opts:["in","on","under","run","happy"], ans:[0,1,2],
-   exp:"in · on · under는 명사[사람이나 사물의 이름] 앞에서 자리를 알려 주는 전치사[명사 앞]입니다."},
+   exp:"in · on · under는 명사<span class=gl>(이름)</span> 앞에서 자리를 알려 주는 전치사<span class=gl>(명사 앞)</span>입니다."},
 
   {type:"a", tag:"쉬운 영어", sent:"The cat is ___ the box.", q:"‘고양이가 상자 안에 있다’가 되도록 알맞은 것은?",
    opts:["in","on","under","to","with"], a:0, eng:true,
@@ -783,9 +777,9 @@ var L4 = [
 
 /* ---------- 문제 늘리기 : 단계마다 20문제를 더 두고, 게임이 시작할 때마다 20문제를 뽑습니다 ---------- */
 var X1 = [
-  {type:"n", tag:"한글로 이해", q:"‘전치사[명사 앞]’의 ‘전(前)’은 무슨 뜻일까요?",
+  {type:"n", tag:"한글로 이해", q:"‘전치사<span class=gl>(명사 앞)</span>’의 ‘전(前)’은 무슨 뜻일까요?",
    opts:["앞","뒤","위","아래","옆"], a:0,
-   exp:"명사[사람이나 사물의 이름] <b>앞</b>에 놓이는 말이라서 전치사[명사 앞]입니다. in the box — in이 box 앞에 옵니다."},
+   exp:"명사<span class=gl>(이름)</span> <b>앞</b>에 놓이는 말이라서 전치사<span class=gl>(명사 앞)</span>입니다. in the box — in이 box 앞에 옵니다."},
 
   {type:"n", tag:"한글로 이해", sent:"공이 의자 밑에 있다.", q:"‘의자’와 짝이 되어 자리를 알려 주는 말은?",
    opts:["밑에","공이","있다","의자","공"], a:0,
@@ -803,9 +797,9 @@ var X1 = [
    opts:["무엇을 가지고(도구)","언제인지","어디로 가는지","누구와 함께인지","얼마나 많은지"], a:0,
    exp:"도구를 나타내는 ‘~로’는 <b>with</b>입니다. with a pencil"},
 
-  {type:"n", tag:"한글로 이해", q:"우리말은 ‘상자 안에’처럼 명사[사람이나 사물의 이름] 뒤에 붙지만, 영어 전치사는 어디에 올까요?",
+  {type:"n", tag:"한글로 이해", q:"우리말은 ‘상자 안에’처럼 명사<span class=gl>(이름)</span> 뒤에 붙지만, 영어 전치사는 어디에 올까요?",
    opts:["명사 앞","명사 뒤","문장 맨 끝","동사 뒤에만","아무 데나"], a:0,
-   exp:"영어는 <b>전치사[명사 앞] + 명사[사람이나 사물의 이름]</b> 차례입니다. in the box"},
+   exp:"영어는 <b>전치사<span class=gl>(명사 앞)</span> + 명사<span class=gl>(이름)</span></b> 차례입니다. in the box"},
 
   {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 <b>자리</b>를 알려 주는 말을 모두 고르세요. (여러 개)",
    opts:["뒤에","옆에","앞에","세 시에","여름에"], ans:[0,1,2],
@@ -817,11 +811,11 @@ var X1 = [
 
   {type:"n", tag:"한글로 이해", multi:true, q:"‘방 ___ ’에 넣어 자리를 말할 수 있는 말을 모두 고르세요. (여러 개)",
    opts:["안에","밖에","앞에","빨리","예쁜"], ans:[0,1,2],
-   exp:"안 · 밖 · 앞은 자리를 알려 줍니다. ‘빨리’는 부사[어떻게·언제·어디서], ‘예쁜’은 형용사[어떠한지]입니다."},
+   exp:"안 · 밖 · 앞은 자리를 알려 줍니다. ‘빨리’는 부사<span class=gl>(어떻게·언제·어디서)</span>, ‘예쁜’은 형용사<span class=gl>(어떠한지)</span>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"전치사[명사 앞] 뒤에 올 수 <b>없는</b> 것은?",
+  {type:"n", tag:"한글로 이해", q:"전치사<span class=gl>(명사 앞)</span> 뒤에 올 수 <b>없는</b> 것은?",
    opts:["달리다(동사원형)","학교(명사)","그(대명사, him)","오후(명사)","내 친구(명사)"], a:0,
-   exp:"전치사 뒤에는 <b>명사[사람이나 사물의 이름]나 대명사[이름 대신]</b>가 옵니다. 동사원형은 올 수 없습니다."},
+   exp:"전치사 뒤에는 <b>명사<span class=gl>(이름)</span>나 대명사<span class=gl>(이름 대신)</span></b>가 옵니다. 동사원형은 올 수 없습니다."},
 
   {type:"n", tag:"한글로 이해", q:"‘집에서 학교까지’에서 ‘에서’와 ‘까지’처럼 출발과 도착을 알려 주는 영어 짝은?",
    opts:["from – to","in – on","at – in","under – on","with – by"], a:0,
@@ -829,7 +823,7 @@ var X1 = [
 
   {type:"n", tag:"한글로 이해", hard:true, q:"다음 설명 중 <b>틀린</b> 것은?",
    opts:["전치사는 명사 뒤에 온다.","전치사는 자리를 알려 줄 수 있다.","전치사는 때를 알려 줄 수 있다.","전치사 뒤에 대명사가 오면 me · him 모양을 쓴다.","with는 ‘~와 함께’라는 뜻이 있다."], a:0,
-   exp:"전치사[명사 앞]는 명사[사람이나 사물의 이름] <b>앞</b>에 옵니다."},
+   exp:"전치사<span class=gl>(명사 앞)</span>는 명사<span class=gl>(이름)</span> <b>앞</b>에 옵니다."},
 
   {type:"a", tag:"쉬운 영어", q:"‘~ 뒤에’를 영어로 하면?",
    opts:["behind","in","on","under","to"], a:0, eng:true,
@@ -859,7 +853,7 @@ var X1 = [
    ko:"나는 한국에서 왔다.",
    exp:"~에서, ~ 출신 = <b>from</b>"},
 
-  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"우리말과 전치사[명사 앞]가 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
+  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"우리말과 전치사<span class=gl>(명사 앞)</span>가 바르게 짝지어진 것을 모두 고르세요. (여러 개)",
    opts:["~ 안에 – in","~ 아래에 – under","~와 함께 – with","~ 뒤에 – on","~ 옆에 – from"], ans:[0,1,2],
    exp:"~ 뒤에 = behind, ~ 옆에 = next to입니다."},
 
@@ -946,14 +940,13 @@ var X2 = [
    ko:"우리는 역에서 호텔까지 걸었다.",
    exp:"from ~ to … = ~에서 …까지"},
 
-  {type:"v", tag:"구별", sent:"A plane flew ___ the city.", q:"‘비행기가 도시 위로 날아갔다’가 되도록 알맞은 것은?",
-   opts:["over","under","in","into","next to"], a:0, eng:true,
-   ko:"비행기가 도시 위로 날아갔다.",
-   exp:"닿지 않고 위로 = <b>over</b>"},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그 책은 책상 위에 있다.’가 되도록 차례를 놓으세요.",
+   parts:["The book", "is", "on the desk."],
+   exp:"전치사는 <b>이름 앞</b>에 옵니다."},
 
-  {type:"v", tag:"구별", hard:true, q:"다음 중 어법상 <b>틀린</b> 것은?",
-   opts:["next the door","next to the door","behind the door","in front of the door","by the door"], a:0, eng:true,
-   exp:"‘~ 옆에’는 <b>next to</b>. to를 빠뜨리면 틀립니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘고양이가 의자 아래에 있다.’가 되도록 차례를 놓으세요.",
+   parts:["The cat", "is", "under the chair."],
+   exp:"under + 이름입니다."}
 ];
 
 var X3 = [
@@ -1043,13 +1036,13 @@ var X3 = [
    opts:["at noon","in the morning","on Friday","in night","at 2020"], ans:[0,1,2],
    exp:"밤은 at night, 연도는 in 2020입니다."},
 
-  {type:"v", tag:"구별하기", hard:true, q:"다음 중 어법상 <b>틀린</b> 것은?",
-   opts:["I will see you in Sunday.","I will see you on Sunday.","I will see you at five.","I will see you in July.","I will see you in the afternoon."], a:0, eng:true,
-   exp:"요일 앞에는 <b>on</b>. on Sunday"},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 일곱 시에 아침을 먹는다.’가 되도록 차례를 놓으세요.",
+   parts:["I have", "breakfast", "at seven."],
+   exp:"시각 앞에는 at입니다."},
 
-  {type:"v", tag:"구별하기", hard:true, q:"다음 중 어법상 <b>틀린</b> 것은?",
-   opts:["This is for he.","This is for him.","Come with me.","Sit next to her.","Talk to them."], a:0, eng:true,
-   exp:"전치사 뒤 대명사는 목적격 <b>him</b>"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘우리는 일요일에 공원에 간다.’가 되도록 차례를 놓으세요.",
+   parts:["We go", "to the park", "on Sunday."],
+   exp:"요일 앞에는 on입니다."}
 ];
 
 var X4 = [
@@ -1118,12 +1111,13 @@ var X4 = [
    ko:"이 편지는 할머니에게서 온 것이다.",
    exp:"~로부터 = <b>from</b>"},
 
-  {type:"v", tag:"문장 채우기", hard:true, write:true, ans:"The ball is next to the box", q:"우리말에 맞게 영어로 써 보세요.<br>‘공이 상자 옆에 있다’ (The로 시작해서)",
-   exp:"<b>The ball is next to the box.</b> next to는 한 덩어리입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 오월에 서울에서 태어났다.’가 되도록 차례를 놓으세요.",
+   parts:["She was born", "in Seoul", "in May."],
+   exp:"넓은 곳과 달 앞에는 in입니다."},
 
-  {type:"v", tag:"정리", hard:true, q:"다음 설명 중 <b>틀린</b> 것은?",
-   opts:["요일 앞에는 in을 쓴다.","시각 앞에는 at을 쓴다.","계절과 달 앞에는 in을 쓴다.","전치사 뒤 대명사는 me · him · her 모양이다.","by + 탈것에는 a · the를 붙이지 않는다."], a:0,
-   exp:"요일 앞에는 <b>on</b>입니다. on Monday"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 버스로 학교에 간다.’가 되도록 차례를 놓으세요.",
+   parts:["He goes", "to school", "by bus."],
+   exp:"교통수단 앞에는 by를 쓰고 관사를 붙이지 않습니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1246,7 +1240,7 @@ function learn4(){
     '<div class="ex">I was born ___ May 5.<span class="k">날짜 → <b>on</b></span></div>'+
     '<p>같은 5월이라도 <b>in May</b>지만 날짜가 붙으면 <b>on May 5</b>가 됩니다.</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">마지막 한마디</span>틀려도 괜찮습니다. 쓴 뒤에 정답과 비교해 보는 것만으로도 훨씬 오래 남습니다.</div>';
+  '<div class="tip"><span class="h">마지막 한마디</span>틀려도 괜찮습니다. 쓴 뒤에 정답과 견주어 보는 것만으로도 훨씬 오래 남습니다.</div>';
 }
 
 var LVCHEER = {
@@ -1264,34 +1258,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_prep_v1", NKEY="kkumettang_name";
-var GAME_SLUG="prep";
-var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "명사의 수와 양 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "감탄사 뽀개기", "구동사 Level Up"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1876,9 +1842,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -1994,101 +1960,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

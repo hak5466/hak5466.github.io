@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,12 +321,12 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">04-02 · 진행형 Level Up · 중1</span></h1>
-    <p class="sub">~하는 중이다 · be동사 + -ing · 현재진행과 과거진행 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 -ing 만들기와 ~하는 중이다, 3단계 중1 학교 시험형, 4단계에서 진행형으로 쓰지 않는 동사와 미래진행·진행 수동까지 아울러 마무리합니다</p>
+    <p class="sub">~하는 중이다 · be동사 + -ing · 현재진행과 과거진행 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 넓히기와 함정, 3단계 중1 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
   </header>
 
   <div class="rail" id="rail" aria-hidden="true">
@@ -442,11 +436,11 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 var L1 = [
   {type:"n", tag:"개념", q:"‘먹는다 · 먹는 · 먹는 중’ 가운데 <b>문장을 끝내는 말</b>은?",
    opts:["먹는다","먹는","먹는 중","셋 다","없다"], a:0,
-   exp:"<b>먹는다</b>는 동사[움직임·상태]로 문장을 끝냅니다. ‘먹는’과 ‘먹는 중’만으로는 말이 끝나지 않습니다."},
+   exp:"<b>먹는다</b>는 동사<span class=gl>(움직임·상태)</span>로 문장을 끝냅니다. ‘먹는’과 ‘먹는 중’만으로는 말이 끝나지 않습니다."},
 
   {type:"n", tag:"개념", q:"‘<b>먹는</b> 아이’에서 ‘먹는’이 하는 일은?",
    opts:["뒤에 오는 이름을 꾸며 준다","문장을 끝낸다","때를 알려 준다","두 문장을 이어 준다","소리를 흉내 낸다"], a:0,
-   exp:"‘먹는’은 이름[명사]을 꾸며 줍니다. 이렇게 <b>꾸미는 노릇</b>을 하는 동사의 모양을 <b>분사[꾸미는 말 노릇을 하는 동사]</b>라고 합니다."},
+   exp:"‘먹는’은 이름<span class=gl>(명사)</span>을 꾸며 줍니다. 이렇게 <b>꾸미는 노릇</b>을 하는 동사의 모양을 <b>분사<span class=gl>(꾸미는 말 노릇을 하는 동사)</span></b>라고 합니다."},
 
   {type:"n", tag:"개념", q:"‘<b>먹는 중</b>’은 무엇을 나타낼까요?",
    opts:["지금 하고 있는 중이라는 것","이미 끝났다는 것","앞으로 할 것이라는 것","날마다 한다는 것","하지 않는다는 것"], a:0,
@@ -485,7 +479,7 @@ var L1 = [
    exp:"‘~이다 · ~이었다’가 붙어야 문장이 끝납니다."},
 
   {type:"n", tag:"개념", q:"‘먹는’처럼 꾸미는 노릇을 하는 동사 모양을 무엇이라고 할까요?",
-   opts:["분사[꾸미는 말 노릇을 하는 동사]","명사","부사","조동사","감탄사"], a:0,
+   opts:["분사<span class=gl>(꾸미는 말 노릇을 하는 동사)</span>","명사","부사","조동사","감탄사"], a:0,
    exp:"분사는 동사에서 나왔지만 <b>형용사처럼 꾸미는 노릇</b>을 합니다."},
 
   {type:"a", tag:"가려내기", q:"‘읽는 책’ — 문장일까요, 꾸미는 말일까요?",
@@ -559,13 +553,13 @@ var X1 = [
 
   {type:"n", tag:"개념", multi:true, q:"동사 ‘놀다’에서 나온 모양을 모두 고르세요. (여러 개)",
    opts:["논다","노는","노는 중","놀이터","친구"], ans:[0,1,2],
-   exp:"‘놀이터’는 이름[명사], ‘친구’는 다른 낱말입니다."},
+   exp:"‘놀이터’는 이름<span class=gl>(명사)</span>, ‘친구’는 다른 낱말입니다."},
 
   {type:"n", tag:"개념", q:"‘웃는 중이다’에서 문장을 끝낸 말은?",
    opts:["이다","웃는","중","웃","없다"], a:0,
    exp:"‘이다’가 붙어 문장이 끝났습니다."},
 
-  {type:"n", tag:"개념", q:"분사[꾸미는 말 노릇을 하는 동사]는 어느 품사처럼 쓰일까요?",
+  {type:"n", tag:"개념", q:"분사<span class=gl>(꾸미는 말 노릇을 하는 동사)</span>는 어느 품사처럼 쓰일까요?",
    opts:["형용사","명사","부사","접속사","감탄사"], a:0,
    exp:"분사는 이름을 꾸미므로 <b>형용사</b>처럼 쓰입니다."},
 
@@ -765,13 +759,13 @@ var X2 = [
    opts:["I am reading.","She is writing.","They are sitting.","He is write.","We are run."], ans:[0,1,2],
    exp:"be동사 뒤에는 반드시 <b>-ing 모양</b>이 옵니다."},
 
-  {type:"v", tag:"바르게 쓰기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">She is makeing a cake.</span>",
-   opts:["makeing → making","is → are","She → Her","a → the","틀린 곳이 없다"], a:0,
-   exp:"make는 e를 빼고 making입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 지금 책을 읽고 있다.’가 되도록 차례를 놓으세요.",
+   parts:["He", "is", "reading", "a book now."],
+   exp:"be동사 + -ing입니다."},
 
-  {type:"v", tag:"바르게 쓰기", eng:true, q:"다음 문장에서 <b>틀린</b> 곳은?<br><span class=\"eng\">They playing in the park.</span>",
-   opts:["playing → are playing","playing → plays","They → Them","in → on","틀린 곳이 없다"], a:0,
-   exp:"<b>be동사</b>가 빠졌습니다. 진행형은 be동사 + -ing입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그들은 그때 축구를 하고 있었다.’가 되도록 차례를 놓으세요.",
+   parts:["They", "were", "playing", "soccer then."],
+   exp:"과거진행은 was·were + -ing입니다."}
 ];
 
 /* ---------- LEVEL 3 : 중1 학교 시험형 ---------- */
@@ -1101,13 +1095,13 @@ var X4 = [
    opts:["I was taking a shower at seven.","The cake is being made now.","We are flying to Busan tomorrow.","I am knowing your name.","She is having a sister."], ans:[0,1,2],
    exp:"know와 ‘가지고 있다’의 have는 진행형으로 쓰지 않습니다."},
 
-  {type:"v", tag:"종합", eng:true, q:"진행형과 현재형을 가르는 기준을 한마디로 하면?",
-   opts:["바로 지금 이어지는 중인가, 늘 그런가","문장이 긴가 짧은가","주어가 사람인가","묻는 말인가","낱말이 어려운가"], a:0,
-   exp:"I read books.(늘 읽는다) / I am reading a book.(지금 읽는 중이다)"},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 내일 서울에 간다.’가 되도록 차례를 놓으세요.",
+   parts:["I", "am going", "to Seoul", "tomorrow."],
+   exp:"가까운 앞일은 진행형으로 말하기도 합니다."},
 
-  {type:"v", tag:"종합", eng:true, q:"진행형에서 때를 알려 주는 것은 어느 말일까요?",
-   opts:["be동사","-ing","목적어","주어","꾸미는 말"], a:0,
-   exp:"am·is·are면 지금, was·were면 그때, will be면 앞으로입니다. <b>-ing는 모양 그대로</b>입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 그를 기다리고 있지 않았다.’가 되도록 차례를 놓으세요.",
+   parts:["She", "was not", "waiting", "for him."],
+   exp:"not은 be동사 뒤입니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1115,7 +1109,7 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 먹는다 · 먹는 · 먹는 중", desc:"한글로만 · 개념 24 · 가려내기 16 · 한 동사의 세 모양 · 꾸미는 말은 분사[꾸미는 말 노릇을 하는 동사] · ‘~하는 중’에 ‘이다’가 붙어야 문장 · 문장이냐 꾸미는 말이냐 가려내기 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  1:{name:"Level 1 · 먹는다 · 먹는 · 먹는 중", desc:"한글로만 · 개념 24 · 가려내기 16 · 한 동사의 세 모양 · 꾸미는 말은 분사<span class=gl>(꾸미는 말 노릇을 하는 동사)</span> · ‘~하는 중’에 ‘이다’가 붙어야 문장 · 문장이냐 꾸미는 말이냐 가려내기 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
   2:{name:"Level 2 · -ing 만들기와 ~하는 중이다", desc:"그냥 붙이기 · e 빼기 · 자음 겹쳐 쓰기 · ie를 y로 · 그 낱말 그대로 be동사 + -ing 문장 만들기 · 아주 쉬운 낱말만", qs:L2, typeLabels:{n:"-ing 만들기",a:"~하는 중이다",v:"바르게 쓰기"}},
   3:{name:"Level 3 · 중1 학교 시험형", desc:"현재진행과 과거진행 빈칸 · 아니라고 말하기와 묻기 · now·Look!·at that time 단서 · 틀린 곳 고치기와 차례 놓기 · when과 함께 쓰기", qs:L3, typeLabels:{n:"빈칸 채우기",a:"부정과 의문",v:"고치기와 배열"}},
   4:{name:"Level 4 · 진행형 모두 아우르기", desc:"진행형으로 쓰지 않는 동사(know·like·want) · have와 see의 두 얼굴 · 가까운 미래 · always + 진행형 · 미래진행 will be -ing · 진행 수동 is being · have been -ing", qs:L4, typeLabels:{n:"진행형으로 쓰지 않는 동사",a:"넓혀 보기",v:"종합"}}
@@ -1150,7 +1144,7 @@ function learn1(){
   '<div class="block">'+
     '<span class="bh"><i class="dot d-a"></i>‘먹는’은 꾸미는 말 — 분사</span>'+
     '<div class="ex"><u class="hl a">노는</u> 아이<span class="k">아이를 꾸밉니다 · 말이 아직 끝나지 않았습니다</span></div>'+
-    '<p>이렇게 꾸미는 노릇을 하는 동사의 모양을 <b>분사[꾸미는 말 노릇을 하는 동사]</b>라고 합니다. 형용사처럼 쓰입니다.</p>'+
+    '<p>이렇게 꾸미는 노릇을 하는 동사의 모양을 <b>분사<span class=gl>(꾸미는 말 노릇을 하는 동사)</span></b>라고 합니다. 형용사처럼 쓰입니다.</p>'+
   '</div>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-v"></i>‘~하는 중’에 ‘이다’가 붙어야 문장</span>'+
@@ -1263,34 +1257,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_progressive_v1", NKEY="kkumettang_name";
-var GAME_SLUG="progressive";
-var AREA_NO=4, AREA_NAME="동사의 시제·조동사·태", AREA_GAMES=["시제 뽀개기", "진행형 Level Up", "현재완료 GAME", "과거완료 뽀개기", "조동사 CAN WILL Level Up", "조동사 MUST HAVE TO Level Up", "USED TO GAME", "수동태 뽀개기", "조동사 수동태 뽀개기"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1875,9 +1841,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -1993,101 +1959,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

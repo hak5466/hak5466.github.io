@@ -1,0 +1,2107 @@
+<!doctype html><html data-theme="light"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found]){display:none!important}</style></head><body>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="꾸메땅">
+<meta name="theme-color" content="#0F6E5C">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
+<script src="/theme.js"></script>
+<title>꾸메땅 영문법 Level Up · 06-06 주장·요구·제안 + THAT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Black+Han+Sans&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6F1;
+  --card:#FFFFFF;
+  --ink:#15201D;
+  --muted:#54615D;
+  --line:#E1E5DD;
+  --line-strong:#C9D1C8;
+  --accent:#0F6E5C;
+  --accent-soft:#E1F0EA;
+  --mark:#F3D74B;
+  --ok:#1C7A5B;
+  --ok-soft:#E3F1EA;
+  --no:#BC443A;
+  --no-soft:#FAE6E3;
+  --rn:#0F6E5C; --rn-soft:#E1F0EA;
+  --ra:#8C6410; --ra-soft:#F7ECD2;
+  --rv:#3B5C99; --rv-soft:#E4EBF7;
+  --shadow:0 1px 2px rgba(21,32,29,.05), 0 12px 28px -18px rgba(21,32,29,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+    --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+    --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+    --rn:#5AC6A8; --rn-soft:#15302A;
+    --ra:#E0BC63; --ra-soft:#332B14;
+    --rv:#93B4EC; --rv-soft:#1B2740;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101614; --card:#19201D; --ink:#E8EEE9; --muted:#9DABA6;
+  --line:#28322E; --line-strong:#3A4641; --accent:#5AC6A8; --accent-soft:#15302A;
+  --mark:#E3CB4C; --ok:#5CC59C; --ok-soft:#14302A; --no:#EA7C70; --no-soft:#331F1D;
+  --rn:#5AC6A8; --rn-soft:#15302A;
+  --ra:#E0BC63; --ra-soft:#332B14;
+  --rv:#93B4EC; --rv-soft:#1B2740;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 28px -18px rgba(0,0,0,.9);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:19px;line-height:1.62;-webkit-text-size-adjust:100%;
+}
+.wrap{max-width:720px;margin:0 auto;padding:24px 14px 72px;display:flex;flex-direction:column;gap:18px}
+@media (min-width:600px){ .wrap{padding:28px 18px 72px} }
+h1,h2,h3{margin:0;text-wrap:balance}
+
+.masthead{display:flex;flex-direction:column;gap:6px}
+h1{word-break:keep-all;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(27px,7vw,39px);letter-spacing:-.02em;line-height:1.08}
+h1 .mark{background:var(--mark);color:#15201D;padding:0 .12em;border-radius:5px}
+h1 .pre{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:.44em;line-height:1.3;letter-spacing:-.01em;color:var(--accent);margin-bottom:7px}
+h1 .up{white-space:nowrap}
+h1 .up em{font-style:normal;font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;color:var(--accent);letter-spacing:-.01em}
+h1 .brand{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;display:inline-block;white-space:nowrap;font-size:1.3em;font-weight:400;letter-spacing:-.02em;background:var(--mark);color:#15201D;padding:0 .13em .04em;border-radius:7px;transform:rotate(-2deg);box-shadow:0 7px 0 -4px rgba(15,110,92,.2)}
+.sub{color:var(--muted);font-size:16.5px}
+
+.rail{display:flex;gap:10px;align-items:flex-end}
+.seg{display:flex;flex-direction:column;gap:7px;flex:1}
+.seg .lab{font-size:17px;letter-spacing:.02em;color:var(--muted);font-weight:700}
+.seg .bar{height:11px;border-radius:99px;background:var(--line);overflow:hidden}
+.seg .fill{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+.pct{font-style:normal;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;color:var(--accent);margin-left:5px;font-variant-numeric:tabular-nums}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px}
+@media (min-width:600px){ .card{padding:24px} }
+h2{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:700;font-size:25px;letter-spacing:-.01em}
+h3{font-size:17.5px;font-weight:700}
+.lead{font-size:18px;color:var(--muted);line-height:1.7}
+.foot{font-size:15px;color:var(--muted);text-align:center;line-height:1.7;margin:0}
+.hide{display:none !important}
+/* ---------- 칭찬 팝업 ---------- */
+.modal{position:fixed;inset:0;background:rgba(21,32,29,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:60;animation:fade .18s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px -20px rgba(0,0,0,.5);max-width:400px;width:100%;padding:26px 22px 22px;text-align:center;display:flex;flex-direction:column;gap:8px;animation:pop .24s ease both}
+.modal .lv{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.modal .sc{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(56px,16vw,72px);line-height:1.05;font-variant-numeric:tabular-nums;color:var(--accent)}
+.modal .sc small{font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;color:var(--muted);font-weight:600;margin-left:5px}
+.modal .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(23px,6.4vw,28px);line-height:1.3;color:var(--ink);text-wrap:balance}
+.modal .s{font-size:16.5px;color:var(--muted);line-height:1.6}
+.modal .tally{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.modal .tally span{font-size:14px;font-weight:800;padding:4px 12px;border-radius:99px;border:1px solid}
+.modal .t-ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.modal .t-no{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.modal .tally .note-line{flex:0 0 100%;border:0;background:none;color:var(--muted);font-size:14.5px;font-weight:600;padding:2px 0 0}
+.modal .btn{margin-top:10px}
+
+
+.namebar{display:flex;flex-direction:column;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.namebar .h{font-size:17px;font-weight:700}
+.namebar .row{display:flex;gap:8px}
+.namebar .note{font-size:16px;color:var(--muted);line-height:1.55}
+input[type=text]{flex:1;min-width:0;font-family:"IBM Plex Sans KR",sans-serif;font-size:19px;padding:11px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+
+.btn{font-family:"IBM Plex Sans KR",sans-serif;font-size:18px;font-weight:700;padding:12px 20px;border-radius:11px;border:1.5px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer;transition:opacity .15s ease,transform .08s ease}
+.btn:hover{opacity:.88}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.small{font-size:16px;padding:8px 14px;border-radius:9px}
+.btn:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions .btn{flex:1;min-width:140px;text-align:center;white-space:normal;word-break:keep-all}
+.nav{display:flex;justify-content:flex-end}
+
+.levels{display:flex;flex-direction:column;gap:10px}
+.lvcard{display:flex;align-items:center;gap:13px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:15px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.lvcard:hover{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard:active{transform:translateY(1px)}
+.lvcard .rank{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;width:46px;height:46px;flex:none;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent)}
+.lvcard .body{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.lvcard .name{font-weight:700;font-size:19.5px}
+.lvcard .name span{font-weight:500;color:var(--muted);font-size:16px}
+.lvcard .desc{font-size:16px;color:var(--muted);line-height:1.5}
+.lvcard .best{flex:none;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:18px;color:var(--ok);font-variant-numeric:tabular-nums;text-align:right}
+.lvcard .best em{display:block;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.lvcard:disabled{opacity:.55;cursor:not-allowed;background:var(--paper)}
+.lvcard:disabled:hover{border-color:var(--line);background:var(--paper)}
+.lvcard:disabled .rank{background:var(--line);color:var(--muted)}
+.lvcard.resume{border-color:var(--accent);background:var(--accent-soft)}
+.lvcard .best.lock{color:var(--muted);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lvcard .best.go{color:var(--accent);font-family:"IBM Plex Sans KR",sans-serif;font-size:15px;font-weight:700}
+.lockmsg{font-size:16px;color:var(--no);font-weight:700;line-height:1.55;margin:0}
+
+/* ---------- 개념 화면 ---------- */
+.concept{display:flex;flex-direction:column;gap:14px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+@media (max-width:560px){ .trio{grid-template-columns:1fr} }
+.role{border:1.5px solid;border-radius:12px;padding:13px 12px;display:flex;flex-direction:column;gap:3px}
+.role .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:21px;line-height:1.2}
+.role .m{font-size:15px;font-weight:700}
+.role .e{font-family:"Newsreader",serif;font-size:18px;color:var(--ink);line-height:1.4;margin-top:3px}
+.r-n{border-color:var(--rn);background:var(--rn-soft)} .r-n .t,.r-n .m{color:var(--rn)}
+.r-a{border-color:var(--ra);background:var(--ra-soft)} .r-a .t,.r-a .m{color:var(--ra)}
+.r-v{border-color:var(--rv);background:var(--rv-soft)} .r-v .t,.r-v .m{color:var(--rv)}
+
+.tobox{align-self:center;font-family:"Newsreader",serif;font-weight:500;font-size:27px;background:var(--ink);color:var(--paper);border-radius:99px;padding:7px 24px}
+svg.fig{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+
+.block{border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;background:var(--paper)}
+.block .bh{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700}
+.block .bh .dot{width:12px;height:12px;border-radius:99px;flex:none}
+.d-n{background:var(--rn)} .d-a{background:var(--ra)} .d-v{background:var(--rv)}
+.block p{margin:0;font-size:17px;color:var(--muted);line-height:1.6}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:20px;line-height:1.45}
+.ex .k{display:block;font-family:"IBM Plex Sans KR",sans-serif;font-size:15.5px;color:var(--muted);line-height:1.5;margin-top:3px}
+.ex b{font-weight:500}
+u.hl{text-decoration:none;padding:0 .12em;border-radius:4px;font-weight:500;background:var(--rn-soft);color:var(--rn);box-shadow:inset 0 -2px 0 var(--rn)}
+u.hl.a{background:var(--ra-soft);color:var(--ra);box-shadow:inset 0 -2px 0 var(--ra)}
+u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(--rv)}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:"Newsreader",serif;font-size:19px}
+.swap .ar{font-family:"IBM Plex Sans KR",sans-serif;font-weight:800;color:var(--muted);font-size:16px}
+.swap .bad{color:var(--no);text-decoration:line-through}
+.swap .good{color:var(--ok);font-weight:500}
+@media (max-width:520px){ .swap{grid-template-columns:1fr;gap:4px} .swap .ar{transform:rotate(90deg);width:1em} }
+.tip{background:var(--accent-soft);border-radius:11px;padding:14px 15px;font-size:17.5px;line-height:1.6}
+.tip .h{display:block;font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+
+/* ---------- 문제 ---------- */
+.qhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qnum{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:19px;color:var(--accent);font-variant-numeric:tabular-nums}
+.chip{font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);border:1px solid transparent}
+.chip.plain{background:transparent;color:var(--muted);border-color:var(--line)}
+.chip.n{background:var(--rn-soft);color:var(--rn)}
+.chip.a{background:var(--ra-soft);color:var(--ra)}
+.chip.v{background:var(--rv-soft);color:var(--rv)}
+.chip.hard{background:var(--mark);color:#15201D}
+#qlevel{font-size:17px;font-weight:800;padding:5px 13px}
+.qbody{display:flex;flex-direction:column;gap:14px}
+.ask{font-size:20px;font-weight:700;color:var(--ink)}
+.ask .eng{font-family:"Newsreader",serif;font-weight:500;font-size:23px;display:inline-block;margin-top:4px}
+.sent{font-family:"Newsreader","Times New Roman",serif;font-size:clamp(24px,6.6vw,31px);line-height:1.45;letter-spacing:.005em}
+.blank{display:inline-block;min-width:2.6em;border-bottom:2px solid var(--line-strong);vertical-align:baseline}
+.ko{font-size:17.5px;color:var(--muted);line-height:1.6}
+.wordcard{font-family:"Newsreader",serif;font-size:clamp(40px,12.5vw,58px);font-weight:500;text-align:center;padding:16px 10px;border:2px dashed var(--line-strong);border-radius:12px;background:var(--paper);line-height:1.15}
+
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:11px;padding:13px 14px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .08s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.opt:active:not(:disabled){transform:translateY(1px)}
+.opt:disabled{cursor:default}
+.opt .key{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:14px;min-width:24px;height:24px;line-height:23px;text-align:center;border-radius:6px;background:var(--paper);color:var(--muted);border:1px solid var(--line);flex:none;margin-top:4px}
+.opt .txt{font-family:"Newsreader",serif;font-size:25px;line-height:1.35}
+.opt.long .txt{font-size:20.5px}
+.opt.kor .txt{font-family:"IBM Plex Sans KR",sans-serif;font-size:18.5px;line-height:1.5}
+.opt.pick-ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.pick-no{border-color:var(--no);background:var(--no-soft)}
+.opt.reveal{border-color:var(--ok);border-style:dashed}
+.opt .res{margin-left:auto;font-weight:800;font-size:15.5px;flex:none;padding-left:8px;line-height:1.6;white-space:nowrap;margin-top:2px}
+.opt.pick-ok .res,.opt.reveal .res{color:var(--ok)}
+.opt.pick-no .res{color:var(--no)}
+
+.exp{border-top:1px solid var(--line);padding-top:15px;display:flex;flex-direction:column;gap:12px;animation:rise .25s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+.verdict{display:flex;align-items:baseline;gap:9px;font-weight:800;font-size:20.5px;flex-wrap:wrap}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--no)}
+.verdict .ans{font-family:"Newsreader",serif;font-size:22px;color:var(--ink);font-weight:500}
+.full{border:2px solid var(--accent);border-radius:12px;padding:14px 15px;display:flex;flex-direction:column;gap:7px;background:var(--card)}
+.full .h{font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.full .en{font-family:"Newsreader",serif;font-size:clamp(22px,6.2vw,28px);line-height:1.42}
+.full .en .hl{background:var(--mark);color:#15201D;border-radius:4px;padding:0 .14em;font-weight:500}
+.full .kr{font-size:18.5px;line-height:1.6}
+
+/* ---------- 결과 ---------- */
+.score{display:flex;align-items:baseline;gap:10px;justify-content:center;padding:6px 0 2px}
+.score .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(64px,19vw,90px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score .of{font-size:21px;color:var(--muted);font-weight:600}
+.praise{text-align:center;display:flex;flex-direction:column;gap:6px;padding:2px 0 4px}
+.praise .t{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:clamp(26px,7.4vw,34px);letter-spacing:-.01em;color:var(--accent);line-height:1.28}
+.praise .s{font-size:17.5px;color:var(--muted);line-height:1.6}
+.breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bd{border:1px solid var(--line);border-radius:11px;padding:12px 8px;text-align:center}
+.bd .t{font-size:14px;color:var(--muted);font-weight:600}
+.bd .v{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px;font-variant-numeric:tabular-nums;margin-top:2px}
+.bd.n .t{color:var(--rn)} .bd.a .t{color:var(--ra)} .bd.v3 .t{color:var(--rv)}
+.wrongs{display:flex;flex-direction:column;gap:10px}
+.wrong{border:1px solid var(--line);border-left:4px solid var(--no);border-radius:9px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.wrong .top{display:flex;gap:8px;align-items:baseline}
+.wrong .no{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.wrong .q{font-family:"Newsreader",serif;font-size:19px;line-height:1.4}
+.wrong .a{font-size:16.5px;color:var(--muted);line-height:1.55}
+.wrong .a b{color:var(--ok);font-family:"Newsreader",serif;font-size:19px;font-weight:500}
+.submit-box{display:flex;flex-direction:column;gap:8px;border:2px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:15px}
+.submit-box .h{font-size:17.5px;font-weight:800;color:var(--accent)}
+.submit-box .note{font-size:16.5px;color:var(--ink);line-height:1.55}
+
+/* ---------- 순위 ---------- */
+.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
+.minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
+.minirank .mh b{font-size:17px;font-weight:800}
+.minirank .mh i{font-style:normal;font-size:14.5px;color:var(--muted)}
+.minirank table.rank td,.minirank table.rank th{padding:8px 7px;font-size:16.5px}
+.minirank table.rank .pt{font-size:18px}
+.minirank table.rank tr.me td{background:var(--accent-soft)}
+.minirank .mine{margin-top:9px;font-size:15.5px;color:var(--muted)}
+.minirank .mine b{color:var(--accent)}
+.tablewrap{overflow-x:auto}
+table.rank{width:100%;border-collapse:collapse;font-size:17.5px}
+table.rank th{text-align:left;font-size:14px;color:var(--muted);font-weight:600;padding:0 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td{padding:11px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rank td.num,table.rank th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.rank .pos{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--muted);width:36px;font-size:18px}
+table.rank tr.top .pos{color:var(--accent)}
+table.rank .who{font-weight:700;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+table.rank .pt{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:19.5px}
+table.rank .when{color:var(--muted);font-size:15px}
+table.rank tr.me{background:var(--accent-soft)}
+table.rank tr.me .who{color:var(--accent)}
+.empty{font-size:17px;color:var(--muted);text-align:center;padding:24px 0;line-height:1.7}
+.toast{background:var(--ok-soft);border:1.5px solid var(--ok);color:var(--ok);border-radius:11px;padding:13px 15px;font-size:17px;font-weight:700;line-height:1.5}
+
+h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-serif;font-weight:700;font-size:19px;letter-spacing:0;color:var(--muted)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.sel .key{background:var(--accent);color:#fff;border-color:var(--accent)}
+.multibar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.multihint{font-size:16px;color:var(--muted);flex:1 1 160px;line-height:1.5}
+.lvrow{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--paper)}
+.lvrow-h{font-size:16px;font-weight:700;color:var(--muted)}
+.lvrow-btns{display:flex;gap:8px;flex-wrap:wrap}
+.lvchip{flex:1 1 90px;font-family:inherit;font-size:17px;font-weight:700;padding:11px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lvchip:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.lvchip.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.lvchip:disabled{opacity:.45;cursor:not-allowed}
+
+.resumebar{display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--accent);background:var(--accent-soft);border-radius:12px;padding:14px}
+.resumebar .h{font-family:"Bricolage Grotesque","IBM Plex Sans KR",sans-serif;font-weight:800;font-size:19px;color:var(--accent)}
+.resumebar .note{font-size:16.5px;color:var(--ink);line-height:1.5}
+.resumebar .row{display:flex;gap:8px;flex-wrap:wrap}
+.resumebar .row .btn{flex:1 1 130px}
+
+/* 조각을 차례대로 눌러 문장 만들기 */
+.orderbox{display:flex;flex-direction:column;gap:12px}
+.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper)}
+.slotline.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.slotline.no{border-style:solid;border-color:var(--no);background:var(--no-soft)}
+.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.slotline .slot.empty{font-family:inherit;font-size:15.5px;color:var(--muted);background:none;border:0;padding:0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.orderbox .multibar{justify-content:flex-end}
+.orderbox .multihint{flex:1 1 100%;margin-bottom:-4px}
+.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s}
+.chip-w:hover:not(:disabled){background:var(--paper);transform:translateY(-1px)}
+.chip-w:active:not(:disabled){transform:translateY(0)}
+.chip-w.used{opacity:.28;border-style:dashed;cursor:default}
+.chip-w:disabled{cursor:default}
+.chip-w,.slotline .slot{touch-action:none;-webkit-user-select:none;user-select:none}
+.slotline .slot[data-i]{cursor:grab}
+.slotline .slot.ph{border:1.5px dashed var(--line-strong);background:var(--paper);color:transparent}
+.chip-w.lifted{opacity:.22}
+.dragghost{position:fixed;z-index:999;margin:0;pointer-events:none;opacity:.96;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.writebox{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.writebox input{flex:1 1 180px;font-family:"Newsreader",Georgia,serif;font-size:22px;padding:12px 14px;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);color:var(--ink)}
+.writebox input:focus{outline:none;border-color:var(--accent)}
+.writebox input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.writebox input.no{border-color:var(--no);background:var(--no-soft)}
+.writebox input:disabled{opacity:1}
+.writebox .btn{flex:0 0 auto}
+.opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">06-06 · 주장·요구·제안 + THAT Level Up · 중3</span></h1>
+    <p class="sub">suggest·demand·insist·order·recommend + that + 주어 + (should) 동사원형 · should 생략 · 수 일치·시제 일치 안 함 · insist와 suggest의 두 뜻 · 문제 160개 · 할 때마다 단계별로 20문제씩 새로 뽑습니다 / 1단계는 한글과 쉬운 영어로 개념을 잡고, 2단계 넓히기와 함정, 3단계 중3 학교 시험형, 4단계에서 전 학년 문법과 함께 아우릅니다</p>
+  </header>
+
+  <div class="rail" id="rail" aria-hidden="true">
+    <div class="seg"><span class="lab">LEVEL 1<em class="pct" id="p1"></em></span><div class="bar"><div class="fill" id="f1"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 2<em class="pct" id="p2"></em></span><div class="bar"><div class="fill" id="f2"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 3<em class="pct" id="p3"></em></span><div class="bar"><div class="fill" id="f3"></div></div></div>
+    <div class="seg"><span class="lab">LEVEL 4<em class="pct" id="p4"></em></span><div class="bar"><div class="fill" id="f4"></div></div></div>
+  </div>
+
+  <!-- 시작 -->
+  <section class="card" id="start">
+    <h2>단계를 골라 도전해 보세요</h2>
+    <p class="lead">단계마다 따로 채점합니다. 문제를 풀면 바로 ○ ✕ 로 알려 주고, 한 단계가 끝나면 <b>틀린 문제만 다시</b> 풀어 마무리합니다. 순위에는 각 단계의 <b>첫 도전 점수</b>만 올라갑니다.</p>
+    <div class="namebar">
+      <span class="h">이름</span>
+      <div class="row">
+        <input type="text" id="nameIn" maxlength="12" autocomplete="off" placeholder="예: 김하늘">
+        <button class="btn small" id="saveName">저장</button>
+      </div>
+      <span class="note" id="nameNote">이름을 저장하면 순위에 점수를 올릴 수 있습니다.</span>
+    </div>
+    <div id="resumeBar" class="hide"></div>
+    <div class="levels" id="levelPick"></div>
+    <div class="actions">
+      <button class="btn ghost" id="openRank">순위 보기</button>
+    </div>
+    <p class="foot">PC에서는 숫자 키 1~5로 답을 고르고, Enter로 다음 문제로 넘어갈 수 있습니다.</p>
+  </section>
+
+  <!-- 개념 -->
+  <section class="card hide" id="learn">
+    <div class="qhead"><span class="qnum" id="lvnum">LEVEL 1</span><span class="chip plain" id="lvtag">개념 익히기</span></div>
+    <div class="concept" id="learnBody"></div>
+    <div class="actions">
+      <button class="btn" id="toQuiz">이해했어요, 문제 풀기</button>
+      <button class="btn ghost" id="learnBack">단계 선택으로</button>
+    </div>
+  </section>
+
+  <!-- 문제 -->
+  <section class="card hide" id="quiz">
+    <div class="qhead">
+      <span class="qnum" id="qnum">1 / 20</span>
+      <span class="chip" id="qlevel">1단계</span>
+      <span class="chip plain" id="qtag"></span>
+    </div>
+    <div class="qbody" id="qbody"></div>
+    <div id="qexp"></div>
+  </section>
+
+  <!-- 결과 -->
+  <section class="card hide" id="result">
+    <h2 id="rtitle">1단계 결과</h2>
+    <div class="score"><span class="big" id="rscore">0</span><span class="of">/ 100점</span></div>
+    <div class="praise"><span class="t" id="rpraise"></span><span class="s" id="rsub"></span></div>
+    <div class="breakdown" id="rbreak"></div>
+    <div id="rnext"></div>
+    <div id="rsubmit"></div>
+    <div id="rrank"></div>
+    <div id="rwrong"></div>
+    <div class="actions" id="ractions"></div>
+  </section>
+
+  <!-- 순위 -->
+  <section class="card hide" id="rank">
+    <div class="subhead">
+      <h2>도전 순위</h2>
+      <button class="btn ghost small" id="clearBtn">기록 초기화</button>
+    </div>
+    <div id="rankToast"></div>
+    <div class="tabs" id="rankTabs">
+      <button class="tab on" data-t="all">종합</button>
+      <button class="tab" data-t="1">1단계</button>
+      <button class="tab" data-t="2">2단계</button>
+      <button class="tab" data-t="3">3단계</button>
+      <button class="tab" data-t="4">4단계</button>
+    </div>
+    <div id="rankBody"></div>
+    <div class="actions">
+      <button class="btn ghost" id="rankHome">단계 선택으로</button>
+    </div>
+    <p class="foot">순위는 이 기기에 저장되며, 각 단계의 첫 도전 점수만 기록됩니다.</p>
+  </section>
+
+  <p class="foot"><img src="/logo.png" alt="꾸메땅" style="display:block;height:56px;width:auto;margin:0 auto 10px;padding:6px 10px;background:#fff;border-radius:10px">국어로 이해하고 푸는 꾸메땅 영문법 Level Up · 06-06 주장·요구·제안 + THAT<br>© 꾸메땅 학습코칭학원 · 무단 복제와 배포를 금합니다.<br>☎ 010.5851.8209</p>
+</div>
+
+
+<div class="modal hide" id="praiseBox" role="dialog" aria-modal="true" aria-labelledby="pmT">
+  <div class="box">
+    <span class="lv" id="pmLv"></span>
+    <span class="sc"><span id="pmSc">0</span><small>/ 100점</small></span>
+    <span class="t" id="pmT"></span>
+    <span class="s" id="pmS"></span>
+    <div class="tally" id="pmTally"></div>
+    <button class="btn" id="pmClose">결과 자세히 보기</button>
+  </div>
+</div>
+
+
+<script>
+"use strict";
+
+/* ===================== 06-06 주장·요구·제안 + THAT Level Up =====================
+   1·2단계 초등 · 3·4단계 중3
+================================================================= */
+
+/* ---------- LEVEL 1 : 아직 일어나지 않은 일 (한글로만) ---------- */
+var L1 = [
+  {type:"n", tag:"개념", q:"‘나는 그가 가야 한다고 제안했다.’에서 그는 갔을까요?",
+   opts:["아직 가지 않았다","갔다","알 수 없다","둘 다 아니다","갔었다"], a:0,
+   exp:"제안은 <b>앞으로 할 일</b>에 대한 말입니다."},
+
+  {type:"n", tag:"개념", q:"‘그가 가야 한다고 제안했다’에서 ‘가야 한다’는 언제의 일일까요?",
+   opts:["앞으로 할 일","지나온 일","지금 하는 일","늘 하는 일","알 수 없다"], a:0,
+   exp:"아직 일어나지 않은 일입니다."},
+
+  {type:"n", tag:"개념", q:"제안·요구·주장·명령이 가진 공통점은?",
+   opts:["아직 일어나지 않은 일을 말한다","지나온 일을 말한다","지금의 일을 말한다","묻는 말이다","공통점이 없다"], a:0,
+   exp:"그래서 영어에서 특별한 꼴을 씁니다."},
+
+  {type:"n", tag:"개념", q:"‘선생님이 우리에게 조용히 하라고 요구하셨다.’에서 요구의 내용은?",
+   opts:["조용히 하라","선생님","우리","요구","없다"], a:0,
+   exp:"아직 하지 않은 일입니다."},
+
+  {type:"n", tag:"개념", q:"‘그는 자기가 옳다고 주장했다.’에서 주장의 내용은?",
+   opts:["자기가 옳다","그","주장","옳다고","없다"], a:0,
+   exp:"다만 이것은 <b>이미 그러한 일</b>입니다."},
+
+  {type:"n", tag:"개념", q:"‘그는 우리가 가야 한다고 주장했다.’와 ‘그는 자기가 옳다고 주장했다.’의 차이는?",
+   opts:["앞은 앞으로 할 일, 뒤는 이미 그러한 일","뜻이 같다","앞이 더 세다","뒤가 더 공손하다","차이가 없다"], a:0,
+   exp:"같은 ‘주장하다’라도 내용이 갈립니다."},
+
+  {type:"n", tag:"개념", q:"‘가야 한다’에 담긴 뜻은?",
+   opts:["마땅히 해야 할 일","이미 한 일","하고 있는 일","할 수 없는 일","없다"], a:0,
+   exp:"영어로는 should가 그 자리를 맡습니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>아직 일어나지 않은 일</b>을 말하는 문장을 모두 고르세요. (여러 개)",
+   opts:["그가 가야 한다고 제안했다","조용히 하라고 요구했다","일찍 오라고 명령했다","그가 갔다고 말했다","그가 옳다고 주장했다"], ans:[0,1,2],
+   exp:"뒤의 둘은 이미 그러한 일입니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>제안·요구·명령</b>에 해당하는 말을 모두 고르세요. (여러 개)",
+   opts:["제안하다","요구하다","명령하다","말하다","보다"], ans:[0,1,2],
+   exp:"권하다·추천하다도 같은 무리입니다."},
+
+  {type:"n", tag:"개념", q:"‘그가 가는 것이 필요하다.’는 어느 쪽일까요?",
+   opts:["아직 일어나지 않은 일","지나온 일","지금의 일","묻는 말","알 수 없다"], a:0,
+   exp:"‘필요하다 · 중요하다’도 같은 무리입니다."},
+
+  {type:"n", tag:"개념", q:"이 무리의 말 뒤에 오는 칸의 끝맺음은?",
+   opts:["‘~해야 한다’로 끝난다","‘~했다’로 끝난다","‘~하고 있다’로 끝난다","‘~일까’로 끝난다","끝맺지 않는다"], a:0,
+   exp:"마땅히 할 일을 말하기 때문입니다."},
+
+  {type:"n", tag:"개념", q:"이 무리를 따로 배우는 까닭은?",
+   opts:["영어에서 동사 모양이 달라지기 때문","우리말이 어렵기 때문","길기 때문","드물기 때문","까닭이 없다"], a:0,
+   exp:"2단계에서 그 꼴을 봅니다."},
+
+  {type:"a", tag:"가려내기", q:"‘나는 그가 쉬어야 한다고 제안했다.’ — 그는 쉬었을까요?",
+   opts:["아직 쉬지 않았다","쉬었다","알 수 없다","둘 다 아니다","쉬고 있다"], a:0,
+   exp:"앞으로 할 일입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그는 자기가 결백하다고 주장했다.’ — 앞으로 할 일일까요?",
+   opts:["아니다 — 이미 그러한 일","그렇다","알 수 없다","둘 다","묻는 말이다"], a:0,
+   exp:"사실을 말하는 주장입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘의사가 그에게 담배를 끊으라고 권했다.’에서 권한 내용은?",
+   opts:["담배를 끊는 것","의사","그","권했다","없다"], a:0,
+   exp:"아직 하지 않은 일입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그 일을 당장 하라고 명령했다.’는 어느 무리일까요?",
+   opts:["명령 — 앞으로 할 일","사실 진술","물음","감탄","없다"], a:0,
+   exp:"요구·제안과 같은 무리입니다."},
+
+  {type:"a", tag:"가려내기", q:"다음 중 무리가 <b>다른</b> 것은?",
+   opts:["그가 왔다고 말했다","그가 와야 한다고 제안했다","그가 와야 한다고 요구했다","그가 와야 한다고 명령했다","그가 오는 것이 필요하다"], a:0,
+   exp:"이미 일어난 일을 전하는 말입니다."},
+
+  {type:"a", tag:"가려내기", q:"이 무리인지 가리는 방법으로 알맞은 것은?",
+   opts:["뒤 칸이 ‘~해야 한다’로 읽히는지 본다","길이를 센다","쉼표를 센다","소리를 듣는다","가릴 수 없다"], a:0,
+   exp:"‘해야 한다’가 들어가면 이 무리입니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘나는 그가 쉬어야 한다고 제안했다.’가 되도록 차례를 놓으세요.",
+   parts:["나는","그가 쉬어야 한다고","제안했다"],
+   exp:"아직 일어나지 않은 일입니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘의사가 그에게 담배를 끊으라고 권했다.’가 되도록 차례를 놓으세요.",
+   parts:["의사가","그에게 담배를 끊으라고","권했다"],
+   exp:"권하다도 같은 무리입니다."}
+];
+
+/* ---------- LEVEL 1 더하기 ---------- */
+var X1 = [
+  {type:"n", tag:"개념", q:"‘요구하다’와 ‘말하다’의 차이는?",
+   opts:["앞은 앞으로 할 일, 뒤는 그냥 전하는 말","뜻이 같다","앞이 더 공손하다","뒤가 더 짧다","차이가 없다"], a:0,
+   exp:"무리가 다릅니다."},
+
+  {type:"n", tag:"개념", q:"‘권하다 · 추천하다’는 어느 무리일까요?",
+   opts:["제안 무리 — 앞으로 할 일","사실 진술","물음","감탄","없다"], a:0,
+   exp:"영어의 recommend입니다."},
+
+  {type:"n", tag:"개념", q:"‘~하는 것이 중요하다 · 필요하다’는 어느 무리일까요?",
+   opts:["앞으로 할 일을 말하는 무리","사실 진술","물음","감탄","없다"], a:0,
+   exp:"형용사로 된 같은 무리입니다."},
+
+  {type:"n", tag:"개념", q:"‘그가 거기 있어야 한다’와 ‘그가 거기 있다’의 차이는?",
+   opts:["앞은 마땅히 할 일, 뒤는 사실","뜻이 같다","앞이 더 짧다","뒤가 더 공손하다","차이가 없다"], a:0,
+   exp:"영어 동사 모양이 갈립니다."},
+
+  {type:"n", tag:"개념", q:"‘고집하다’는 늘 앞으로 할 일을 말할까요?",
+   opts:["아니다 — 사실을 우길 때도 쓴다","그렇다","늘 사실이다","묻는 말이다","알 수 없다"], a:0,
+   exp:"insist의 두 뜻입니다."},
+
+  {type:"n", tag:"개념", q:"‘그는 자기가 돈을 내겠다고 고집했다.’는 어느 쪽일까요?",
+   opts:["앞으로 할 일","이미 한 일","지금 하는 일","묻는 말","알 수 없다"], a:0,
+   exp:"아직 내지 않았습니다."},
+
+  {type:"n", tag:"개념", q:"‘그는 자기가 돈을 냈다고 고집했다.’는 어느 쪽일까요?",
+   opts:["이미 한 일 — 사실 주장","앞으로 할 일","지금 하는 일","묻는 말","알 수 없다"], a:0,
+   exp:"같은 ‘고집하다’라도 다릅니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>제안·요구·명령</b> 무리의 말을 모두 고르세요. (여러 개)",
+   opts:["권하다","명령하다","요청하다","생각하다","믿다"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 다룹니다."},
+
+  {type:"n", tag:"개념", multi:true, q:"<b>사실</b>을 전하는 말을 모두 고르세요. (여러 개)",
+   opts:["말하다","생각하다","알다","제안하다","명령하다"], ans:[0,1,2],
+   exp:"뒤의 둘은 앞으로 할 일을 말합니다."},
+
+  {type:"n", tag:"개념", q:"이 무리의 말 뒤 칸에서 때<span class=gl>(현재·과거·미래)</span>를 따로 맞출까요?",
+   opts:["따로 맞추지 않는다 — 늘 ‘해야 한다’ 꼴","현재로 맞춘다","과거로 맞춘다","미래로 맞춘다","알 수 없다"], a:0,
+   exp:"영어에서도 시제 일치를 하지 않습니다."},
+
+  {type:"n", tag:"개념", q:"‘그는 어제 그가 가야 한다고 제안했다.’에서 ‘가야 한다’를 ‘갔어야 했다’로 바꾸면?",
+   opts:["뜻이 달라진다","같은 뜻이다","더 공손하다","더 짧다","알 수 없다"], a:0,
+   exp:"제안의 내용은 앞으로 할 일이어야 합니다."},
+
+  {type:"n", tag:"개념", q:"이 무리를 알아 두면 좋은 점은?",
+   opts:["영어에서 동사 모양을 틀리지 않는다","문장이 짧아진다","높임말이 된다","묻는 말이 된다","좋은 점이 없다"], a:0,
+   exp:"시험에 자주 나오는 자리입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그는 우리가 일찍 떠나야 한다고 고집했다.’ — 떠났을까요?",
+   opts:["아직 떠나지 않았다","떠났다","알 수 없다","둘 다 아니다","떠나고 있다"], a:0,
+   exp:"앞으로 할 일입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그는 우리가 일찍 떠났다고 고집했다.’ — 떠났을까요?",
+   opts:["떠났다고 우기고 있다","떠나지 않았다","알 수 없다","둘 다 아니다","떠날 것이다"], a:0,
+   exp:"사실을 주장하는 쪽입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그 규칙을 지키는 것이 꼭 필요하다.’는 어느 무리일까요?",
+   opts:["앞으로 할 일","사실 진술","물음","감탄","없다"], a:0,
+   exp:"형용사로 된 같은 무리입니다."},
+
+  {type:"a", tag:"가려내기", q:"‘그가 정직하다는 것은 분명하다.’는 어느 무리일까요?",
+   opts:["사실 진술","앞으로 할 일","물음","감탄","없다"], a:0,
+   exp:"‘분명하다’는 사실을 말합니다."},
+
+  {type:"a", tag:"가려내기", q:"다음 중 <b>앞으로 할 일</b>을 말하는 것은?",
+   opts:["그가 쉬는 것이 중요하다","그가 쉰 것이 분명하다","그가 쉬었다는 것이 사실이다","그가 쉬고 있다","그가 쉬었다"], a:0,
+   exp:"‘중요하다’는 마땅히 할 일을 말합니다."},
+
+  {type:"a", tag:"가려내기", q:"다음 중 <b>사실</b>을 말하는 것은?",
+   opts:["그가 왔다는 것이 분명하다","그가 와야 한다고 제안했다","그가 오는 것이 필요하다","그가 오라고 명령했다","그가 오기를 요구했다"], a:0,
+   exp:"이미 일어난 일입니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘그는 우리가 일찍 떠나야 한다고 고집했다.’가 되도록 차례를 놓으세요.",
+   parts:["그는","우리가 일찍 떠나야 한다고","고집했다"],
+   exp:"앞으로 할 일입니다."},
+
+  {type:"a", tag:"차례 놓기", order:true, q:"‘그 규칙을 지키는 것이 꼭 필요하다.’가 되도록 차례를 놓으세요.",
+   parts:["그 규칙을","지키는 것이","꼭 필요하다"],
+   exp:"형용사로 된 같은 무리입니다."}
+];
+
+/* ---------- LEVEL 2 : 영어 꼴 만들기 ---------- */
+var L2 = [
+  {type:"n", tag:"덩어리 익히기", q:"‘제안하다’를 영어로 하면?",
+   opts:["suggest","say","think","know","believe"], a:0,
+   exp:"propose도 같은 뜻입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘요구하다’를 영어로 하면?",
+   opts:["demand","say","think","know","believe"], a:0,
+   exp:"request도 같은 무리입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘주장하다 · 고집하다’를 영어로 하면?",
+   opts:["insist","say","think","know","believe"], a:0,
+   exp:"두 가지 뜻이 있습니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘명령하다’를 영어로 하면?",
+   opts:["order","say","think","know","believe"], a:0,
+   exp:"command도 같은 뜻입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘권하다 · 추천하다’를 영어로 하면?",
+   opts:["recommend","say","think","know","believe"], a:0,
+   exp:"advise도 같은 무리입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"이 무리의 동사 뒤에 오는 꼴은?",
+   opts:["that + 주어 + (should) + 동사원형","that + 주어 + 과거형","to부정사만","-ing만","아무것도 안 온다"], a:0,
+   exp:"should는 자주 생략합니다."},
+
+  {type:"n", tag:"덩어리 익히기", multi:true, q:"<b>제안·요구·주장·명령</b> 동사를 모두 고르세요. (여러 개)",
+   opts:["suggest","demand","order","say","know"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 전합니다."},
+
+  {type:"a", tag:"모양 고르기", q:"I suggested that he ___ early.",
+   opts:["(should) leave","leaves","left","leaving","to leave"], a:0,
+   exp:"should + 동사원형, 또는 동사원형만 씁니다."},
+
+  {type:"a", tag:"모양 고르기", q:"He demanded that she ___ the truth.",
+   opts:["(should) tell","tells","told","telling","to tell"], a:0,
+   exp:"같은 꼴입니다."},
+
+  {type:"a", tag:"모양 고르기", q:"The doctor recommended that he ___ smoking.",
+   opts:["(should) stop","stops","stopped","stopping","to stop"], a:0,
+   exp:"recommend도 같은 무리입니다."},
+
+  {type:"a", tag:"모양 고르기", q:"The teacher ordered that we ___ quiet.",
+   opts:["(should) be","are","were","being","to be"], a:0,
+   exp:"be동사도 동사원형 be를 씁니다."},
+
+  {type:"a", tag:"모양 고르기", q:"should를 생략하면 남는 것은?",
+   opts:["동사원형","과거형","-ing","to부정사","아무것도 안 남는다"], a:0,
+   exp:"이것이 시험에서 묻는 자리입니다."},
+
+  {type:"a", tag:"모양 고르기", q:"‘I suggested that he leaves early.’가 틀린 까닭은?",
+   opts:["동사원형 leave를 써야 하기 때문","suggested가 틀려서","that이 틀려서","early가 틀려서","틀리지 않았다"], a:0,
+   exp:"-s를 붙이지 않습니다."},
+
+  {type:"a", tag:"모양 고르기", multi:true, q:"바른 문장을 모두 고르세요. (여러 개)",
+   opts:["I suggested that he leave early.","I suggested that he should leave early.","He demanded that she tell the truth.","I suggested that he leaves early.","He demanded that she told the truth."], ans:[0,1,2],
+   exp:"뒤의 둘은 꼴이 틀렸습니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"She insisted that we ___ at once.",
+   opts:["(should) go","goes","went","going","to go"], a:0,
+   exp:"앞으로 할 일을 고집했습니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"They requested that the meeting ___ postponed.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"수동태도 be + 과거분사로 씁니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"It is necessary that he ___ here on time.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"‘필요하다’도 같은 무리입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["He ordered that she goes home.","He ordered that she go home.","He ordered that she should go home.","She insisted that we go at once.","It is necessary that he be here."], a:0,
+   exp:"동사원형 go를 써야 합니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 그가 일찍 떠나야 한다고 제안했다.’가 되도록 차례를 놓으세요.",
+   parts:["I suggested","that he","(should) leave","early."],
+   exp:"should는 생략할 수 있습니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 그녀가 사실을 말해야 한다고 요구했다.’가 되도록 차례를 놓으세요.",
+   parts:["He demanded","that she","tell","the truth."],
+   exp:"동사원형 tell입니다."}
+];
+
+/* ---------- LEVEL 2 더하기 ---------- */
+var X2 = [
+  {type:"n", tag:"덩어리 익히기", q:"‘요청하다’를 영어로 하면?",
+   opts:["request","say","think","know","believe"], a:0,
+   exp:"demand보다 부드러운 말입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘충고하다’를 영어로 하면?",
+   opts:["advise","say","think","know","believe"], a:0,
+   exp:"recommend와 같은 무리입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘제의하다’를 영어로 하면?",
+   opts:["propose","say","think","know","believe"], a:0,
+   exp:"suggest와 비슷합니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"이 무리를 외우는 머리글자로 흔히 쓰는 것은?",
+   opts:["주장·요구·제안·명령","현재·과거·미래","주어·동사·목적어","하나·둘·셋","없다"], a:0,
+   exp:"네 갈래로 묶어 두면 떠올리기 쉽습니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘It is important that ~’ 뒤에도 같은 꼴을 쓸까요?",
+   opts:["쓴다 — 동사원형","쓰지 않는다","과거형을 쓴다","-ing를 쓴다","알 수 없다"], a:0,
+   exp:"형용사로 된 같은 무리입니다."},
+
+  {type:"n", tag:"덩어리 익히기", q:"‘It is a pity that ~’ 뒤에도 동사원형을 쓸까요?",
+   opts:["쓰지 않는다 — 사실을 말하기 때문","쓴다","때에 따라 다르다","묻는 말이라서 안 쓴다","알 수 없다"], a:0,
+   exp:"‘안타깝다’는 이미 일어난 일에 대한 말입니다."},
+
+  {type:"n", tag:"덩어리 익히기", multi:true, q:"뒤에 <b>동사원형</b>을 쓰는 형용사를 모두 고르세요. (여러 개)",
+   opts:["necessary","important","essential","clear","true"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 말합니다."},
+
+  {type:"a", tag:"모양 고르기", q:"He advised that she ___ a doctor.",
+   opts:["(should) see","sees","saw","seeing","to see"], a:0,
+   exp:"advise도 같은 무리입니다."},
+
+  {type:"a", tag:"모양 고르기", q:"They proposed that the rule ___ changed.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"수동태는 be + 과거분사입니다."},
+
+  {type:"a", tag:"모양 고르기", q:"It is essential that everyone ___ on time.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"everyone이 주어여도 be를 씁니다."},
+
+  {type:"a", tag:"모양 고르기", q:"이 꼴에서 주어가 셋째 사람 하나여도 -s를 붙일까요?",
+   opts:["붙이지 않는다","붙인다","때에 따라 다르다","과거형을 쓴다","알 수 없다"], a:0,
+   exp:"수 일치를 하지 않습니다."},
+
+  {type:"a", tag:"모양 고르기", q:"이 꼴에서 앞 동사가 과거면 뒤도 과거로 맞출까요?",
+   opts:["맞추지 않는다","맞춘다","때에 따라 다르다","미래로 맞춘다","알 수 없다"], a:0,
+   exp:"시제 일치를 하지 않습니다."},
+
+  {type:"a", tag:"모양 고르기", q:"부정할 때 not은 어디에 넣을까요?",
+   opts:["동사원형 앞","동사원형 뒤","that 앞","문장 끝","넣지 않는다"], a:0,
+   exp:"that he <b>not</b> go 처럼 씁니다."},
+
+  {type:"a", tag:"모양 고르기", multi:true, q:"바른 문장을 모두 고르세요. (여러 개)",
+   opts:["It is important that he be here.","He advised that she see a doctor.","They proposed that the rule be changed.","It is important that he is here on duty.","He advised that she sees a doctor."], ans:[0,1,2],
+   exp:"뒤의 둘은 꼴이 틀렸습니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"The judge ordered that he ___ released.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"수동태 be + 과거분사입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"I suggest that she ___ go alone.",
+   opts:["not","doesn’t","didn’t","isn’t","없다"], a:0,
+   exp:"not은 동사원형 앞에 옵니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"It is necessary that the work ___ finished today.",
+   opts:["(should) be","is","was","being","to be"], a:0,
+   exp:"수동태도 같은 꼴입니다."},
+
+  {type:"v", tag:"문장에 넣기", q:"다음 중 바른 문장은?",
+   opts:["I suggest that she not go alone.","I suggest that she doesn’t go alone.","I suggest that she not goes alone.","I suggest that she didn’t go alone.","I suggest that she isn’t go alone."], a:0,
+   exp:"not + 동사원형입니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘모두가 제시간에 오는 것이 꼭 필요하다.’가 되도록 차례를 놓으세요.",
+   parts:["It is essential","that everyone","be","on time."],
+   exp:"동사원형 be를 씁니다."},
+
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 그녀가 혼자 가지 않기를 제안한다.’가 되도록 차례를 놓으세요.",
+   parts:["I suggest","that she","not go","alone."],
+   exp:"not은 동사원형 앞입니다."}
+];
+
+/* ---------- LEVEL 3 : 중3 학교 시험형 ---------- */
+var L3 = [
+  {type:"n", tag:"SHOULD 생략", q:"‘I suggested that he should leave.’에서 should를 빼면?",
+   opts:["that he leave — 동사원형만 남는다","that he leaves","that he left","that he leaving","뺄 수 없다"], a:0,
+   exp:"<b>동사원형</b>이 남는 것이 핵심입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"should를 뺀 꼴에서 틀리기 쉬운 곳은?",
+   opts:["-s나 과거형을 붙이는 것","that을 빼는 것","주어를 빼는 것","쉼표","없다"], a:0,
+   exp:"시험이 노리는 자리입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘He demanded that she tells the truth.’에서 고쳐야 할 말은?",
+   opts:["tells → tell","demanded → demands","that → what","she → her","고칠 것이 없다"], a:0,
+   exp:"동사원형입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘He ordered that she went home.’에서 고쳐야 할 말은?",
+   opts:["went → go","ordered → orders","that → which","she → her","고칠 것이 없다"], a:0,
+   exp:"시제 일치를 하지 않습니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘It is necessary that he is here.’에서 고쳐야 할 말은?",
+   opts:["is → be","necessary → necessity","that → what","he → him","고칠 것이 없다"], a:0,
+   exp:"동사원형 be입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"should를 넣은 꼴과 뺀 꼴은?",
+   opts:["둘 다 바르다","넣은 쪽만 바르다","뺀 쪽만 바르다","둘 다 틀리다","알 수 없다"], a:0,
+   exp:"뜻도 같습니다."},
+
+  {type:"n", tag:"SHOULD 생략", multi:true, q:"바른 문장을 모두 고르세요. (여러 개)",
+   opts:["He demanded that she tell the truth.","He demanded that she should tell the truth.","It is necessary that he be here.","He demanded that she tells the truth.","It is necessary that he is here on duty."], ans:[0,1,2],
+   exp:"뒤의 둘은 꼴이 틀렸습니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘He insisted that he was innocent.’의 뜻은?",
+   opts:["자기가 결백하다고 주장했다 — 사실","결백해야 한다고 요구했다","결백할 것이다","결백했어야 했다","뜻이 없다"], a:0,
+   exp:"사실을 주장할 때는 동사원형을 쓰지 않습니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘He insisted that she go at once.’의 뜻은?",
+   opts:["그녀가 당장 가야 한다고 고집했다 — 앞으로 할 일","그녀가 갔다고 주장했다","그녀가 갈 것이다","그녀가 갔어야 했다","뜻이 없다"], a:0,
+   exp:"요구이므로 동사원형입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"insist 뒤의 동사 모양을 정하는 것은?",
+   opts:["내용이 사실인지, 앞으로 할 일인지","주어","길이","쉼표","정해지지 않는다"], a:0,
+   exp:"뜻을 보고 가립니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘The smile suggested that he was happy.’의 뜻은?",
+   opts:["미소는 그가 행복하다는 것을 보여 주었다 — 사실","행복해야 한다고 제안했다","행복할 것이다","행복했어야 했다","뜻이 없다"], a:0,
+   exp:"suggest가 ‘보여 주다 · 암시하다’로 쓰였습니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"suggest가 ‘암시하다’로 쓰이면 뒤의 동사는?",
+   opts:["때에 맞춰 보통대로 쓴다","늘 동사원형","늘 과거형","늘 -ing","쓰지 않는다"], a:0,
+   exp:"제안이 아니기 때문입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘He insisted that she went there.’는 맞을까요?",
+   opts:["맞다 — 그녀가 갔다고 주장한 것","틀렸다 — go로","틀렸다 — goes로","틀렸다 — going으로","알 수 없다"], a:0,
+   exp:"사실을 주장하는 쪽입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", multi:true, q:"<b>동사원형</b>을 써야 하는 문장을 모두 고르세요. (여러 개)",
+   opts:["He insisted that she ___ at once. (가야 한다)","I suggest that he ___ early. (떠나야 한다)","They demanded that it ___ changed. (바뀌어야 한다)","He insisted that he ___ innocent. (결백하다)","The smile suggested that he ___ happy. (행복하다)"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 말합니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘I suggested that he goes to the doctor.’를 바르게 고친 것은?",
+   opts:["I suggested that he go to the doctor.","I suggested that he went to the doctor.","I suggested that he going to the doctor.","I suggested that he to go to the doctor.","고칠 것이 없다"], a:0,
+   exp:"제안이므로 동사원형입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘It is important that she is on time.’을 바르게 고친 것은?",
+   opts:["It is important that she be on time.","It is important that she was on time.","It is important that she being on time.","It is important that she to be on time.","고칠 것이 없다"], a:0,
+   exp:"‘중요하다’는 마땅히 할 일을 말합니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘He insisted that she goes with him yesterday.’의 바른 뜻을 살리려면?",
+   opts:["went로 고친다 — 사실 주장","go로 고친다","going으로 고친다","to go로 고친다","고칠 것이 없다"], a:0,
+   exp:"yesterday가 있으므로 지난 사실입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["They demanded that he returns the money.","They demanded that he return the money.","They demanded that he should return the money.","He insisted that he was right.","It is essential that she be here."], a:0,
+   exp:"요구이므로 동사원형입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘그들은 그가 돈을 돌려줘야 한다고 요구했다.’가 되도록 차례를 놓으세요.",
+   parts:["They demanded","that he","return","the money."],
+   exp:"동사원형 return입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘그는 자기가 결백하다고 주장했다.’가 되도록 차례를 놓으세요.",
+   parts:["He insisted","that he","was","innocent."],
+   exp:"사실 주장이므로 was입니다."}
+];
+
+/* ---------- LEVEL 3 더하기 ---------- */
+var X3 = [
+  {type:"n", tag:"SHOULD 생략", q:"‘They requested that the door be locked.’에서 be는?",
+   opts:["should가 생략된 동사원형","현재형","과거형","-ing","to부정사"], a:0,
+   exp:"수동태의 be입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘He recommended that she takes a rest.’에서 고쳐야 할 말은?",
+   opts:["takes → take","recommended → recommends","that → what","she → her","고칠 것이 없다"], a:0,
+   exp:"권하는 말이므로 동사원형입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘I demand that he apologizes.’에서 고쳐야 할 말은?",
+   opts:["apologizes → apologize","demand → demands","that → which","he → him","고칠 것이 없다"], a:0,
+   exp:"요구이므로 동사원형입니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"이 꼴에서 쓰지 <b>않는</b> 모양은?",
+   opts:["-s가 붙은 현재형과 과거형","동사원형","should + 동사원형","be동사 be","없다"], a:0,
+   exp:"두 가지만 바릅니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"이 꼴이 쓰이는 까닭은?",
+   opts:["아직 일어나지 않은 일을 말하기 때문","짧게 쓰려고","공손하려고","묻는 말이라서","까닭이 없다"], a:0,
+   exp:"사실이 아니라 바람이기 때문입니다."},
+
+  {type:"n", tag:"SHOULD 생략", multi:true, q:"뒤에 <b>동사원형</b>을 쓰는 동사를 모두 고르세요. (여러 개)",
+   opts:["suggest(제안)","demand","recommend","say","know"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 전합니다."},
+
+  {type:"n", tag:"SHOULD 생략", q:"‘It is strange that he should say so.’에서 should는?",
+   opts:["놀람을 나타내는 should","생략해도 되는 should","없는 should","가정의 should","뜻이 없다"], a:0,
+   exp:"‘~하다니’라는 느낌을 보탭니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘The evidence suggests that he is guilty.’의 뜻은?",
+   opts:["증거는 그가 유죄임을 보여 준다","유죄여야 한다고 제안한다","유죄일 것이다","유죄였어야 했다","뜻이 없다"], a:0,
+   exp:"암시의 suggest입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘I suggest that he be more careful.’의 뜻은?",
+   opts:["더 조심해야 한다고 제안한다","조심스럽다고 보여 준다","조심할 것이다","조심했어야 했다","뜻이 없다"], a:0,
+   exp:"제안의 suggest입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"suggest 뒤의 동사 모양을 정하는 차례는?",
+   opts:["제안인지 암시인지 뜻을 먼저 본다","길이를 센다","주어를 본다","쉼표를 본다","차례가 없다"], a:0,
+   exp:"뜻이 모양을 정합니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘He insisted on going.’처럼 on을 쓰면?",
+   opts:["뒤에 동명사가 온다","that절이 온다","동사원형이 온다","과거형이 온다","쓸 수 없다"], a:0,
+   exp:"insist on + -ing 꼴입니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘suggest’ 뒤에 to부정사를 쓸 수 있을까요?",
+   opts:["쓸 수 없다 — that절이나 -ing를 쓴다","쓸 수 있다","때에 따라 다르다","과거만 된다","알 수 없다"], a:0,
+   exp:"suggest to go ✕ · suggest going ○"},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", q:"‘I suggested him to go.’를 바르게 고친 것은?",
+   opts:["I suggested that he go.","I suggested him go.","I suggested to him going.","I suggested he to go.","고칠 것이 없다"], a:0,
+   exp:"suggest는 ‘사람 + to부정사’를 받지 않습니다."},
+
+  {type:"a", tag:"INSIST와 SUGGEST의 두 뜻", multi:true, q:"바른 문장을 모두 고르세요. (여러 개)",
+   opts:["I suggested that he go.","I suggested going together.","He insisted on going.","I suggested him to go.","He insisted to go."], ans:[0,1,2],
+   exp:"뒤의 둘은 꼴이 틀렸습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘He recommended me to take a rest.’를 바르게 고친 것은?",
+   opts:["He recommended that I take a rest.","He recommended me take a rest.","He recommended to me taking a rest.","He recommended I to take a rest.","고칠 것이 없다"], a:0,
+   exp:"recommend도 that절을 받습니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘It is necessary that everyone wears a helmet.’을 바르게 고친 것은?",
+   opts:["It is necessary that everyone wear a helmet.","It is necessary that everyone wore a helmet.","It is necessary that everyone wearing a helmet.","It is necessary everyone to wear a helmet now.","고칠 것이 없다"], a:0,
+   exp:"동사원형입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"‘The doctor advised that he stops smoking.’을 바르게 고친 것은?",
+   opts:["The doctor advised that he stop smoking.","The doctor advised that he stopped smoking.","The doctor advised that he stopping smoking.","The doctor advised he to stop smoking.","고칠 것이 없다"], a:0,
+   exp:"충고이므로 동사원형입니다."},
+
+  {type:"v", tag:"고치기와 배열", q:"다음 중 바른 문장은?",
+   opts:["The evidence suggests that he is guilty.","The evidence suggests that he be guilty.","The evidence suggest that he is guilty.","The evidence suggests he to be guilty.","The evidence suggesting that he is guilty."], a:0,
+   exp:"암시이므로 보통대로 씁니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘의사는 그가 담배를 끊어야 한다고 충고했다.’가 되도록 차례를 놓으세요.",
+   parts:["The doctor advised","that he","stop","smoking."],
+   exp:"동사원형 stop입니다."},
+
+  {type:"v", tag:"고치기와 배열", order:true, q:"‘증거는 그가 유죄임을 보여 준다.’가 되도록 차례를 놓으세요.",
+   parts:["The evidence","suggests","that he","is guilty."],
+   exp:"암시의 suggest입니다."}
+];
+
+/* ---------- LEVEL 4 : 전 학년 아우르기 ---------- */
+var L4 = [
+  {type:"n", tag:"형용사와 명사 구문", q:"‘It is necessary that ~’처럼 동사원형을 부르는 형용사를 모두 묶으면?",
+   opts:["necessary · important · essential · natural","clear · true · obvious","happy · sad","big · small","없다"], a:0,
+   exp:"‘마땅히 해야 한다’는 뜻을 담은 형용사입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"‘It is clear that he is right.’에서 동사원형을 쓰지 않는 까닭은?",
+   opts:["사실을 말하기 때문","clear가 짧아서","that 때문","he 때문","까닭이 없다"], a:0,
+   exp:"‘분명하다’는 이미 그러한 일입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"‘his suggestion that we leave early’에서 leave는?",
+   opts:["should가 생략된 동사원형","현재형","과거형","-ing","to부정사"], a:0,
+   exp:"명사 suggestion 뒤에서도 같은 꼴을 씁니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"동사 suggest의 명사형은?",
+   opts:["suggestion","suggesting","suggestive","suggested","없다"], a:0,
+   exp:"demand → demand, propose → proposal입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"명사 뒤의 that절에서도 동사원형을 쓸까요?",
+   opts:["제안·요구의 뜻이면 쓴다","쓰지 않는다","늘 쓴다","과거형을 쓴다","알 수 없다"], a:0,
+   exp:"the demand that he leave 처럼요."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"‘It is natural that he (should) be angry.’에서 should의 느낌은?",
+   opts:["‘~하다니 · ~하는 것이’ 하는 느낌을 보탠다","뜻이 없다","부정이다","물음이다","알 수 없다"], a:0,
+   exp:"놀람이나 감정을 보태기도 합니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", multi:true, q:"뒤에 <b>동사원형</b>을 부르는 말을 모두 고르세요. (여러 개)",
+   opts:["necessary","essential","the demand","clear","true"], ans:[0,1,2],
+   exp:"뒤의 둘은 사실을 말합니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘I suggested that he leave early.’를 -ing로 바꾸면?",
+   opts:["I suggested leaving early.","I suggested him to leave early.","I suggested to leave early.","I suggested he leaving early.","바꿀 수 없다"], a:0,
+   exp:"다만 누가 떠나는지는 흐려집니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He demanded that she tell the truth.’를 다른 꼴로 바꾸면?",
+   opts:["He demanded the truth from her.","He demanded her to tell the truth.","He demanded to her telling the truth.","He demanded she telling the truth.","바꿀 수 없다"], a:0,
+   exp:"demand는 ‘사람 + to부정사’를 받지 않습니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He advised that she see a doctor.’를 다른 꼴로 바꾸면?",
+   opts:["He advised her to see a doctor.","He advised that she to see a doctor.","He advised she seeing a doctor.","He advised to her see a doctor.","바꿀 수 없다"], a:0,
+   exp:"advise는 ‘사람 + to부정사’를 받습니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘사람 + to부정사’를 받는 동사와 받지 않는 동사를 가르면?",
+   opts:["advise·order는 받고, suggest·demand는 받지 않는다","모두 받는다","모두 받지 않는다","길이로 가린다","가릴 수 없다"], a:0,
+   exp:"시험에서 자주 묻는 자리입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He ordered her to leave.’는 맞을까요?",
+   opts:["맞다 — order는 받는다","틀렸다","때에 따라 다르다","과거만 된다","알 수 없다"], a:0,
+   exp:"order that she leave도 됩니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He suggested her to leave.’는 맞을까요?",
+   opts:["틀렸다 — that절이나 -ing를 쓴다","맞다","때에 따라 다르다","과거만 된다","알 수 없다"], a:0,
+   exp:"suggest는 받지 않습니다."},
+
+  {type:"a", tag:"바꿔 쓰기", multi:true, q:"‘사람 + to부정사’를 받는 동사를 모두 고르세요. (여러 개)",
+   opts:["advise","order","ask","suggest","demand"], ans:[0,1,2],
+   exp:"뒤의 둘은 받지 않습니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["His suggestion that we leave early was good.","His suggestion that we left early was good.","His suggestion that we leaving early was good.","His suggestion we to leave early was good.","His suggestion what we leave early was good."], a:0,
+   exp:"명사 뒤에서도 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘It is strange that he should say so.’의 뜻은?",
+   opts:["그가 그런 말을 하다니 이상하다","그가 그렇게 말해야 한다","그가 그렇게 말할 것이다","그가 그렇게 말했어야 했다","뜻이 없다"], a:0,
+   exp:"놀람을 나타내는 should입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘I suggest that we not waste time.’에서 not의 자리는?",
+   opts:["동사원형 앞 — 바르다","동사원형 뒤로 가야 한다","that 앞으로 가야 한다","문장 끝으로 가야 한다","없애야 한다"], a:0,
+   exp:"부정은 not + 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["I suggested her to leave early.","I suggested that she leave early.","I suggested leaving early.","He advised her to leave early.","He ordered her to leave early."], a:0,
+   exp:"suggest는 ‘사람 + to부정사’를 받지 않습니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘우리가 일찍 떠나자는 그의 제안은 좋았다.’가 되도록 차례를 놓으세요.",
+   parts:["His suggestion","that we","leave early","was good."],
+   exp:"명사 뒤에서도 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘나는 우리가 시간을 낭비하지 않기를 제안한다.’가 되도록 차례를 놓으세요.",
+   parts:["I suggest","that we","not waste","time."],
+   exp:"not + 동사원형입니다."}
+];
+
+/* ---------- LEVEL 4 더하기 ---------- */
+var X4 = [
+  {type:"n", tag:"형용사와 명사 구문", q:"‘the proposal that the rule be changed’에서 be는?",
+   opts:["should가 생략된 동사원형","현재형","과거형","-ing","to부정사"], a:0,
+   exp:"명사 proposal 뒤의 that절입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"‘It is desirable that ~’ 뒤의 동사 모양은?",
+   opts:["동사원형","현재형","과거형","-ing","to부정사"], a:0,
+   exp:"‘바람직하다’도 같은 무리입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"‘It is surprising that ~’ 뒤에는?",
+   opts:["should를 넣어 놀람을 보태기도 한다","늘 동사원형","늘 과거형","늘 -ing","아무것도 안 온다"], a:0,
+   exp:"‘~하다니 놀랍다’는 뜻입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"동사 demand의 명사형은?",
+   opts:["demand","demanding","demandation","demanded","없다"], a:0,
+   exp:"모양이 같습니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"동사 propose의 명사형은?",
+   opts:["proposal","proposing","proposition only","proposed","없다"], a:0,
+   exp:"the proposal that ~ 꼴로 씁니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", multi:true, q:"뒤에 that + 동사원형을 받는 <b>명사</b>를 모두 고르세요. (여러 개)",
+   opts:["suggestion","demand","proposal","table","river"], ans:[0,1,2],
+   exp:"제안·요구의 뜻을 가진 명사입니다."},
+
+  {type:"n", tag:"형용사와 명사 구문", q:"이 구문을 영국식으로 쓸 때의 차이는?",
+   opts:["should를 그대로 두는 일이 많다","동사원형만 쓴다","과거형을 쓴다","-ing를 쓴다","차이가 없다"], a:0,
+   exp:"둘 다 바른 영어입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He insisted that we go.’를 on으로 바꾸면?",
+   opts:["He insisted on our going.","He insisted on we go.","He insisted on to go.","He insisted on went.","바꿀 수 없다"], a:0,
+   exp:"on 뒤에는 소유격 + 동명사가 옵니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He recommended that she rest.’를 -ing로 바꾸면?",
+   opts:["He recommended resting.","He recommended to rest.","He recommended her to resting.","He recommended she resting.","바꿀 수 없다"], a:0,
+   exp:"recommend + -ing도 됩니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘ask’는 ‘사람 + to부정사’를 받을까요?",
+   opts:["받는다 — ask him to go","받지 않는다","과거만 된다","that절만 받는다","알 수 없다"], a:0,
+   exp:"ask that he go도 됩니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He asked that she come early.’는 맞을까요?",
+   opts:["맞다 — 요청이므로 동사원형","틀렸다 — comes로","틀렸다 — came으로","틀렸다 — coming으로","알 수 없다"], a:0,
+   exp:"ask도 같은 무리입니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"‘He asked me where I lived.’에서 lived를 쓴 까닭은?",
+   opts:["물음이라 보통의 시제 일치를 하기 때문","요청이 아니기 때문","짧아서","쉼표 때문","까닭이 없다"], a:0,
+   exp:"ask가 ‘묻다’로 쓰이면 다릅니다."},
+
+  {type:"a", tag:"바꿔 쓰기", q:"ask의 두 뜻을 가리는 방법은?",
+   opts:["‘요청’이면 동사원형, ‘묻다’면 보통대로","길이를 센다","주어를 본다","쉼표를 본다","가릴 수 없다"], a:0,
+   exp:"뜻이 모양을 정합니다."},
+
+  {type:"a", tag:"바꿔 쓰기", multi:true, q:"바른 문장을 모두 고르세요. (여러 개)",
+   opts:["He insisted on our going.","He recommended resting.","He asked that she come early.","He insisted on we go.","He recommended her to resting."], ans:[0,1,2],
+   exp:"뒤의 둘은 꼴이 틀렸습니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
+   opts:["The demand that he resign was strong.","The demand that he resigns was strong.","The demand that he resigned was strong.","The demand he to resign was strong.","The demand what he resign was strong."], a:0,
+   exp:"명사 demand 뒤에서도 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘It is surprising that he should be so calm.’의 뜻은?",
+   opts:["그가 그렇게 침착하다니 놀랍다","그가 침착해야 한다","그가 침착할 것이다","그가 침착했어야 했다","뜻이 없다"], a:0,
+   exp:"놀람의 should입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"‘He asked me where I live now.’와 ‘He asked that I live here.’의 차이는?",
+   opts:["앞은 묻는 말, 뒤는 요청","뜻이 같다","앞이 더 공손하다","뒤가 더 짧다","차이가 없다"], a:0,
+   exp:"ask의 두 뜻입니다."},
+
+  {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
+   opts:["It is necessary that he goes now.","It is necessary that he go now.","It is necessary that he should go now.","It is clear that he goes every day.","It is true that he goes every day."], a:0,
+   exp:"‘필요하다’ 뒤에는 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그가 사임해야 한다는 요구가 거셌다.’가 되도록 차례를 놓으세요.",
+   parts:["The demand","that he","resign","was strong."],
+   exp:"명사 뒤에서도 동사원형입니다."},
+
+  {type:"v", tag:"종합과 고난도", order:true, q:"‘그는 우리가 가야 한다고 고집했다.’를 on으로 쓰도록 차례를 놓으세요.",
+   parts:["He insisted","on","our going."],
+   exp:"on 뒤에는 소유격 + 동명사입니다."}
+];
+
+function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.concat(a.filter(function(q){return q.type===t;}), b.filter(function(q){return q.type===t;})); },[]); }
+L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
+
+var LEVELS = {
+  1:{name:"Level 1 · 아직 일어나지 않은 일", desc:"한글로만 · 개념 24 · 가려내기 16 · 제안·요구·주장·명령은 앞으로 할 일 · ‘~해야 한다’로 읽히는지 보기 · 고집하다의 두 뜻 · 초등도 가능", qs:L1, typeLabels:{n:"개념",a:"가려내기"}},
+  2:{name:"Level 2 · 영어 꼴 만들기", desc:"쉬운 영어 · suggest · demand · insist · order · recommend · advise · propose · request + that + 주어 + (should) 동사원형 · not은 동사원형 앞 · 초등도 가능", qs:L2, typeLabels:{n:"덩어리 익히기",a:"모양 고르기",v:"문장에 넣기"}},
+  3:{name:"Level 3 · 중3 학교 시험형", desc:"should를 빼면 동사원형만 남는다 · 수 일치도 시제 일치도 하지 않는다 · insist·suggest의 두 뜻(요구인가 사실·암시인가) · suggest는 사람+to부정사를 안 받는다 · 고치기와 배열", qs:L3, typeLabels:{n:"SHOULD 생략",a:"INSIST와 SUGGEST의 두 뜻",v:"고치기와 배열"}},
+  4:{name:"Level 4 · 전 학년 아우르기", desc:"It is necessary·important·essential that + 동사원형 · the suggestion·demand·proposal that + 동사원형 · 놀람의 should · advise·order·ask는 사람+to부정사 · 종합", qs:L4, typeLabels:{n:"형용사와 명사 구문",a:"바꿔 쓰기",v:"종합과 고난도"}}
+};
+
+/* ===================== 개념 화면 그림 ===================== */
+
+function figFourGroups(){
+  return '<svg class="fig" viewBox="0 0 520 108" role="img" aria-label="주장 요구 제안 명령 네 무리를 보여 주는 그림">'+
+    [["주장","insist",28],["요구","demand · request · ask",50],
+     ["제안","suggest · propose · recommend · advise",72],["명령","order · command",94]].map(function(x){
+      return '<text x="22" y="'+x[2]+'" font-size="14" font-weight="700" fill="var(--rn)">'+x[0]+'</text>'+
+             '<text x="92" y="'+x[2]+'" font-size="13.5" fill="var(--ink)">'+x[1]+'</text>';
+    }).join('')+
+    '<text x="330" y="28" font-size="12" fill="var(--nn)">모두 뒤에</text>'+
+    '<text x="330" y="48" font-size="12.5" font-weight="700" fill="var(--nn)">that + 주어 +</text>'+
+    '<text x="330" y="68" font-size="12.5" font-weight="700" fill="var(--nn)">(should) 동사원형</text>'+
+  '</svg>';
+}
+
+function figTwoMeanings(){
+  return '<svg class="fig" viewBox="0 0 520 112" role="img" aria-label="insist와 suggest의 두 가지 뜻">'+
+    '<rect x="10" y="12" width="244" height="90" rx="10" fill="none" stroke="var(--rn)" stroke-width="2.4"/>'+
+    '<rect x="266" y="12" width="244" height="90" rx="10" fill="none" stroke="var(--nn)" stroke-width="2.4"/>'+
+    '<text x="132" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="var(--rn)">앞으로 할 일</text>'+
+    '<text x="388" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="var(--nn)">이미 그러한 일</text>'+
+    '<text x="132" y="60" text-anchor="middle" font-size="12.5" fill="var(--ink)">He insisted that she go.</text>'+
+    '<text x="388" y="60" text-anchor="middle" font-size="12.5" fill="var(--ink)">He insisted that he was right.</text>'+
+    '<text x="132" y="84" text-anchor="middle" font-size="12" fill="var(--nn)">동사원형</text>'+
+    '<text x="388" y="84" text-anchor="middle" font-size="12" fill="var(--nn)">때에 맞춘 보통 모양</text>'+
+  '</svg>';
+}
+
+/* ===================== 개념 읽기 ===================== */
+
+function learn1(){
+  return ''+
+  '<h2>LEVEL 1 · 아직 일어나지 않은 일</h2>'+
+  '<p class="lead">‘제안했다 · 요구했다 · 명령했다’ 뒤에 오는 말은 <b>아직 일어나지 않은 일</b>입니다. 그래서 영어에서 특별한 꼴을 씁니다.</p>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-n"></i>① 아직 안 한 일</span>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:17px">나는 그가 <b>가야 한다</b>고 제안했다.<span class="k">아직 가지 않았다</span></div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:17px">선생님은 우리가 <b>조용히 해야 한다</b>고 요구하셨다.<span class="k">아직 하지 않았다</span></div>'+
+    '<p>뒤 칸이 ‘<b>~해야 한다</b>’로 읽히면 이 무리입니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-a"></i>② 사실을 말하는 쪽과 가르기</span>'+
+    '<div class="swap"><span>그가 가야 한다고 주장했다</span><span class="ar">→</span><span class="good">앞으로 할 일</span></div>'+
+    '<div class="swap"><span>자기가 옳다고 주장했다</span><span class="ar">→</span><span class="good">이미 그러한 일</span></div>'+
+    '<p>같은 ‘주장하다’라도 내용이 갈립니다. 3단계에서 이것이 중요해집니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 형용사로도 말합니다</span>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:17px">그가 오는 것이 <b>필요하다</b>.</div>'+
+    '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:17px">그 규칙을 지키는 것이 <b>중요하다</b>.</div>'+
+    '<p>‘필요하다 · 중요하다 · 마땅하다’도 앞으로 할 일을 말합니다.</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">이 단계에서 할 일</span>우리말로 <b>앞으로 할 일인지 이미 그러한 일인지</b>만 가려내면 됩니다. 영어 꼴은 2단계부터 나옵니다.</div>';
+}
+
+function learn2(){
+  return ''+
+  '<h2>LEVEL 2 · 영어 꼴 만들기</h2>'+
+  '<p class="lead">이 무리의 동사 뒤에는 늘 같은 꼴이 옵니다. <b>that + 주어 + (should) + 동사원형</b>.</p>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-n"></i>① 네 무리와 한 가지 꼴</span>'+
+    figFourGroups()+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-a"></i>② 문장으로 보기</span>'+
+    '<div class="ex">I suggested that he <u class="hl n">(should) leave</u> early.<span class="k">일찍 떠나야 한다고 제안했다</span></div>'+
+    '<div class="ex">He demanded that she <u class="hl a">tell</u> the truth.<span class="k">사실을 말해야 한다고 요구했다</span></div>'+
+    '<div class="ex">It is necessary that he <u class="hl v">be</u> here.<span class="k">여기 있어야 한다</span></div>'+
+    '<p>be동사도 <b>be</b>를 그대로 씁니다. is·was가 아닙니다.</p>'+
+  '</div>'+
+  '<div class="block">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 두 가지만 지키면 됩니다</span>'+
+    '<div class="swap"><span class="bad">that he leaves</span><span class="ar">→</span><span class="good">that he leave <span class=gl>(-s 안 붙임)</span></span></div>'+
+    '<div class="swap"><span class="bad">that he left</span><span class="ar">→</span><span class="good">that he leave <span class=gl>(과거로 안 맞춤)</span></span></div>'+
+    '<p>부정은 <b>not + 동사원형</b>입니다. that he <b>not</b> go</p>'+
+  '</div>'+
+  '<div class="tip"><span class="h">왜 그럴까요</span>사실이 아니라 <b>바람</b>을 말하기 때문입니다. 그래서 때에 맞추지 않습니다.</div>';
+}
+
+function learn3(){
+  return ''+
+  '<h2>LEVEL 3 · 중3 학교 시험형</h2>'+
+  '<p class="lead">시험은 두 가지를 묻습니다. <b>should를 뺀 뒤의 모양</b>과 <b>이 무리가 맞는지</b>.</p>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-n"></i>① should를 빼면 동사원형</span>'+
+    '<div class="swap"><span>that he should leave</span><span class="ar">=</span><span class="good">that he leave</span></div>'+
+    '<div class="swap"><span class="bad">that he leaves</span><span class="ar">✕</span><span class="good">-s를 붙이지 않는다</span></div>'+
+    '<div class="swap"><span class="bad">that he left</span><span class="ar">✕</span><span class="good">과거로 맞추지 않는다</span></div>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-a"></i>② insist와 suggest의 두 뜻</span>'+
+    figTwoMeanings()+
+    '<p>suggest가 ‘암시하다 · 보여 주다’로 쓰이면 동사원형을 쓰지 않습니다. The evidence suggests that he <b>is</b> guilty.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>③ suggest는 사람을 바로 못 받습니다</span>'+
+    '<div class="swap"><span class="bad">I suggested him to go.</span><span class="ar">→</span><span class="good">I suggested that he go. / I suggested going.</span></div>'+
+    '<div class="swap"><span>advise · order · ask</span><span class="ar">→</span><span class="good">사람 + to부정사를 받는다</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">고치기에서 보는 자리</span>① -s가 붙었는가 ② 과거형으로 맞췄는가 ③ suggest 뒤에 ‘사람 + to부정사’를 썼는가</div>';
+}
+
+function learn4(){
+  return ''+
+  '<h2>LEVEL 4 · 전 학년 아우르기</h2>'+
+  '<p class="lead">마지막입니다. 이 꼴이 <b>형용사</b>와 <b>명사</b> 뒤에서도 쓰이는 것을 봅니다.</p>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-n"></i>① 형용사 구문</span>'+
+    '<div class="ex">It is <u class="hl n">necessary</u> that he be here.<span class="k">필요하다</span></div>'+
+    '<div class="ex">It is <u class="hl a">important</u> that she be on time.<span class="k">중요하다</span></div>'+
+    '<div class="ex">It is <u class="hl v">essential</u> that everyone wear a helmet.<span class="k">꼭 필요하다</span></div>'+
+    '<p>반대로 <b>clear · true · obvious</b>는 사실을 말하므로 보통대로 씁니다.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-a"></i>② 명사 구문</span>'+
+    '<div class="swap"><span>his suggestion that we leave early</span><span class="ar">→</span><span class="good">동사원형 leave</span></div>'+
+    '<div class="swap"><span>the demand that he resign</span><span class="ar">→</span><span class="good">동사원형 resign</span></div>'+
+    '<p>suggest → suggestion, demand → demand, propose → proposal입니다.</p>'+
+  '</div>'+
+  '<div class="block" data-en="1">'+
+    '<span class="bh"><i class="dot d-v"></i>③ 놀람의 should</span>'+
+    '<div class="ex">It is strange that he <b>should</b> say so.<span class="k">그런 말을 하다니 이상하다</span></div>'+
+    '<div class="ex">It is surprising that he <b>should</b> be so calm.<span class="k">그렇게 침착하다니 놀랍다</span></div>'+
+  '</div>'+
+  '<div class="tip"><span class="h">마지막으로 정리</span>앞으로 할 일이면 <b>동사원형</b>, 이미 그러한 일이면 <b>보통 모양</b>. 동사든 형용사든 명사든 규칙은 하나입니다.</div>';
+}
+
+var LVCHEER = {
+  1:"앞으로 할 일과 사실을 갈라 냈어요. 2단계에서 영어 꼴로 만나 봅시다.",
+  2:"that + 주어 + 동사원형이 손에 익었습니다. 중3 시험 범위로 들어갑니다.",
+  3:"should 생략과 두 가지 뜻까지 해냈어요. 마지막 한 단계 남았습니다.",
+  4:"주장·요구·제안 구문을 끝까지 해냈습니다. 형용사와 명사 뒤에서도 보일 거예요."
+};
+
+function renderLearn(){
+  $("lvnum").textContent="LEVEL "+S.level;
+  $("learnBody").innerHTML = S.level===1?learn1():S.level===2?learn2():S.level===3?learn3():learn4();
+  show("learn");
+}
+
+/* ===================== 상태 ===================== */
+var RKEY="kkumettang_suggestthat_v1", NKEY="kkumettang_name";
+var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
+       correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
+       round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
+       active:0,resume:"quiz",finished:{}};
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function escA(s){return esc(s).replace(/"/g,"&quot;");}   /* 속성 안에 넣을 때 */
+function unent(s){return String(s).replace(/&nbsp;/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,"&");}
+function rbase(){ return RKEY.replace(/_v\d+$/,""); }
+function loadR(){
+  /* 지금 열쇠와 예전 열쇠(_v1 등)에 남은 기록을 함께 읽어 한 사람의 한 단계에 가장 높은 점수만 남깁니다. */
+  var seen={}, out=[];
+  try{
+    var keys=[RKEY], base=rbase();
+    for(var i=0;i<localStorage.length;i++){
+      var k=localStorage.key(i);
+      if(!k || k===RKEY || /_prog$/.test(k)) continue;
+      if(k===base || k.indexOf(base+"_v")===0) keys.push(k);
+    }
+    keys.forEach(function(k){
+      var r;
+      try{ r=JSON.parse(localStorage.getItem(k)||"[]"); }catch(e){ return; }
+      if(!Array.isArray(r)) return;
+      r.forEach(function(x){
+        if(!x||!x.name||!x.level) return;
+        var id=x.name+"|"+x.level;
+        if(!seen[id] || (+seen[id].score||0) < (+x.score||0)) seen[id]=x;
+      });
+    });
+  }catch(e){ return []; }
+  for(var id in seen) out.push(seen[id]);
+  return out;
+}
+function saveR(r){try{localStorage.setItem(RKEY,JSON.stringify(r));}catch(e){}}
+
+function fmt(s,c){
+  if(!s) return "";
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<u class="hl '+(c||"")+'">$1</u>')
+                  .replace(/___/g,'<span class="blank"></span>');
+}
+function fmtFull(s){
+  return String(s).replace(/\*\*(.+?)\*\*/g,'<span class="hl">$1</span>');
+}
+
+/* ===================== 화면 전환 ===================== */
+var SCREENS=["start","learn","quiz","result","rank"];
+function show(id){
+  SCREENS.forEach(function(s){ $(s).classList.toggle("hide", s!==id); });
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+/* ===================== 시작 화면 ===================== */
+function best(level){
+  var r=loadR();
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name && r[i].level===level) return r[i].score;
+  return null;
+}
+function drawRail(){
+  [1,2,3,4].forEach(function(k){
+    var b=best(k);
+    $("f"+k).style.width=(b==null?0:b)+"%";
+    $("p"+k).textContent=(b==null?"":" "+b);
+  });
+}
+function drawLevels(){
+  var h="";
+  [1,2,3,4].forEach(function(k){
+    var L=LEVELS[k], b=best(k);
+    var locked = false;
+    var here = S.active===k;
+    var right;
+    if(locked) right='<span class="best lock">잠김</span>';
+    else if(here) right='<span class="best go">이어서 풀기</span>';
+    else if(b==null) right='<span class="best"><em>미도전</em></span>';
+    else right='<span class="best">'+b+'점<em>'+(S.finished[k]?'완료':'순위 점수')+'</em></span>';
+    h+='<button class="lvcard'+(here?' resume':'')+'" data-lv="'+k+'"'+(locked?' disabled':'')+'>'+
+        '<span class="rank">'+k+'</span>'+
+        '<span class="body"><span class="name">'+esc(L.name)+' <span>· '+drawCount(L)+'문제</span></span>'+
+        '<span class="desc">'+esc(L.desc)+'</span></span>'+
+        right+
+      '</button>';
+  });
+  $("levelPick").innerHTML=h;
+  Array.prototype.forEach.call($("levelPick").querySelectorAll(".lvcard"),function(b){
+    b.addEventListener("click",function(){ pickLevel(+this.dataset.lv); });
+  });
+}
+function refreshStart(){ drawRail(); drawLevels(); progBanner(); }
+
+function pickLevel(k){
+  var nm=($("nameIn").value||"").trim();
+  if(!nm){ $("nameNote").innerHTML='<b style="color:var(--no)">먼저 이름을 적어 주세요.</b>'; $("nameIn").focus(); return; }
+  S.name=nm; try{localStorage.setItem(NKEY,nm);}catch(e){}
+  if(S.active && S.active!==k) return;
+  if(S.active===k){
+    if(S.resume==="learn") renderLearn();
+    else if(S.resume==="result") show("result");
+    else renderQ();
+    return;
+  }
+  S.level=k;
+  renderLearn();
+}
+
+/* ===================== 보기 섞기 ===================== */
+/* 정답이 늘 1번에 오지 않도록 게임을 열 때 한 번 섞습니다. */
+(function shuffleAll(){
+  [L1,L2,L3,L4].forEach(function(bank){
+    bank.forEach(function(q){
+      if(!q.opts) return;
+      var idx = q.opts.map(function(_,i){ return i; });
+      for(var i=idx.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=idx[i]; idx[i]=idx[j]; idx[j]=t; }
+      q.opts = idx.map(function(k){ return q.opts[k]; });
+      if(q.multi) q.ans = q.ans.map(function(k){ return idx.indexOf(k); }).sort(function(a,b){return a-b;});
+      else q.a = idx.indexOf(q.a);
+    });
+  });
+})();
+
+/* ===================== 문제 ===================== */
+/* 문제 뽑기: 종류(n·a·v) 비율을 지키고, 보스 문제는 하나만 그 종류의 맨 끝에 둡니다.
+   지난 판에 나온 문제는 뒤로 미룹니다. 그래서 같은 단계를 두 판 하면 그 단계 문제를 거의 다 보게 됩니다. */
+var SEENKEY = RKEY + "_seen";
+function loadSeen(){
+  try{ var o=JSON.parse(localStorage.getItem(SEENKEY)||"{}"); return (o && typeof o==="object") ? o : {}; }
+  catch(e){ return {}; }
+}
+function seenList(lv){ var a=loadSeen()["L"+lv]; return Array.isArray(a)?a:[]; }
+function putSeen(lv, list){
+  try{ var o=loadSeen(); o["L"+lv]=list.slice(); localStorage.setItem(SEENKEY, JSON.stringify(o)); }catch(e){}
+}
+function shuffled(a){
+  var p=a.slice();
+  for(var i=p.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var x=p[i]; p[i]=p[j]; p[j]=x; }
+  return p;
+}
+function drawCount(L){ return Math.min(20, L.qs.length); }
+function drawList(L){
+  var qs=L.qs, N=drawCount(L), T=["n","a","v"], lv=S.level;
+  if(qs.length<=N) return qs.map(function(_,i){return i;});
+  var by={}, boss=[], cnt={}, sum=0;
+  T.forEach(function(t){ by[t]=[]; cnt[t]=0; });
+  qs.forEach(function(q,i){ if(q.tag==="보스 문제") boss.push(i); else if(by[q.type]) by[q.type].push(i); });
+  T.forEach(function(t){
+    var p=qs.filter(function(q){ return q.type===t; }).length;
+    cnt[t]=Math.round(p*N/qs.length); sum+=cnt[t];
+  });
+  while(sum>N){ var big=T.slice().sort(function(x,y){return cnt[y]-cnt[x];})[0]; cnt[big]--; sum--; }
+  while(sum<N){ var lot=T.slice().sort(function(x,y){return by[y].length-cnt[y]-(by[x].length-cnt[x]);})[0]; cnt[lot]++; sum++; }
+
+  var all = qs.map(function(_,i){ return i; });
+  var seen = seenList(lv);
+  var isNew = function(i){ return seen.indexOf(i)<0; };
+
+  /* 보스 문제도 아직 안 나온 것을 먼저 고릅니다 */
+  var bF = boss.filter(isNew), bPool = bF.length ? bF : boss;
+  var b = bPool.length ? bPool[Math.floor(Math.random()*bPool.length)] : -1;
+  if(b>=0) cnt[qs[b].type]--;
+
+  var need = N - (b>=0 ? 1 : 0);
+  var pick=[], spare=[];
+  T.forEach(function(t){
+    var k=Math.max(0,cnt[t]), f=shuffled(by[t].filter(isNew));
+    pick=pick.concat(f.slice(0,k));
+    spare=spare.concat(f.slice(k));
+  });
+  /* 아직 안 나온 보스 문제가 더 있으면 그것도 채우는 데 씁니다 */
+  spare = spare.concat(boss.filter(function(i){ return i!==b && isNew(i); }));
+  /* 어느 종류가 모자라면 다른 종류의 새 문제로 채웁니다. 그래도 모자랄 때만 지난 문제를 씁니다. */
+  if(pick.length<need){
+    var add=shuffled(spare).slice(0, need-pick.length);
+    pick=pick.concat(add);
+  }
+  if(pick.length<need){
+    var again=shuffled(all.filter(function(i){
+      return !isNew(i) && boss.indexOf(i)<0 && pick.indexOf(i)<0; }));
+    pick=pick.concat(again.slice(0, need-pick.length));
+  }
+
+  /* 새 문제를 한 바퀴 다 돌았으면 이번 판만 남기고 처음부터 다시 셉니다 */
+  var done = all.filter(isNew).filter(function(i){ return pick.indexOf(i)<0 && i!==b; }).length===0;
+  var nseen = (done ? [] : seen).concat(pick, b>=0 ? [b] : []), keep=[];
+  nseen.forEach(function(i){ if(keep.indexOf(i)<0) keep.push(i); });
+  putSeen(lv, keep);
+
+  var out=[];
+  T.forEach(function(t){
+    var got=pick.filter(function(i){ return qs[i].type===t; }).sort(function(x,y){ return x-y; });
+    if(b>=0 && qs[b].type===t) got.push(b);
+    out=out.concat(got);
+  });
+  return out;
+}
+function startQuiz(){
+  var L=LEVELS[S.level];
+  S.list=drawList(L);
+  S.i=0;S.picked=-1;S.answered=false;
+  S.correct=0;S.wrong=[];S.byType={n:[0,0],a:[0,0],v:[0,0]};
+  S.round=1;S.retryWrong=[];
+  S.active=S.level; S.resume="quiz";
+  clearProg();
+  renderQ();
+}
+function curQ(){ return LEVELS[S.level].qs[ S.list[S.i] ]; }
+
+function renderQ(){
+  var q=curQ(), n=S.list.length, c=q.type||"";
+  $("qnum").textContent=(S.i+1)+" / "+n;
+  $("qlevel").textContent = S.round===1 ? S.level+"단계" : "오답 다시 풀기";
+  $("qlevel").className = "chip"+(c?" "+c:"");
+  var tag = q.tag || "";
+  $("qtag").textContent = tag + (q.hard && tag.indexOf("고난도")<0 ? " · 고난도":"");
+  $("qtag").className = "chip plain"+(q.hard?" hard":"");
+
+  var h="";
+  h+='<p class="ask">'+fmt(q.q,c)+'</p>';
+  if(q.word) h+='<div class="wordcard">'+esc(q.word)+'</div>';
+  else if(q.sent) h+='<p class="sent">'+fmt(q.sent,c)+'</p>';
+  if(q.ko) h+='<p class="ko">'+esc(q.ko)+'</p>';
+  if(q.order){
+    h+='<div class="orderbox">'+
+       '<div class="slotline" id="orderPick" aria-label="고른 차례"></div>'+
+       '<div class="chips" id="orderChips"></div>'+
+       '<div class="multibar"><span class="multihint" id="orderNote">조각을 차례대로 눌러 문장을 만드세요.</span>'+
+       '<button class="btn ghost small" id="orderUndo">되돌리기</button>'+
+       '<button class="btn" id="orderBtn">확인</button></div></div>';
+    h+='<div class="opts hide">';
+  } else if(q.write){
+    h+='<div class="writebox"><input type="text" id="writeIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="여기에 영어로 써 보세요">'+
+       '<button class="btn" id="writeBtn">확인</button></div>';
+    h+='<div class="opts hide">';
+  } else h+='<div class="opts">';
+  (q.opts||[]).forEach(function(o,i){
+    var cls="opt"+(q.eng?"":" kor")+(q.eng&&o.length>26?" long":"");
+    h+='<button class="'+cls+'" data-i="'+i+'"><span class="key">'+(q.multi?"□":(i+1))+'</span>'+
+       '<span class="txt">'+fmt(o,c)+'</span><span class="res"></span></button>';
+  });
+  h+='</div>';
+  if(q.multi) h+='<div class="multibar"><span class="multihint" id="pickNote">정답이 여러 개입니다. 고른 뒤 확인을 누르세요.</span>'+
+                 '<button class="btn" id="checkBtn">확인</button></div>';
+  $("qbody").innerHTML=h;
+  $("qexp").innerHTML="";
+  saveProg();
+  S.answered=false;S.picked=-1;
+
+  Array.prototype.forEach.call($("qbody").querySelectorAll(".opt"),function(b){
+    b.addEventListener("click",function(){
+      if(S.answered) return;
+      if(q.multi){
+        this.classList.toggle("sel");
+        this.querySelector(".key").textContent = this.classList.contains("sel") ? "■" : "□";
+        var cnt=$("qbody").querySelectorAll(".opt.sel").length;
+        $("pickNote").textContent = cnt ? cnt+"개를 골랐어요. 다 골랐으면 확인을 누르세요." : "정답이 여러 개입니다. 고른 뒤 확인을 누르세요.";
+      } else answer(+this.dataset.i);
+    });
+  });
+  if(q.multi) $("checkBtn").addEventListener("click",answerMulti);
+  if(q.write){
+    $("writeBtn").addEventListener("click",answerWrite);
+    $("writeIn").addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); answerWrite(); } });
+    setTimeout(function(){ try{ $("writeIn").focus({preventScroll:true}); }catch(e){} },60);
+  }
+  if(q.order) setupOrder(q);
+  show("quiz");
+}
+
+function buildFull(q){
+  if(q.order) return {en:esc(q.parts.join(" ")), kr:q.ko||""};
+  if(q.full) return {en:fmtFull(q.full), kr:q.fullko||q.ko||""};
+  if(!q.sent) return null;
+  if(q.sent.indexOf("___")>=0){
+    if(q.write) return {en:q.sent.replace("___",'<span class="hl">'+q.ans+'</span>'), kr:q.ko||""};
+    if(!q.opts) return null;
+    if(q.multi) return {en:q.sent.replace("___",'<span class="hl">'+q.ans.map(function(k){return q.opts[k];}).join(" / ")+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    if(/[A-Za-z]/.test(q.opts[q.a]))
+      return {en:q.sent.replace("___",'<span class="hl">'+q.opts[q.a]+'</span>').replace(/\*\*(.+?)\*\*/g,"$1"), kr:q.ko||""};
+    return null;
+  }
+  return {en:fmtFull(q.sent), kr:q.ko||""};
+}
+
+function answer(pick){
+  if(S.answered) return;
+  var q=curQ(), ok=(pick===q.a);
+  S.answered=true;S.picked=pick;
+
+  var btns=$("qbody").querySelectorAll(".opt");
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    if(i===q.a){ b.classList.add(ok&&i===pick?"pick-ok":"reveal"); b.querySelector(".res").textContent = ok? "○ 정답" : "○ 정답은 이것"; }
+    if(i===pick&&!ok){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 내 답"; }
+  });
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+(q.a+1)+'번 · '+fmt(q.opts[q.a])+'</span>');
+}
+
+function answerMulti(){
+  if(S.answered) return;
+  var q=curQ();
+  var btns=$("qbody").querySelectorAll(".opt");
+  var picked=[];
+  Array.prototype.forEach.call(btns,function(b,i){ if(b.classList.contains("sel")) picked.push(i); });
+  if(!picked.length){ $("pickNote").textContent="하나 이상 골라 주세요."; return; }
+  S.answered=true;
+  var ok = picked.length===q.ans.length && picked.every(function(i){ return q.ans.indexOf(i)>=0; });
+
+  Array.prototype.forEach.call(btns,function(b,i){
+    b.disabled=true;
+    var right=q.ans.indexOf(i)>=0, chose=picked.indexOf(i)>=0;
+    if(right){ b.classList.add(chose?"pick-ok":"reveal"); b.querySelector(".res").textContent = chose? "○ 맞게 골랐어요" : "○ 이것도 정답"; }
+    else if(chose){ b.classList.add("pick-no"); b.querySelector(".res").textContent="✕ 아니에요"; }
+  });
+  var cb=$("checkBtn"); if(cb) cb.remove();
+  var pn=$("pickNote"); if(pn) pn.textContent = ok ? "모두 정확히 골랐습니다." : "정답만 초록색으로 표시했어요.";
+  var ansTxt = q.ans.map(function(i){ return q.opts[i]; }).join(" · ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+ansTxt+'</span>');
+}
+
+/* ---------- 조각을 끌어다 놓아 문장 만들기 ---------- */
+var DRAG=null;
+
+function closestEl(el,sel){
+  while(el && el.nodeType===1){
+    if(el.matches ? el.matches(sel) : false) return el;
+    el=el.parentNode;
+  }
+  return null;
+}
+
+function setupOrder(q){
+  S.orderPicked=[];
+  S.orderBag=q.parts.map(function(t,i){ return i; });
+  for(var k=S.orderBag.length-1;k>0;k--){ var r=Math.floor(Math.random()*(k+1)); var tmp=S.orderBag[k];S.orderBag[k]=S.orderBag[r];S.orderBag[r]=tmp; }
+  var same=S.orderBag.every(function(v,i){ return v===i; });
+  if(same) S.orderBag.push(S.orderBag.shift());   /* 그대로 나오면 한 칸 돌립니다 */
+  var box=$("orderPick").parentNode;
+  S.orderDragAt=0;
+  box.addEventListener("pointerdown",onOrderDown);
+  box.addEventListener("click",onOrderClick);
+  $("orderUndo").addEventListener("click",function(){
+    if(S.answered||!S.orderPicked.length) return;
+    S.orderBag.push(S.orderPicked.pop());
+    drawOrder(q);
+  });
+  $("orderBtn").addEventListener("click",function(){ answerOrder(); });
+  drawOrder(q);
+}
+
+function drawOrder(q){
+  var line=$("orderPick"), chips=$("orderChips");
+  line.innerHTML = S.orderPicked.length
+    ? S.orderPicked.map(function(i){ return '<span class="slot" data-i="'+i+'">'+esc(q.parts[i])+'</span>'; }).join("")
+    : '<span class="slot empty">여기로 조각을 끌어다 놓으세요</span>';
+  chips.innerHTML = S.orderBag.map(function(i){
+    return '<button class="chip-w" data-i="'+i+'">'+esc(q.parts[i])+'</button>';
+  }).join("");
+  var note=$("orderNote");
+  if(note) note.textContent = S.orderPicked.length===q.parts.length
+    ? "다 놓았습니다. 확인을 누르세요."
+    : "끌어다 놓거나 눌러서 차례를 만드세요 · "+S.orderPicked.length+" / "+q.parts.length;
+}
+
+function orderSlots(){
+  return Array.prototype.slice.call($("orderPick").querySelectorAll('.slot[data-i]'));
+}
+function orderDropIndex(x,y){
+  var slots=orderSlots(), k;
+  for(k=0;k<slots.length;k++){
+    if(slots[k]===DRAG.ph) continue;
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) return k;
+  }
+  return slots.length;
+}
+function orderPlacePh(x,y){
+  var line=$("orderPick");
+  var em=line.querySelector('.slot.empty'); if(em) em.parentNode.removeChild(em);
+  var slots=orderSlots().filter(function(s){ return s!==DRAG.ph; });
+  var at=0, k;
+  for(k=0;k<slots.length;k++){
+    var r=slots[k].getBoundingClientRect();
+    if(y<=r.bottom && x < r.left + r.width/2) break;
+    at=k+1;
+  }
+  if(at>=slots.length) line.appendChild(DRAG.ph);
+  else line.insertBefore(DRAG.ph, slots[at]);
+}
+
+function onOrderDown(e){
+  if(S.answered) return;
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  DRAG={el:el, from:el.classList.contains("chip-w")?"bag":"pick", idx:+el.dataset.i,
+        x0:e.clientX, y0:e.clientY, moved:false, ghost:null, ph:null, id:e.pointerId};
+  var box=$("orderPick").parentNode;
+  box.addEventListener("pointermove",onOrderMove);
+  box.addEventListener("pointerup",onOrderUp);
+  box.addEventListener("pointercancel",onOrderUp);
+}
+
+function onOrderMove(e){
+  if(!DRAG) return;
+  if(!DRAG.moved){
+    if(Math.abs(e.clientX-DRAG.x0)+Math.abs(e.clientY-DRAG.y0) < 7) return;
+    DRAG.moved=true;
+    try{ $("orderPick").parentNode.setPointerCapture(DRAG.id); }catch(err){}
+    var q=curQ(), r=DRAG.el.getBoundingClientRect();
+    var g=DRAG.el.cloneNode(true);
+    g.className=DRAG.el.className.replace("chip-w","chip-w")+" dragghost";
+    g.style.width=r.width+"px"; g.style.height=r.height+"px";
+    document.body.appendChild(g); DRAG.ghost=g;
+    var ph=document.createElement("span");
+    ph.className="slot ph"; ph.setAttribute("data-i",DRAG.idx); ph.textContent=q.parts[DRAG.idx];
+    DRAG.ph=ph;
+    if(DRAG.from==="pick"){ DRAG.el.parentNode.removeChild(DRAG.el); }
+    else { DRAG.el.classList.add("lifted"); }
+  }
+  if(e.cancelable) e.preventDefault();
+  DRAG.ghost.style.left=e.clientX+"px"; DRAG.ghost.style.top=e.clientY+"px";
+  var line=$("orderPick"), lr=line.getBoundingClientRect();
+  var near = e.clientX>=lr.left-30 && e.clientX<=lr.right+30 && e.clientY>=lr.top-30 && e.clientY<=lr.bottom+30;
+  if(near) orderPlacePh(e.clientX,e.clientY);
+  else if(DRAG.ph.parentNode) DRAG.ph.parentNode.removeChild(DRAG.ph);
+}
+
+function onOrderUp(e){
+  var box=$("orderPick").parentNode;
+  box.removeEventListener("pointermove",onOrderMove);
+  box.removeEventListener("pointerup",onOrderUp);
+  box.removeEventListener("pointercancel",onOrderUp);
+  if(!DRAG) return;
+  if(DRAG.moved){ try{ box.releasePointerCapture(DRAG.id); }catch(err){} }
+  var q=curQ(), d=DRAG, at=-1;
+  if(d.moved && d.ph && d.ph.parentNode===$("orderPick")){
+    at=0;
+    var slots=orderSlots(), k;
+    for(k=0;k<slots.length;k++){ if(slots[k]===d.ph) break; at=k+1; }
+  }
+  if(d.ghost && d.ghost.parentNode) d.ghost.parentNode.removeChild(d.ghost);
+  if(d.ph && d.ph.parentNode) d.ph.parentNode.removeChild(d.ph);
+  DRAG=null;
+  if(!d.moved){ return; }                         /* 그냥 눌렀으면 click이 맡습니다 */
+  S.orderDragAt=Date.now();
+  if(at>=0){                                      /* 차례 줄에 놓았을 때 */
+    takeFromBag(d.idx); takeFromPick(d.idx);
+    S.orderPicked.splice(at,0,d.idx);
+  } else if(d.from==="pick"){                     /* 줄 밖으로 끌어냈을 때 */
+    takeFromPick(d.idx); S.orderBag.push(d.idx);
+  }
+  drawOrder(q);
+}
+function onOrderClick(e){
+  if(S.answered) return;
+  if(Date.now()-(S.orderDragAt||0) < 320) return;   /* 끌어 놓은 바로 뒤의 click은 지나갑니다 */
+  var el=closestEl(e.target,".chip-w,.slot");
+  if(!el || el.classList.contains("empty")) return;
+  var i=+el.dataset.i;
+  if(el.classList.contains("chip-w")){ takeFromBag(i); S.orderPicked.push(i); }
+  else { takeFromPick(i); S.orderBag.push(i); }
+  drawOrder(curQ());
+}
+function takeFromBag(i){ var k=S.orderBag.indexOf(i); if(k>=0) S.orderBag.splice(k,1); }
+function takeFromPick(i){ var k=S.orderPicked.indexOf(i); if(k>=0) S.orderPicked.splice(k,1); }
+
+function answerOrder(){
+  if(S.answered) return;
+  var q=curQ();
+  if(S.orderPicked.length!==q.parts.length){ $("orderNote").textContent="조각을 모두 놓아 주세요."; return; }
+  var ok = S.orderPicked.every(function(v,i){ return v===i; });
+  S.answered=true;
+  Array.prototype.forEach.call($("orderChips").querySelectorAll(".chip-w"),function(b){ b.disabled=true; });
+  $("orderBtn").disabled=true;
+  var ub=$("orderUndo"); if(ub) ub.remove();
+  $("orderPick").className = "slotline " + (ok?"ok":"no");
+  $("orderNote").textContent = ok ? "차례가 모두 맞습니다." : "차례가 맞지 않아요.";
+  var right = q.parts.join(" ");
+  finishAnswer(q, ok, ok?"":'<span class="ans">바른 차례 · '+esc(right)+'</span>');
+}
+
+function normWrite(s){ return String(s||"").toLowerCase().replace(/[^a-z0-9가-힣]/g,""); }
+function answerWrite(){
+  if(S.answered) return;
+  var q=curQ(), box=$("writeIn"), typed=(box.value||"").trim();
+  if(!typed){ box.focus(); return; }
+  var list=[q.ans].concat(q.alt||[]);
+  var ok = list.some(function(a){ return normWrite(a)===normWrite(typed); });
+  S.answered=true;
+  box.disabled=true;
+  $("writeBtn").disabled=true;
+  box.className = ok ? "ok" : "no";
+  finishAnswer(q, ok, ok?"":'<span class="ans">정답 '+esc(q.ans)+' · 내가 쓴 답 '+esc(typed)+'</span>');
+}
+
+function finishAnswer(q, ok, ansHtml){
+  if(S.round===1){
+    if(q.type&&S.byType[q.type]){ S.byType[q.type][1]++; if(ok) S.byType[q.type][0]++; }
+    if(ok) S.correct++; else S.wrong.push(S.list[S.i]);
+  }else{
+    if(!ok) S.retryWrong.push(S.list[S.i]);
+  }
+
+  var f=buildFull(q), last=(S.i+1>=S.list.length);
+  var h='<div class="exp">'+
+    '<div class="verdict '+(ok?"ok":"no")+'">'+(ok?"○ 정답입니다":"✕ 아쉬워요")+ansHtml+'</div>'+
+    (f?'<div class="full"><span class="h">완성 문장</span><span class="en">'+f.en+'</span>'+
+        (f.kr?'<span class="kr">'+esc(f.kr)+'</span>':'')+'</div>':'')+
+    '<div class="tip"><span class="h">왜 그럴까요</span>'+q.exp+'</div>'+
+    '<div class="nav"><button class="btn" id="nextBtn">'+
+      (last?(S.round===1?"결과 보기":"복습 결과 보기"):"다음 문제 →")+'</button></div>'+
+  '</div>';
+  $("qexp").innerHTML=h;
+  $("nextBtn").addEventListener("click",next);
+  $("nextBtn").focus({preventScroll:true});
+  $("qexp").scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+
+function next(){
+  if(S.i+1<S.list.length){ S.i++; renderQ(); }
+  else if(S.round===1) renderResult();
+  else renderRetryResult();
+}
+
+document.addEventListener("keydown",function(e){
+  if($("quiz").classList.contains("hide")) return;
+  if(e.key==="Enter"&&S.answered){ e.preventDefault(); next(); return; }
+  var n=parseInt(e.key,10);
+  if(!S.answered&&!curQ().multi&&!curQ().write&&curQ().opts&&n>=1&&n<=curQ().opts.length){ e.preventDefault(); answer(n-1); }
+});
+
+/* ===================== 결과 ===================== */
+function praise(p){
+  if(p===100) return ["당신이 지존이에요!", LVCHEER[S.level]];
+  if(p>=90)  return ["영어 고수 되기 일보 전!", LVCHEER[S.level]];
+  if(p>=50)  return ["와우, 성장한 나를 칭찬해요", LVCHEER[S.level]];
+  return ["좀 더 노력해요", "개념 화면을 한 번 더 보고 오면 훨씬 쉬워집니다."];
+}
+
+function openPraise(score,total,correct,wrong){
+  var pr=praise(score);
+  $("pmLv").textContent = S.level+"단계 · "+LEVELS[S.level].name+" 1차 완료";
+  $("pmSc").textContent = score;
+  $("pmT").textContent = pr[0];
+  $("pmS").textContent = pr[1];
+  $("pmTally").innerHTML = '<span class="t-ok">○ 맞음 '+correct+'</span> <span class="t-no">✕ 틀림 '+wrong+'</span>'+
+    (S.rankNote? '<span class="note-line">'+S.rankNote+'</span>' : '');
+  $("praiseBox").classList.remove("hide");
+  $("pmClose").focus({preventScroll:true});
+}
+function closePraise(){ $("praiseBox").classList.add("hide"); }
+
+function renderResult(){
+  clearProg();
+  var L=LEVELS[S.level], total=drawCount(L);
+  S.score=Math.round(S.correct/total*100);
+  var pr=praise(S.score);
+
+  $("rtitle").textContent=S.level+"단계 결과 · "+L.name;
+  document.querySelector("#result .of").textContent="/ 100점";
+  $("rscore").textContent=S.score;
+  $("rpraise").textContent=pr[0];
+  $("rsub").textContent=pr[1];
+
+  var tl=L.typeLabels||{};
+  var keys=Object.keys(tl).filter(function(k){ return S.byType[k] && S.byType[k][1]>0; });
+  var bd;
+  if(keys.length<2){
+    bd='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+S.correct+'</div></div>'+
+       '<div class="bd"><div class="t">틀린 문제</div><div class="v">'+S.wrong.length+'</div></div>'+
+       '<div class="bd"><div class="t">전체 문제</div><div class="v">'+total+'</div></div>';
+  }else{
+    bd=keys.map(function(k){
+      var cls = k==="v" ? "v3" : k;
+      return '<div class="bd '+cls+'"><div class="t">'+esc(tl[k])+'</div><div class="v">'+S.byType[k][0]+'/'+S.byType[k][1]+'</div></div>';
+    }).join('');
+  }
+  $("rbreak").style.gridTemplateColumns = "repeat("+(keys.length<2?3:keys.length)+",1fr)";
+  $("rbreak").innerHTML=bd;
+
+  var isAdmin = (S.name==="꾸메땅");
+  /* 순위 점수 — 처음부터 다시 도전하면 그 점수로 고쳐 올립니다.
+     오답 복습 점수는 올라가지 않습니다(renderRetryResult). */
+  var r=loadR(), hadScore=null, at=-1;
+  for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
+  if(!isAdmin){
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
+    saveR(r);
+  }
+  S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">'+(hadScore===null?"순위에 올랐습니다":"순위 점수를 고쳤습니다")+'</span>'+
+    '<span class="note">'+(hadScore!==null
+      ? '다시 도전한 <b>'+S.score+'점</b>으로 '+S.level+'단계 순위를 고쳤습니다. 지난 점수는 '+hadScore+'점이었습니다.'
+      : '<b>'+esc(S.name)+'</b> 님의 <b>'+S.score+'점</b>이 '+S.level+'단계 순위에 올랐습니다. 처음부터 다시 도전하면 그때 점수로 고쳐집니다.')+'</span></div>';
+  miniRank(S.level);
+
+  if(S.wrong.length){
+    var w='<h3>틀린 문제 다시 보기</h3><div class="wrongs">';
+    S.wrong.forEach(function(qi,n){
+      var q=L.qs[qi];
+      var shown = q.order ? (q.ko || q.parts.join(" "))
+                : q.word ? q.word
+                : (q.sent? q.sent.replace(/\*\*(.+?)\*\*/g,"$1").replace(/<br>/g," ") : q.q.replace(/<[^>]+>/g," ").replace(/\*\*/g,""));
+      shown = unent(shown).replace(/\s+/g," ").trim();
+      w+='<div class="wrong" data-tag="'+escA(q.tag||"")+'" data-kind="'+escA(q.type||"")+'"><div class="top"><span class="no">'+(n+1)+'</span><span class="q">'+esc(shown)+'</span></div>'+
+         '<div class="a">정답 <b>'+esc(q.order ? q.parts.join(" ")
+            : q.write ? q.ans
+            : q.multi ? q.ans.map(function(k){ return q.opts[k].replace(/\*\*/g,""); }).join(" · ")
+            : q.opts[q.a].replace(/\*\*/g,""))+'</b></div></div>';
+    });
+    w+='</div>';
+    $("rwrong").innerHTML=w;
+  } else $("rwrong").innerHTML="";
+
+  if(!S.wrong.length){ S.finished[S.level]=true; S.active=0; }
+  $("rnext").innerHTML = levelRowHTML();
+  $("ractions").innerHTML=actionsHTML(S.wrong.length, S.wrong.length? "틀린 "+S.wrong.length+"문제 다시 풀기":"");
+  var rb=$("retryBtn");
+  if(rb) rb.addEventListener("click",function(){
+    S.round=2;S.list=S.wrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  wireActions();
+  if(isAdmin){
+    S.rankNote = "";
+    $("rsubmit").innerHTML='<div class="submit-box"><span class="h">관리자 보기</span>'+
+      '<span class="note">선생님 확인용입니다. 순위에는 기록하지 않고, 단계는 아무 데나 들어가실 수 있습니다.</span></div>';
+  }
+  show("result");
+  openPraise(S.score, total, S.correct, S.wrong.length);
+}
+
+function levelRowHTML(){
+  var h='<div class="lvrow"><span class="lvrow-h">단계 고르기</span><div class="lvrow-btns">';
+  [1,2,3,4].forEach(function(k){
+    var on = (k===S.level);
+    var lock = false;
+    h+='<button class="lvchip'+(on?" on":"")+'" data-lv="'+k+'"'+(lock?' disabled':'')+'>'+k+'단계</button>';
+  });
+  h+='</div></div>';
+  return h;
+}
+function actionsHTML(remain, retryLabel){
+  var ac="";
+  if(remain) ac+='<button class="btn" id="retryBtn">'+retryLabel+'</button>';
+  else if(S.level<4) ac+='<button class="btn" id="nextLvBtn">'+(S.level+1)+'단계 도전하기</button>';
+  ac+='<button class="btn '+(remain||S.level<4?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">'+(remain?"잠시 나가기":"단계 선택으로")+'</button>';
+  return ac;
+}
+function wireActions(){
+  var nb=$("nextLvBtn");
+  if(nb) nb.addEventListener("click",function(){ S.level=S.level+1; renderLearn(); });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row=$("rnext");
+  if(row) Array.prototype.forEach.call(row.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){
+      var k=+this.dataset.lv;
+      if(k===S.level) return;
+      S.level=k; renderLearn();
+    });
+  });
+}
+
+function renderRetryResult(){
+  clearProg();
+  var done=S.list.length, still=S.retryWrong.length, got=done-still;
+  if(!still){ S.finished[S.level]=true; S.active=0; }
+  $("rtitle").textContent="오답 복습 결과";
+  $("rscore").textContent=got;
+  $("rpraise").textContent = still===0 ? "오답을 모두 정복했어요" : still+"문제가 아직 남았어요";
+  $("rsub").textContent = still===0 ? S.level+"단계를 깔끔하게 마무리했습니다." : "한 번 더 풀면 확실하게 남습니다.";
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+  $("rbreak").style.gridTemplateColumns = "repeat(3,1fr)";
+  $("rbreak").innerHTML='<div class="bd"><div class="t">맞은 문제</div><div class="v">'+got+'</div></div>'+
+    '<div class="bd"><div class="t">남은 문제</div><div class="v">'+still+'</div></div>'+
+    '<div class="bd"><div class="t">순위 점수</div><div class="v">'+S.score+'</div></div>';
+  $("rsubmit").innerHTML='<div class="submit-box"><span class="h">순위 안내</span>'+
+    '<span class="note">복습 점수는 순위에 올라가지 않습니다. 순위는 <b>처음부터 다시 푼 도전 점수</b>로 고쳐집니다.</span></div>';
+  miniRank(S.level);
+  $("rwrong").innerHTML="";
+  $("rnext").innerHTML = levelRowHTML();
+  var ac="";
+  if(still) ac+='<button class="btn" id="againBtn">남은 '+still+'문제 또 풀기</button>';
+  ac+='<button class="btn '+(still?"ghost":"")+'" id="rankBtn">순위 보기</button>'+
+      '<button class="btn ghost" id="homeBtn">단계 선택으로</button>';
+  $("ractions").innerHTML=ac;
+  var ab=$("againBtn");
+  if(ab) ab.addEventListener("click",function(){
+    S.list=S.retryWrong.slice();S.retryWrong=[];S.i=0;renderQ();
+  });
+  $("rankBtn").addEventListener("click",function(){ S.rankTab=String(S.level); renderRank(); });
+  $("homeBtn").addEventListener("click",goHome);
+  var row2=$("rnext");
+  if(row2) Array.prototype.forEach.call(row2.querySelectorAll(".lvchip"),function(b){
+    b.addEventListener("click",function(){ var k=+this.dataset.lv; if(k!==S.level){ S.level=k; renderLearn(); } });
+  });
+  show("result");
+  document.querySelector("#result .of").textContent="/ "+done+"문제";
+}
+
+/* ===================== 순위 ===================== */
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
+  var at=-1;
+  for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
+  var top=rows.slice(0,5);
+  if(at>=5) top.push(rows[at]);
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
+    '<div class="tablewrap"><table class="rank"><thead><tr>'+
+    '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
+    '</tr></thead><tbody>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
+  h+='</div>';
+  box.innerHTML=h;
+}
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
+}
+function renderRank(){
+  Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+    b.classList.toggle("on", b.dataset.t===S.rankTab);
+  });
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
+  show("rank");
+}
+
+/* ===================== 시작 배선 ===================== */
+function goHome(){
+  if(S.active){
+    var cur="quiz";
+    for(var i=0;i<SCREENS.length;i++) if(!$(SCREENS[i]).classList.contains("hide")) cur=SCREENS[i];
+    if(cur==="learn"||cur==="quiz"||cur==="result") S.resume=cur;
+  }
+  refreshStart(); show("start");
+}
+
+try{ var sn=localStorage.getItem(NKEY); if(sn){ S.name=sn; $("nameIn").value=sn; } }catch(e){}
+$("saveName").addEventListener("click",function(){
+  var v=($("nameIn").value||"").trim();
+  if(!v){ $("nameNote").innerHTML='<b style="color:var(--no)">이름을 적어 주세요.</b>'; return; }
+  S.name=v; try{localStorage.setItem(NKEY,v);}catch(e){}
+  $("nameNote").innerHTML='<b style="color:var(--ok)">‘'+esc(v)+'’ 이름으로 도전합니다.</b> 순위에는 각 단계의 가장 최근 도전 점수가 올라갑니다.';
+  refreshStart();
+});
+$("nameIn").addEventListener("input",function(){ S.name=this.value.trim(); });
+$("openRank").addEventListener("click",function(){ S.rankTab="all"; renderRank(); });
+$("rankHome").addEventListener("click",goHome);
+$("clearBtn").addEventListener("click",function(){
+  if(confirm("저장된 순위 기록을 모두 지울까요?")){ saveR([]); renderRank(); refreshStart(); }
+});
+Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
+  b.addEventListener("click",function(){ S.rankTab=this.dataset.t; renderRank(); });
+});
+$("pmClose").addEventListener("click",closePraise);
+document.addEventListener("keydown",function(e){
+  if(!$("praiseBox").classList.contains("hide")&&(e.key==="Enter"||e.key==="Escape")){ e.preventDefault(); closePraise(); }
+});
+$("toQuiz").addEventListener("click",startQuiz);
+$("learnBack").addEventListener("click",goHome);
+
+/* ===================== 이어서 풀기 ===================== */
+var PKEY = RKEY + "_prog";
+function saveProg(){
+  try{
+    if(!S.level || !S.list || !S.list.length) return;
+    localStorage.setItem(PKEY, JSON.stringify({
+      name:S.name, level:S.level, list:S.list, i:S.i,
+      correct:S.correct, wrong:S.wrong, byType:S.byType,
+      round:S.round, retryWrong:S.retryWrong, t:Date.now()
+    }));
+  }catch(e){}
+}
+function clearProg(){ try{ localStorage.removeItem(PKEY); }catch(e){} }
+function loadProg(){
+  try{
+    var p = JSON.parse(localStorage.getItem(PKEY) || "null");
+    if(!p || !p.list || !p.list.length) return null;
+    if(p.i >= p.list.length) return null;
+    if(Date.now() - (p.t || 0) > 1209600000) return null;   /* 두 주가 지나면 버립니다 */
+    return p;
+  }catch(e){ return null; }
+}
+function resumeProg(){
+  var p = loadProg();
+  if(!p) return;
+  S.name = p.name; S.level = p.level; S.list = p.list; S.i = p.i;
+  S.correct = p.correct || 0; S.wrong = p.wrong || [];
+  S.byType = p.byType || {n:[0,0],a:[0,0],v:[0,0]};
+  S.round = p.round || 1; S.retryWrong = p.retryWrong || [];
+  S.active = S.level; S.resume = "quiz";
+  S.picked = -1; S.answered = false;
+  try{ $("nameIn").value = S.name; }catch(e){}
+  renderQ();
+}
+function progBanner(){
+  var el = $("resumeBar");
+  if(!el) return;
+  var p = loadProg();
+  var typed = (($("nameIn") && $("nameIn").value) || "").trim();
+  if(!p || (typed && p.name !== typed)){ el.className = "hide"; el.innerHTML = ""; return; }
+  el.className = "resumebar";
+  el.innerHTML = '<span class="h">이어서 풀기</span>' +
+    '<span class="note"><b>' + esc(p.name) + '</b> 님, <b>' + p.level + '단계 ' + (p.i + 1) + '번</b> 문제까지 풀었습니다.</span>' +
+    '<div class="row"><button class="btn" id="resumeGo">이어서 풀기</button>' +
+    '<button class="btn ghost small" id="resumeNo">처음부터 하기</button></div>';
+  $("resumeGo").addEventListener("click", resumeProg);
+  $("resumeNo").addEventListener("click", function(){ clearProg(); progBanner(); });
+}
+
+refreshStart();
+
+</script>
+<script src="/kkt.js"></script>
+</body></html>
