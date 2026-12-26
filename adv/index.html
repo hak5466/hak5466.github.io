@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-10 · 부사 Level Up · 중1</span></h1>
@@ -440,63 +434,63 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 var L1 = [
   {type:"n", tag:"한글로 이해", q:"<b>어떻게 · 언제 · 어디서 · 얼마나</b>를 말해 주는 말을 무엇이라고 할까요?",
    opts:["부사","명사","접속사","감탄사","전치사"], a:0,
-   exp:"움직임이나 모습을 더 자세히 말해 주는 말이 <b>부사[어떻게·언제·어디서]</b>입니다. ‘빨리, 어제, 여기, 아주’가 모두 부사입니다."},
+   exp:"움직임이나 모습을 더 자세히 말해 주는 말이 <b>부사<span class=gl>(어떻게·언제·어디서)</span></b>입니다. ‘빨리, 어제, 여기, 아주’가 모두 부사입니다."},
 
   {type:"n", tag:"한글로 이해", sent:"그는 빨리 달린다.", q:"‘달린다’를 꾸며 주는 말은 무엇인가요?",
    opts:["빨리","그는","달린다","그","는"], a:0,
-   exp:"<b>빨리</b>가 ‘어떻게 달리는지’를 말해 줍니다. 동사[움직임·상태]를 꾸며 주는 말이 부사[어떻게·언제·어디서]입니다."},
+   exp:"<b>빨리</b>가 ‘어떻게 달리는지’를 말해 줍니다. 동사<span class=gl>(움직임·상태)</span>를 꾸며 주는 말이 부사<span class=gl>(어떻게·언제·어디서)</span>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"부사[어떻게·언제·어디서]가 꾸며 줄 수 있는 것으로 알맞은 것은?",
+  {type:"n", tag:"한글로 이해", q:"부사<span class=gl>(어떻게·언제·어디서)</span>가 꾸며 줄 수 있는 것으로 알맞은 것은?",
    opts:["동사·형용사·다른 부사","명사만","숫자만","이름만","아무것도 꾸미지 않는다"], a:0,
-   exp:"부사는 <b>명사[사람이나 사물의 이름]만 빼고</b> 여러 가지를 꾸밉니다. 명사를 꾸미는 일은 형용사[어떠한지]가 맡습니다."},
+   exp:"부사는 <b>명사<span class=gl>(이름)</span>만 빼고</b> 여러 가지를 꾸밉니다. 명사를 꾸미는 일은 형용사<span class=gl>(어떠한지)</span>가 맡습니다."},
 
   {type:"n", tag:"한글로 이해", q:"‘예쁜 꽃’과 ‘예쁘게 웃는다’의 차이로 알맞은 것은?",
    opts:["앞은 명사를 꾸미고, 뒤는 동사를 꾸민다","둘 다 명사를 꾸민다","둘 다 동사를 꾸민다","앞은 동사를, 뒤는 명사를 꾸민다","앞은 부사, 뒤는 형용사다"], a:0,
-   exp:"‘예쁜’은 명사[사람이나 사물의 이름]를 꾸미니 <b>형용사[어떠한지]</b>, ‘예쁘게’는 동사를 꾸미니 <b>부사</b>입니다."},
+   exp:"‘예쁜’은 명사<span class=gl>(이름)</span>를 꾸미니 <b>형용사<span class=gl>(어떠한지)</span></b>, ‘예쁘게’는 동사를 꾸미니 <b>부사</b>입니다."},
 
   {type:"n", tag:"한글로 이해", sent:"아주 큰 집", q:"‘아주’는 무엇을 꾸며 주나요?",
    opts:["형용사 ‘큰’","명사 ‘집’","동사","자기 자신","아무것도 꾸미지 않는다"], a:0,
-   exp:"‘아주’는 <b>형용사[어떠한지] ‘큰’</b>을 더 세게 만들어 줍니다. 부사[어떻게·언제·어디서]는 형용사도 꾸밉니다."},
+   exp:"‘아주’는 <b>형용사<span class=gl>(어떠한지)</span> ‘큰’</b>을 더 세게 만들어 줍니다. 부사<span class=gl>(어떻게·언제·어디서)</span>는 형용사도 꾸밉니다."},
 
-  {type:"n", tag:"한글로 이해", q:"부사[어떻게·언제·어디서]에 대한 설명으로 <b>맞는</b> 것은?",
+  {type:"n", tag:"한글로 이해", q:"부사<span class=gl>(어떻게·언제·어디서)</span>에 대한 설명으로 <b>맞는</b> 것은?",
    opts:["빼도 문장은 말이 되고, 뜻만 덜 자세해진다","빼면 문장이 말이 되지 않는다","반드시 문장 맨 앞에 온다","반드시 주어 자리에 온다","명사 앞에만 온다"], a:0,
-   exp:"‘그는 달린다’만 해도 문장입니다. 부사[어떻게·언제·어디서]는 <b>더 자세하게</b> 해 줄 뿐입니다."},
+   exp:"‘그는 달린다’만 해도 문장입니다. 부사<span class=gl>(어떻게·언제·어디서)</span>는 <b>더 자세하게</b> 해 줄 뿐입니다."},
 
   {type:"n", tag:"한글로 이해", sent:"나는 어제 학교에 갔다.", q:"‘어제’가 알려 주는 것은?",
    opts:["언제 갔는지","어디로 갔는지","어떻게 갔는지","누가 갔는지","얼마나 갔는지"], a:0,
-   exp:"<b>어제</b>는 때를 알려 주는 부사[어떻게·언제·어디서]입니다. 부사는 어떻게·언제·어디서·얼마나를 말해 줍니다."},
+   exp:"<b>어제</b>는 때를 알려 주는 부사<span class=gl>(어떻게·언제·어디서)</span>입니다. 부사는 어떻게·언제·어디서·얼마나를 말해 줍니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 <b>부사[어떻게·언제·어디서]</b>를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 <b>부사<span class=gl>(어떻게·언제·어디서)</span></b>를 모두 고르세요. (여러 개)",
    opts:["빨리","조용히","아주","학교","예쁜"], ans:[0,1,2],
-   exp:"빨리 · 조용히 · 아주가 부사입니다. ‘학교’는 명사[사람이나 사물의 이름], ‘예쁜’은 형용사[어떠한지]입니다."},
+   exp:"빨리 · 조용히 · 아주가 부사입니다. ‘학교’는 명사<span class=gl>(이름)</span>, ‘예쁜’은 형용사<span class=gl>(어떠한지)</span>입니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>어떻게</b>를 말해 주는 부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"<b>어떻게</b>를 말해 주는 부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["천천히","조용히","열심히","어제","여기"], ans:[0,1,2],
    exp:"천천히 · 조용히 · 열심히는 방법을, 어제는 때를, 여기는 곳을 말해 줍니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"<b>언제</b>를 말해 주는 부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"<b>언제</b>를 말해 주는 부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["어제","오늘","지금","여기","빨리"], ans:[0,1,2],
    exp:"어제 · 오늘 · 지금은 때를 알려 줍니다."},
 
-  {type:"n", tag:"한글로 이해", q:"밑줄 친 말이 <b>부사[어떻게·언제·어디서]</b>인 것은?",
+  {type:"n", tag:"한글로 이해", q:"밑줄 친 말이 <b>부사<span class=gl>(어떻게·언제·어디서)</span></b>인 것은?",
    opts:["그는 **빨리** 달린다.","**빠른** 자동차","**예쁜** 꽃","**큰** 집","**착한** 아이"], a:0,
-   exp:"‘빨리’는 동사 ‘달린다’를 꾸미므로 부사입니다. 나머지는 모두 명사[사람이나 사물의 이름]를 꾸미는 형용사[어떠한지]입니다."},
+   exp:"‘빨리’는 동사 ‘달린다’를 꾸미므로 부사입니다. 나머지는 모두 명사<span class=gl>(이름)</span>를 꾸미는 형용사<span class=gl>(어떠한지)</span>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"다음 중 부사[어떻게·언제·어디서]가 <b>들어 있지 않은</b> 문장은?",
+  {type:"n", tag:"한글로 이해", q:"다음 중 부사<span class=gl>(어떻게·언제·어디서)</span>가 <b>들어 있지 않은</b> 문장은?",
    opts:["그는 학생이다.","그는 빨리 달린다.","나는 어제 왔다.","여기 앉으세요.","아주 맛있다."], a:0,
    exp:"첫 문장에는 꾸며 주는 말이 없습니다. 나머지에는 빨리 · 어제 · 여기 · 아주가 들어 있습니다."},
 
-  {type:"a", tag:"쉬운 영어", q:"다음 중 <b>부사[어떻게·언제·어디서]</b>는?",
+  {type:"a", tag:"쉬운 영어", q:"다음 중 <b>부사<span class=gl>(어떻게·언제·어디서)</span></b>는?",
    opts:["slowly","slow","happy","cat","big"], a:0, eng:true,
-   exp:"slowly(천천히)는 ‘어떻게’를 말하는 부사[어떻게·언제·어디서]입니다. slow는 형용사[어떠한지](느린)입니다."},
+   exp:"slowly(천천히)는 ‘어떻게’를 말하는 부사<span class=gl>(어떻게·언제·어디서)</span>입니다. slow는 형용사<span class=gl>(어떠한지)</span>(느린)입니다."},
 
-  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>부사[어떻게·언제·어디서]</b>를 모두 고르세요. (여러 개)",
+  {type:"a", tag:"쉬운 영어", multi:true, eng:true, q:"<b>부사<span class=gl>(어떻게·언제·어디서)</span></b>를 모두 고르세요. (여러 개)",
    opts:["very","here","now","dog","pretty"], ans:[0,1,2],
-   exp:"아주(얼마나) · 여기(어디서) · 지금(언제)은 부사입니다. dog는 명사[사람이나 사물의 이름], pretty는 형용사[어떠한지]입니다."},
+   exp:"아주(얼마나) · 여기(어디서) · 지금(언제)은 부사입니다. dog는 명사<span class=gl>(이름)</span>, pretty는 형용사<span class=gl>(어떠한지)</span>입니다."},
 
-  {type:"a", tag:"쉬운 영어", q:"<b>slow</b>(느린)를 부사[어떻게·언제·어디서]로 바꾸면?",
+  {type:"a", tag:"쉬운 영어", q:"<b>slow</b>(느린)를 부사<span class=gl>(어떻게·언제·어디서)</span>로 바꾸면?",
    opts:["slowly","slowy","slowely","slowness","slows"], a:0, eng:true,
-   exp:"형용사[어떠한지]에 <b>-ly</b>를 붙이면 부사[어떻게·언제·어디서]가 됩니다. slow → slowly(천천히)"},
+   exp:"형용사<span class=gl>(어떠한지)</span>에 <b>-ly</b>를 붙이면 부사<span class=gl>(어떻게·언제·어디서)</span>가 됩니다. slow → slowly(천천히)"},
 
   {type:"a", tag:"쉬운 영어", q:"‘<b>아주</b>’를 영어로 하면?",
    opts:["very","many","fast","here","now"], a:0, eng:true,
@@ -509,12 +503,12 @@ var L1 = [
   {type:"a", tag:"쉬운 영어", sent:"He runs ___ .", q:"‘그는 빨리 달린다’가 되도록 알맞은 것은?",
    opts:["fast","fastly","a fast","fasts","the fast"], a:0, eng:true,
    ko:"그는 빨리 달린다.",
-   exp:"fast는 모양 그대로 부사[어떻게·언제·어디서]로도 씁니다. fastly라는 말은 없습니다."},
+   exp:"fast는 모양 그대로 부사<span class=gl>(어떻게·언제·어디서)</span>로도 씁니다. fastly라는 말은 없습니다."},
 
   {type:"a", tag:"쉬운 영어", sent:"It is ___ big.", q:"‘그것은 아주 크다’가 되도록 알맞은 것은?",
    opts:["very","veryly","many","a very","verys"], a:0, eng:true,
    ko:"그것은 아주 크다.",
-   exp:"형용사[어떠한지] big을 꾸미는 부사[어떻게·언제·어디서] <b>very</b>입니다."},
+   exp:"형용사<span class=gl>(어떠한지)</span> big을 꾸미는 부사<span class=gl>(어떻게·언제·어디서)</span> <b>very</b>입니다."},
 
   {type:"a", tag:"쉬운 영어", sent:"She sings **well**.", q:"밑줄 친 well이 알려 주는 것은?",
    opts:["어떻게","언제","어디서","얼마나","누가"], a:0,
@@ -771,61 +765,61 @@ var L4 = [
 var X1 = [
   {type:"n", tag:"한글로 이해", sent:"그녀는 조용히 문을 닫았다.", q:"‘닫았다’를 꾸며 주는 말은 무엇인가요?",
    opts:["조용히","그녀는","문을","닫았다","문장 전체"], a:0,
-   exp:"어떻게 닫았는지 → <b>조용히</b>. 부사[어떻게·언제·어디서]입니다."},
+   exp:"어떻게 닫았는지 → <b>조용히</b>. 부사<span class=gl>(어떻게·언제·어디서)</span>입니다."},
 
   {type:"n", tag:"한글로 이해", sent:"우리는 여기에서 놀았다.", q:"‘여기에서’가 알려 주는 것은?",
    opts:["어디서 놀았는지","언제 놀았는지","누가 놀았는지","무엇을 했는지","얼마나 놀았는지"], a:0,
-   exp:"곳을 알려 주는 부사[어떻게·언제·어디서] → here"},
+   exp:"곳을 알려 주는 부사<span class=gl>(어떻게·언제·어디서)</span> → here"},
 
   {type:"n", tag:"한글로 이해", sent:"나는 항상 아침을 먹는다.", q:"‘항상’이 알려 주는 것은?",
    opts:["얼마나 자주 먹는지","어디서 먹는지","무엇을 먹는지","누가 먹는지","왜 먹는지"], a:0,
-   exp:"얼마나 자주 → 빈도부사[어떻게·언제·어디서] always"},
+   exp:"얼마나 자주 → 빈도부사<span class=gl>(어떻게·언제·어디서)</span> always"},
 
   {type:"n", tag:"한글로 이해", sent:"그는 너무 빨리 말한다.", q:"‘너무’는 무엇을 꾸며 주나요?",
    opts:["부사 ‘빨리’","명사 ‘그’","동사만","문장 전체만","아무것도 꾸미지 않는다"], a:0,
-   exp:"부사[어떻게·언제·어디서]는 다른 <b>부사</b>도 꾸밉니다. too fast"},
+   exp:"부사<span class=gl>(어떻게·언제·어디서)</span>는 다른 <b>부사</b>도 꾸밉니다. too fast"},
 
-  {type:"n", tag:"한글로 이해", q:"‘친절한 선생님’과 ‘친절하게 말한다’에서 부사[어떻게·언제·어디서]는?",
+  {type:"n", tag:"한글로 이해", q:"‘친절한 선생님’과 ‘친절하게 말한다’에서 부사<span class=gl>(어떻게·언제·어디서)</span>는?",
    opts:["친절하게","친절한","선생님","말한다","친절한과 친절하게 둘 다"], a:0,
-   exp:"동사[움직임·상태] ‘말한다’를 꾸미는 <b>친절하게</b>가 부사[어떻게·언제·어디서]입니다."},
+   exp:"동사<span class=gl>(움직임·상태)</span> ‘말한다’를 꾸미는 <b>친절하게</b>가 부사<span class=gl>(어떻게·언제·어디서)</span>입니다."},
 
   {type:"n", tag:"한글로 이해", q:"‘그는 열심히 공부한다’에서 ‘열심히’를 빼면 어떻게 될까요?",
    opts:["문장은 되지만 덜 자세해진다","문장이 되지 않는다","뜻이 반대가 된다","주어가 없어진다","동사가 없어진다"], a:0,
-   exp:"부사[어떻게·언제·어디서]는 빼도 문장이 됩니다. ‘그는 공부한다.’"},
+   exp:"부사<span class=gl>(어떻게·언제·어디서)</span>는 빼도 문장이 됩니다. ‘그는 공부한다.’"},
 
   {type:"n", tag:"한글로 이해", q:"‘오늘’은 어떤 것을 말해 주는 부사일까요?",
    opts:["언제","어디서","어떻게","얼마나 자주","누구"], a:0,
    exp:"때를 알려 줍니다. today"},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"다음 중 부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["천천히","자주","매우","느리게","느린"], ans:[0,1,2,3],
-   exp:"‘느린’만 형용사[어떠한지]입니다. ‘느린 기차’처럼 이름을 꾸밉니다. ‘느리게’는 부사[어떻게·언제·어디서]라 ‘느리게 간다’처럼 움직임을 꾸밉니다."},
+   exp:"‘느린’만 형용사<span class=gl>(어떠한지)</span>입니다. ‘느린 기차’처럼 이름을 꾸밉니다. ‘느리게’는 부사<span class=gl>(어떻게·언제·어디서)</span>라 ‘느리게 간다’처럼 움직임을 꾸밉니다."},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"어디서를 말해 주는 부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"어디서를 말해 주는 부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["여기에","저기에","밖에","어제","빨리"], ans:[0,1,2],
    exp:"here · there · outside"},
 
-  {type:"n", tag:"한글로 이해", multi:true, q:"얼마나 자주를 말해 주는 부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"n", tag:"한글로 이해", multi:true, q:"얼마나 자주를 말해 주는 부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["항상","자주","가끔","빨리","여기"], ans:[0,1,2],
    exp:"always · often · sometimes"},
 
-  {type:"n", tag:"한글로 이해", q:"밑줄 친 말이 부사[어떻게·언제·어디서]인 것은?",
+  {type:"n", tag:"한글로 이해", q:"밑줄 친 말이 부사<span class=gl>(어떻게·언제·어디서)</span>인 것은?",
    opts:["그는 **열심히** 일한다.","그는 **부지런한** 사람이다.","**큰** 나무가 있다.","그것은 **내** 책이다.","**빨간** 모자를 샀다."], a:0,
-   exp:"동사[움직임·상태] ‘일한다’를 꾸미는 <b>열심히</b>가 부사[어떻게·언제·어디서]입니다."},
+   exp:"동사<span class=gl>(움직임·상태)</span> ‘일한다’를 꾸미는 <b>열심히</b>가 부사<span class=gl>(어떻게·언제·어디서)</span>입니다."},
 
-  {type:"n", tag:"한글로 이해", q:"다음 중 부사[어떻게·언제·어디서]가 들어 있지 <b>않은</b> 문장은?",
+  {type:"n", tag:"한글로 이해", q:"다음 중 부사<span class=gl>(어떻게·언제·어디서)</span>가 들어 있지 <b>않은</b> 문장은?",
    opts:["이것은 내 가방이다.","그는 빨리 걷는다.","나는 오늘 바쁘다.","그녀는 아주 예쁘다.","우리는 자주 만난다."], a:0,
-   exp:"빨리 · 오늘 · 아주 · 자주가 부사[어떻게·언제·어디서]입니다."},
+   exp:"빨리 · 오늘 · 아주 · 자주가 부사<span class=gl>(어떻게·언제·어디서)</span>입니다."},
 
-  {type:"a", tag:"쉬운 영어", q:"다음 중 부사[어떻게·언제·어디서]는?",
+  {type:"a", tag:"쉬운 영어", q:"다음 중 부사<span class=gl>(어떻게·언제·어디서)</span>는?",
    opts:["quickly","quick","school","happy","sing"], a:0,
    exp:"quick(빠른) + ly → <b>quickly</b>(빨리)"},
 
-  {type:"a", tag:"쉬운 영어", multi:true, q:"부사[어떻게·언제·어디서]를 모두 고르세요. (여러 개)",
+  {type:"a", tag:"쉬운 영어", multi:true, q:"부사<span class=gl>(어떻게·언제·어디서)</span>를 모두 고르세요. (여러 개)",
    opts:["often","there","today","tall","book"], ans:[0,1,2],
-   exp:"tall은 형용사[어떠한지], book은 명사[사람이나 사물의 이름]입니다."},
+   exp:"tall은 형용사<span class=gl>(어떠한지)</span>, book은 명사<span class=gl>(이름)</span>입니다."},
 
-  {type:"a", tag:"쉬운 영어", q:"kind(친절한)를 부사[어떻게·언제·어디서]로 바꾸면?",
+  {type:"a", tag:"쉬운 영어", q:"kind(친절한)를 부사<span class=gl>(어떻게·언제·어디서)</span>로 바꾸면?",
    opts:["kindly","kinds","kinder","kindness","kinded"], a:0,
    exp:"kind + ly → <b>kindly</b>(친절하게)"},
 
@@ -840,12 +834,12 @@ var X1 = [
   {type:"a", tag:"쉬운 영어", sent:"She speaks ___ .", q:"‘그녀는 조용히 말한다’가 되도록 알맞은 것은?",
    opts:["quietly","quiet","quiets","quieter","a quiet"], a:0, eng:true,
    ko:"그녀는 조용히 말한다.",
-   exp:"동사[움직임·상태] speaks를 꾸미는 부사[어떻게·언제·어디서] <b>quietly</b>"},
+   exp:"동사<span class=gl>(움직임·상태)</span> speaks를 꾸미는 부사<span class=gl>(어떻게·언제·어디서)</span> <b>quietly</b>"},
 
   {type:"a", tag:"쉬운 영어", sent:"I am ___ happy.", q:"‘나는 아주 행복하다’가 되도록 알맞은 것은?",
    opts:["very","much","many","well","good"], a:0, eng:true,
    ko:"나는 아주 행복하다.",
-   exp:"형용사[어떠한지] happy를 꾸미는 <b>very</b>"},
+   exp:"형용사<span class=gl>(어떠한지)</span> happy를 꾸미는 <b>very</b>"},
 
   {type:"a", tag:"쉬운 영어", sent:"We play soccer **today**.", q:"밑줄 친 today가 알려 주는 것은?",
    opts:["언제","어디서","어떻게","누가","무엇을"], a:0,
@@ -931,13 +925,13 @@ var X2 = [
    ko:"나는 오늘 아침 일찍 일어났다.",
    exp:"early는 모양 그대로 부사(일찍)로도 씁니다."},
 
-  {type:"v", tag:"구별", q:"다음 중 부사가 들어 있지 <b>않은</b> 문장은?",
-   opts:["She has a lovely cat.","She smiles happily.","He came late.","We often meet.","It is very cold."], a:0,
-   exp:"lovely는 형용사(사랑스러운)입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 빨리 달린다.’가 되도록 차례를 놓으세요.",
+   parts:["He", "runs", "fast."],
+   exp:"부사는 동사 뒤에 놓습니다."},
 
-  {type:"v", tag:"구별", q:"다음 중 어법상 <b>틀린</b> 것은?",
-   opts:["She speaks very quiet.","He works hard every day.","She sings well.","They run fast.","I came home late."], a:0,
-   exp:"동사 speaks를 꾸미므로 부사 <b>quietly</b>를 씁니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 노래를 아주 잘 부른다.’가 되도록 차례를 놓으세요.",
+   parts:["She sings", "very", "well."],
+   exp:"very는 부사 앞, well은 동사를 꾸밉니다."}
 ];
 
 var X3 = [
@@ -1019,13 +1013,13 @@ var X3 = [
    opts:["She came home **late**.","It was a **late** night.","I took the **late** bus.","He is a **fast** swimmer.","It was a **hard** test."], a:0,
    exp:"동사 came을 꾸미는 late(늦게)가 부사입니다."},
 
-  {type:"v", tag:"구별하기", multi:true, eng:true, q:"밑줄 친 말이 <b>부사</b>인 것을 모두 고르세요. (여러 개)",
-   opts:["She works **hard**.","He got up **early**.","They sang **loudly**.","an **early** train","a **loud** voice"], ans:[0,1,2],
-   exp:"동사를 꾸미면 부사, 명사 앞이면 형용사입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 항상 여섯 시에 일어난다.’가 되도록 차례를 놓으세요.",
+   parts:["I", "always", "get up", "at six."],
+   exp:"빈도부사는 <b>일반동사 앞</b>에 놓습니다."},
 
-  {type:"v", tag:"구별하기", q:"다음 중 어법상 <b>틀린</b> 문장은?",
-   opts:["He speaks English very good.","He speaks English very well.","He is a good speaker.","His English is good.","He speaks slowly."], a:0,
-   exp:"동사를 꾸밀 때는 good이 아니라 <b>well</b>"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 결코 늦지 않는다.’가 되도록 차례를 놓으세요.",
+   parts:["She", "is", "never", "late."],
+   exp:"빈도부사는 <b>be동사 뒤</b>에 놓습니다."}
 ];
 
 var X4 = [
@@ -1087,12 +1081,13 @@ var X4 = [
    ko:"그는 피아노를 잘 친다.",
    exp:"‘잘’ → <b>well</b>"},
 
-  {type:"v", tag:"문장 채우기", write:true, ans:"She is never late", alt:["She is never late for school"], q:"우리말에 맞게 영어로 써 보세요.<br><span class=\"eng\">‘그녀는 결코 늦지 않는다’ (She 로 시작해서, late 사용)</span>",
-   exp:"<b>She is never late.</b> never는 be동사 뒤에 놓습니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 그 상자를 조심스럽게 옮겼다.’가 되도록 차례를 놓으세요.",
+   parts:["He moved", "the box", "carefully."],
+   exp:"-ly가 붙은 부사는 목적어 뒤에 놓습니다."},
 
-  {type:"v", tag:"정리", q:"다음 설명 중 <b>맞는</b> 것은?",
-   opts:["빈도부사는 일반동사 앞, be동사 뒤에 놓는다.","부사는 명사를 꾸민다.","fast의 부사형은 fastly이다.","good의 부사형은 goodly이다.","hardly는 ‘열심히’라는 뜻이다."], a:0,
-   exp:"always · often · never는 일반동사 앞, be동사 뒤"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 어제 여기에 일찍 왔다.’가 되도록 차례를 놓으세요.",
+   parts:["She came", "here", "early", "yesterday."],
+   exp:"곳 → 때 차례로 놓습니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1215,7 +1210,7 @@ function learn4(){
     '<div class="ex">It is ___ cold.<span class="k">형용사를 꾸밈 → <b>very</b></span></div>'+
     '<p>빈칸이 <b>무엇을 꾸미는지</b> 먼저 보세요. 그러면 어떤 말이 들어갈지 정해집니다.</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">마지막 한마디</span>틀려도 괜찮습니다. 쓴 뒤에 정답과 비교해 보는 것만으로도 훨씬 오래 남습니다.</div>';
+  '<div class="tip"><span class="h">마지막 한마디</span>틀려도 괜찮습니다. 쓴 뒤에 정답과 견주어 보는 것만으로도 훨씬 오래 남습니다.</div>';
 }
 
 var LVCHEER = {
@@ -1233,34 +1228,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_adv_v1", NKEY="kkumettang_name";
-var GAME_SLUG="adv";
-var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "명사의 수와 양 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "감탄사 뽀개기", "구동사 Level Up"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1845,9 +1812,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -1963,101 +1930,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

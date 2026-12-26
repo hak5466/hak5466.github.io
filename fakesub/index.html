@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">05-03 · 가주어 진주어 Level Up · 중2</span></h1>
@@ -438,9 +432,9 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 /* ---------- LEVEL 1 : 가주어와 진주어 (한글만) ---------- */
 var L1 = [
-  {type:"n", tag:"개념", q:"<b>주어[주인]</b>는 무엇일까요?",
+  {type:"n", tag:"개념", q:"<b>주어<span class=gl>(문장의 임자)</span></b>는 무엇일까요?",
    opts:["‘누가 · 무엇이’에 해당하는 말","‘무엇을’에 해당하는 말","움직임을 나타내는 말","꾸며 주는 말","느낌을 나타내는 말"], a:0,
-   exp:"주어[주인]는 ‘누가 · 무엇이’에 해당하는 말입니다."},
+   exp:"주어<span class=gl>(문장의 임자)</span>는 ‘누가 · 무엇이’에 해당하는 말입니다."},
 
   {type:"n", tag:"개념", q:"영어 문장에서 <b>주어</b>가 서는 자리는 어디일까요?",
    opts:["문장 맨 앞 — 동사 앞","문장 맨 뒤","동사 바로 뒤","꾸미는 말 뒤","정해져 있지 않다"], a:0,
@@ -459,11 +453,11 @@ var L1 = [
    exp:"긴 주어를 뒤로 빼고, 빈 앞자리를 It이 대신 지킵니다. 이것이 가주어 구문입니다."},
 
   {type:"n", tag:"개념", q:"앞자리를 대신 지키는 It을 무엇이라고 부를까요?",
-   opts:["가주어[가짜 주어]","진주어[진짜 주어]","목적어[~을]","보어[보충해 주는 말]","의미상 주어[동작을 하는 사람]"], a:0,
+   opts:["가주어<span class=gl>(가짜 주어)</span>","진주어<span class=gl>(진짜 주어)</span>","목적어<span class=gl>(~을)</span>","보어<span class=gl>(설명해 주는 말)</span>","의미상 주어<span class=gl>(동작을 하는 사람)</span>"], a:0,
    exp:"자리만 지키는 가짜 주어라서 <b>가주어</b>라고 부릅니다."},
 
   {type:"n", tag:"개념", q:"뒤로 뺀 진짜 주어를 무엇이라고 부를까요?",
-   opts:["진주어[진짜 주어]","가주어[가짜 주어]","목적어[~을]","부사[어떻게 · 언제 · 어디서]","보어[보충해 주는 말]"], a:0,
+   opts:["진주어<span class=gl>(진짜 주어)</span>","가주어<span class=gl>(가짜 주어)</span>","목적어<span class=gl>(~을)</span>","부사<span class=gl>(어떻게 · 언제 · 어디서)</span>","보어<span class=gl>(설명해 주는 말)</span>"], a:0,
    exp:"뒤에 있어도 그것이 진짜 주어이므로 <b>진주어</b>입니다."},
 
   {type:"n", tag:"개념", q:"<b>가주어 it</b>은 우리말로 어떻게 옮길까요?",
@@ -476,19 +470,19 @@ var L1 = [
 
   {type:"n", tag:"개념", q:"진주어 자리에 올 수 있는 것을 바르게 묶은 것은?",
    opts:["to부정사구 · 동명사구 · 명사절 — 이름 노릇을 하는 덩어리","형용사 한 낱말","부사 한 낱말","전치사 한 낱말","감탄사 한 낱말"], a:0,
-   exp:"진주어는 <b>이름 노릇[명사 노릇]을 하는 덩어리</b>입니다. 한 낱말짜리 형용사나 부사는 올 수 없습니다."},
+   exp:"진주어는 <b>이름 노릇<span class=gl>(명사 노릇)</span>을 하는 덩어리</b>입니다. 한 낱말짜리 형용사나 부사는 올 수 없습니다."},
 
-  {type:"n", tag:"개념", q:"<b>to부정사[to + 동사원형]의 명사적 용법</b>은 어떻게 옮길까요?",
+  {type:"n", tag:"개념", q:"<b>to부정사<span class=gl>(to + 동사원형)</span>의 명사적 용법</b>은 어떻게 옮길까요?",
    opts:["‘~하는 것은 · ~하기’","‘~할’","‘~하려고’","‘~하면서’","옮기지 않는다"], a:0,
    exp:"이름 노릇을 하는 용법이라 ‘~하는 것’으로 옮깁니다. 진주어에 가장 많이 쓰입니다."},
 
-  {type:"n", tag:"개념", q:"<b>동명사[동사원형 + -ing]</b>는 무슨 노릇을 할까요?",
+  {type:"n", tag:"개념", q:"<b>동명사<span class=gl>(동사원형 + -ing)</span></b>는 무슨 노릇을 할까요?",
    opts:["이름 노릇 — ‘~하는 것’","꾸미는 노릇","잇는 노릇","느낌을 나타내는 노릇","아무 노릇도 하지 않는다"], a:0,
    exp:"동명사도 이름 노릇을 하므로 진주어가 될 수 있습니다."},
 ];
 
 var X1 = [
-  {type:"n", tag:"개념", q:"<b>명사절[이름 노릇을 하는 절]</b>을 이끄는 말로 진주어에 가장 많이 쓰이는 것은?",
+  {type:"n", tag:"개념", q:"<b>명사절<span class=gl>(이름 노릇을 하는 절)</span></b>을 이끄는 말로 진주어에 가장 많이 쓰이는 것은?",
    opts:["that","and","but","very","so"], a:0,
    exp:"‘~라는 것은’을 뜻하는 that이 이끄는 절이 진주어가 됩니다."},
 
@@ -496,7 +490,7 @@ var X1 = [
    opts:["주어와 동사가 들어 있으면 절, 없으면 구","길이가 길면 절","우리말이면 구","낱말 수가 셋이면 절","가를 기준이 없다"], a:0,
    exp:"주어 + 동사를 갖추면 절, 갖추지 못하면 구입니다."},
 
-  {type:"n", tag:"개념", q:"<b>간접의문문[문장 속에 들어간 의문문]</b>의 차례는 어떻게 될까요?",
+  {type:"n", tag:"개념", q:"<b>간접의문문<span class=gl>(문장 속에 들어간 의문문)</span></b>의 차례는 어떻게 될까요?",
    opts:["의문사 + 주어 + 동사","의문사 + 동사 + 주어","주어 + 의문사 + 동사","동사 + 주어 + 의문사","차례가 없다"], a:0,
    exp:"물음표로 끝나는 의문문과 달리 <b>주어 + 동사</b> 차례로 돌아갑니다. 이 절도 진주어가 됩니다."},
 
@@ -508,8 +502,8 @@ var X1 = [
    opts:["‘~하는 것’ — 그 안에 명사까지 품는다","‘~라는 것’","‘~인지 아닌지’","‘~할 때’","옮기지 않는다"], a:0,
    exp:"what은 ‘무엇’과 ‘~하는 것’ 두 몫을 혼자 합니다. 이 절도 진주어가 됩니다."},
 
-  {type:"n", tag:"개념", q:"<b>의미상 주어[그 동작을 하는 사람]</b>란 무엇일까요?",
-   opts:["진주어가 나타내는 동작을 실제로 하는 사람","문장 전체의 주어","동사를 꾸미는 말","목적어[~을]","보어[보충해 주는 말]"], a:0,
+  {type:"n", tag:"개념", q:"<b>의미상 주어<span class=gl>(그 동작을 하는 사람)</span></b>란 무엇일까요?",
+   opts:["진주어가 나타내는 동작을 실제로 하는 사람","문장 전체의 주어","동사를 꾸미는 말","목적어<span class=gl>(~을)</span>","보어<span class=gl>(설명해 주는 말)</span>"], a:0,
    exp:"‘나에게는 쉽다’의 ‘나’처럼 그 일을 하는 사람이 의미상 주어입니다."},
 
   {type:"n", tag:"개념", q:"의미상 주어는 어디에 놓을까요?",
@@ -532,7 +526,7 @@ var X1 = [
    opts:["목적격 — 나를 · 그를 꼴","주격 — 나는 · 그는 꼴","소유격 — 나의 · 그의 꼴","복수형","원래 꼴 그대로"], a:0,
    exp:"전치사 뒤이므로 목적격입니다. for I(✕) · for me(○)"},
 
-  {type:"n", tag:"개념", q:"날씨 · 시간을 말하는 <b>비인칭주어[해석하지 않는 주어] it</b>과 가주어 it의 다른 점은?",
+  {type:"n", tag:"개념", q:"날씨 · 시간을 말하는 <b>비인칭주어<span class=gl>(해석하지 않는 주어)</span> it</b>과 가주어 it의 다른 점은?",
    opts:["가주어는 뒤에 진주어가 따라오고, 비인칭주어는 따라오지 않는다","둘이 같다","비인칭주어는 뒤에 온다","가주어는 해석한다","다른 점이 없다"], a:0,
    exp:"둘 다 뜻은 없습니다. 뒤에 <b>진주어 덩어리가 있느냐</b>로 가릅니다."},
 
@@ -757,13 +751,13 @@ var X2 = [
    opts:["가주어 자리에는 It만 쓰기 때문","easy가 틀렸기 때문","to swim이 틀렸기 때문","are가 틀렸기 때문","어색하지 않다"], a:0, eng:true,
    exp:"가주어는 수와 상관없이 언제나 It is입니다."},
 
-  {type:"v", tag:"함정", q:"가주어 구문의 It을 복수로 바꿀 수 있을까요?",
-   opts:["바꿀 수 없다 — 가주어는 언제나 It is · It was","바꿀 수 있다","진주어가 둘이면 바꾼다","과거일 때만 바꾼다","that절일 때만 바꾼다"], a:0, eng:true,
-   exp:"진주어가 아무리 길어도 동사는 단수로 받습니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘영어를 배우는 것은 쉽지 않다.’가 되도록 차례를 놓으세요.",
+   parts:["It", "is not easy", "to learn", "English."],
+   exp:"It이 가주어, to부정사가 진주어입니다."},
 
-  {type:"v", tag:"함정", q:"<b>It is easy for swim.</b> 의 틀린 곳은?",
-   opts:["for → to","easy → easily","It → That","is → are","틀린 곳이 없다"], a:0, eng:true,
-   exp:"for는 사람 앞에 쓰는 전치사입니다. 진주어 앞에는 to를 씁니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘일찍 일어나는 것은 좋다.’가 되도록 차례를 놓으세요.",
+   parts:["It", "is good", "to get up", "early."],
+   exp:"긴 주어를 뒤로 보냅니다."}
 ];
 
 /* ---------- LEVEL 3 : 중2 학교 시험형 ---------- */
@@ -985,7 +979,7 @@ var L4 = [
    opts:["가주어 — that절이 진주어","비인칭주어","대명사","목적어","주어가 아니다"], a:0, eng:true,
    exp:"‘~라고들 한다’ 꼴로, that절이 진주어인 가주어 구문입니다."},
 
-  {type:"a", tag:"세 가지 it 가리기", q:"<b>가목적어[목적어 자리에 들어가는 가짜 목적어 it]</b>는 무엇을 대신할까요?",
+  {type:"a", tag:"세 가지 it 가리기", q:"<b>가목적어<span class=gl>(자리를 대신 지키는 목적어)</span> it</b>은 무엇을 대신할까요?",
    opts:["뒤로 뺀 긴 목적어","뒤로 뺀 긴 주어","동사","형용사","부사"], a:0, eng:true,
    exp:"주어 자리에 가주어가 있듯 목적어 자리에는 가목적어가 있습니다."},
 
@@ -1087,13 +1081,13 @@ var X4 = [
    opts:["It takes me two hours to finish it.","It takes me two hours finishing it.","It takes to me two hours finish it.","It take me two hours to finish it.","고칠 곳이 없다"], a:0, eng:true,
    exp:"It takes 뒤의 진주어도 to부정사입니다."},
 
-  {type:"v", tag:"종합", q:"<b>It is said that she is a genius.</b> 와 뜻이 같은 것은?",
-   opts:["She is said to be a genius.","She says that she is a genius.","It says she is a genius.","That she is a genius is said it.","같은 뜻의 문장이 없다"], a:0, eng:true,
-   exp:"진주어 that절의 주어를 앞으로 올려 단문으로 바꾼 꼴입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그가 그렇게 말한 것은 친절했다.’가 되도록 차례를 놓으세요.",
+   parts:["It was kind", "of him", "to say", "so."],
+   exp:"사람의 성품을 말할 때는 <b>of</b>를 씁니다."},
 
-  {type:"v", tag:"종합", q:"가주어와 가목적어를 바르게 견준 것은?",
-   opts:["둘 다 뜻이 없는 it으로 자리를 지키고, 진짜는 뒤에 온다","가주어만 뜻이 없다","가목적어는 문장 맨 앞에 선다","가주어는 목적어 자리에 선다","둘은 아무 관계가 없다"], a:0, eng:true,
-   exp:"자리만 다를 뿐 원리는 같습니다. 긴 덩어리는 뒤로 보냅니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘네가 그것을 끝내는 것은 어렵다.’가 되도록 차례를 놓으세요.",
+   parts:["It is hard", "for you", "to finish", "it."],
+   exp:"의미상 주어는 for + 목적격입니다."}
 ];
 
 function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.concat(a.filter(function(q){return q.type===t;}), b.filter(function(q){return q.type===t;})); },[]); }
@@ -1178,8 +1172,8 @@ function learn1(){
   figMove()+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-n"></i>① 이름부터</span>'+
-    '<div class="ex">가주어[가짜 주어]<span class="k">앞자리를 대신 지키는 It · 뜻이 없어 옮기지 않습니다</span></div>'+
-    '<div class="ex">진주어[진짜 주어]<span class="k">뒤로 뺀 진짜 주어 · ‘~하는 것은’으로 옮깁니다</span></div>'+
+    '<div class="ex">가주어<span class=gl>(가짜 주어)</span><span class="k">앞자리를 대신 지키는 It · 뜻이 없어 옮기지 않습니다</span></div>'+
+    '<div class="ex">진주어<span class=gl>(진짜 주어)</span><span class="k">뒤로 뺀 진짜 주어 · ‘~하는 것은’으로 옮깁니다</span></div>'+
     '<p>가주어 It은 <b>뜻이 없는 낱말</b>입니다. ‘그것은’이라고 옮기면 어색해집니다.</p>'+
   '</div>'+
   '<div class="block">'+
@@ -1273,34 +1267,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_fakesub_v1", NKEY="kkumettang_name";
-var GAME_SLUG="fakesub";
-var AREA_NO=5, AREA_NAME="준동사", AREA_GAMES=["TO부정사 기본", "TO부정사 GAME", "가주어 진주어 Level Up", "to부정사 형용사적 용법 · -thing 꾸미기", "의문사 + to부정사", "동명사 GAME", "동명사와 TO부정사 명사적 용법 Level Up", "분사 뽀개기", "분사구 뽀개기", "분사구문 뽀개기"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1885,9 +1851,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -2003,101 +1969,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

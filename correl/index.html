@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">01-13 · 상관접속사 Level Up · 초등</span></h1>
@@ -442,7 +436,7 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 /* ---------- LEVEL 1 : 짝을 이루는 말 (한글로만) ---------- */
 var L1 = [
-  {type:"n", tag:"개념", q:"<b>상관접속사[짝을 이루어 쓰는 접속사]</b>를 바르게 말한 것은?",
+  {type:"n", tag:"개념", q:"<b>상관접속사<span class=gl>(짝을 이루어 쓰는 접속사)</span></b>를 바르게 말한 것은?",
    opts:["접속사 2개가 두 자리를 이어 준다","접속사 1개가 두 자리를 이어 준다","접속사 2개가 한 자리를 이어 준다","이름을 나타내는 말이다","묻는 말을 만드는 말이다"], a:0,
    exp:"접속사도 둘, 잇는 자리도 둘입니다. ‘둘 다 ~와 ~’, ‘~뿐만 아니라 ~도’처럼 <b>앞말과 뒷말이 짝</b>을 이룹니다."},
 
@@ -499,7 +493,7 @@ var L1 = [
    exp:"영어로는 not only A but also B입니다."},
 
   {type:"a", tag:"가려내기", q:"‘언니와 동생 둘 다 학교에 간다.’에서 이어진 두 자리는 어디일까요?",
-   opts:["주어[주인] 자리","목적어[~을·~를] 자리","동사[움직임을 나타내는 말] 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
+   opts:["주어<span class=gl>(주인)</span> 자리","목적어<span class=gl>(~을·~를)</span> 자리","동사<span class=gl>(움직임을 나타내는 말)</span> 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
    exp:"누가 가는지를 말하는 <b>주어 자리</b> 둘을 이었습니다."},
 
   {type:"a", tag:"가려내기", q:"‘언니도 동생도 학교에 안 간다.’는 어느 짝일까요?",
@@ -545,7 +539,7 @@ var X1 = [
    opts:["둘 다 아니다","민수","철수","둘 다","알 수 없다"], a:0,
    exp:"neither A nor B는 <b>둘 다 아니다</b>입니다."},
 
-  {type:"n", tag:"개념", q:"‘민수도 철수도 안 왔다.’에 <b>부정어[아니라는 뜻을 가진 말]</b>를 한 번 더 넣으면 어떻게 될까요?",
+  {type:"n", tag:"개념", q:"‘민수도 철수도 안 왔다.’에 <b>부정어<span class=gl>(아니라는 뜻을 가진 말)</span></b>를 한 번 더 넣으면 어떻게 될까요?",
    opts:["이미 부정어가 들어 있어 두 번 쓰지 않는다","뜻이 더 세진다","묻는 말이 된다","지난 일이 된다","둘 다 왔다는 뜻이 된다"], a:0,
    exp:"영어에서도 neither nor 안에 이미 부정어가 들어 있어 not을 또 쓰지 않습니다."},
 
@@ -553,7 +547,7 @@ var X1 = [
    opts:["~와 ~ 둘 다","~뿐만 아니라 ~도","~나 ~ 둘 중 하나","~니까","~지만"], ans:[0,1,2],
    exp:"뒤의 둘은 앞뒤가 짝을 이루지 않습니다."},
 
-  {type:"n", tag:"개념", multi:true, q:"<b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있는 말을 모두 고르세요. (여러 개)",
+  {type:"n", tag:"개념", multi:true, q:"<b>부정어<span class=gl>(아니라는 뜻을 가진 말)</span></b>가 들어 있는 말을 모두 고르세요. (여러 개)",
    opts:["민수도 철수도 아니다","민수가 아니라 철수","민수도 철수도 안 왔다","민수와 철수 둘 다","민수나 철수 둘 중 하나"], ans:[0,1,2],
    exp:"neither nor와 not A but B에는 부정어가 들어 있습니다."},
 
@@ -570,7 +564,7 @@ var X1 = [
    exp:"주어 자리끼리, 동사 자리끼리, 목적어 자리끼리 묶습니다. 이것을 <b>병렬 구조</b>라고 해요."},
 
   {type:"n", tag:"개념", q:"접속사 2개가 이어 주는 <b>자리</b>로 알맞지 <b>않은</b> 것은?",
-   opts:["마침표 자리","주어[주인] 자리","동사[움직임을 나타내는 말] 자리","목적어[~을·~를] 자리","전치사구[앞에 놓이는 말 덩어리] 자리"], a:0,
+   opts:["마침표 자리","주어<span class=gl>(주인)</span> 자리","동사<span class=gl>(움직임을 나타내는 말)</span> 자리","목적어<span class=gl>(~을·~를)</span> 자리","전치사구<span class=gl>(앞에 놓이는 말 덩어리)</span> 자리"], a:0,
    exp:"주어·동사·목적어·보어·전치사구처럼 <b>문장 속 자리</b>를 이어 줍니다."},
 
   {type:"a", tag:"가려내기", q:"‘빵과 우유 둘 다 샀다.’는 어느 짝일까요?",
@@ -594,7 +588,7 @@ var X1 = [
    exp:"either A or B입니다."},
 
   {type:"a", tag:"가려내기", q:"‘나는 빵과 우유 둘 다 샀다.’에서 이어진 두 자리는 어디일까요?",
-   opts:["목적어[~을·~를] 자리","주어[주인] 자리","동사[움직임을 나타내는 말] 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
+   opts:["목적어<span class=gl>(~을·~를)</span> 자리","주어<span class=gl>(주인)</span> 자리","동사<span class=gl>(움직임을 나타내는 말)</span> 자리","때를 나타내는 자리","곳을 나타내는 자리"], a:0,
    exp:"무엇을 샀는지를 말하는 <b>목적어 자리</b> 둘을 이었습니다."},
 
   {type:"a", tag:"차례 놓기", order:true, q:"‘민수도 철수도 안 왔다.’가 되도록 차례를 놓으세요.",
@@ -1047,7 +1041,7 @@ var X4 = [
    opts:["too","either","neither","both","nor"], a:0,
    exp:"긍정문 끝에는 too입니다."},
 
-  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"<b>부정어[아니라는 뜻을 가진 말]</b>를 품고 있는 것을 모두 고르세요. (여러 개)",
+  {type:"n", tag:"비슷한 말과 가리기", multi:true, q:"<b>부정어<span class=gl>(아니라는 뜻을 가진 말)</span></b>를 품고 있는 것을 모두 고르세요. (여러 개)",
    opts:["neither A nor B","not A but B","Neither do I.","both A and B","either A or B"], ans:[0,1,2],
    exp:"neither와 not이 부정어입니다."},
 
@@ -1144,7 +1138,7 @@ function figAgree(){
 function learn1(){
   return ''+
   '<h2>LEVEL 1 · 짝을 이루는 말</h2>'+
-  '<p class="lead">접속사 가운데에는 <b>둘이 한 쌍으로</b> 다니는 것이 있습니다. ‘둘 다 ~와 ~’, ‘~뿐만 아니라 ~도’처럼 앞말이 나오면 뒷말이 꼭 따라와요. 이것을 <b>상관접속사[짝을 이루어 쓰는 접속사]</b>라고 합니다.</p>'+
+  '<p class="lead">접속사 가운데에는 <b>둘이 한 쌍으로</b> 다니는 것이 있습니다. ‘둘 다 ~와 ~’, ‘~뿐만 아니라 ~도’처럼 앞말이 나오면 뒷말이 꼭 따라와요. 이것을 <b>상관접속사<span class=gl>(짝을 이루어 쓰는 접속사)</span></b>라고 합니다.</p>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-n"></i>① 먼저 우리말로 가려 봅시다</span>'+
     '<div class="ex" style="font-family:\'IBM Plex Sans KR\',sans-serif;font-size:19px">민수와 철수가 왔다.<span class="k">그냥 나란히 잇기</span></div>'+
@@ -1164,7 +1158,7 @@ function learn1(){
     figPairs()+
     '<p>여섯 짝입니다. 뜻과 쓰는 법은 2단계에서 하나씩 해 봅니다.</p>'+
   '</div>'+
-  '<div class="tip"><span class="h">미리 알아 두면 좋은 것</span>‘민수도 철수도 안 왔다’에는 이미 <b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있습니다. 그래서 부정어를 한 번 더 넣지 않아요. 영어 <b>neither nor</b>도 마찬가지입니다.</div>'+
+  '<div class="tip"><span class="h">미리 알아 두면 좋은 것</span>‘민수도 철수도 안 왔다’에는 이미 <b>부정어<span class=gl>(아니라는 뜻을 가진 말)</span></b>가 들어 있습니다. 그래서 부정어를 한 번 더 넣지 않아요. 영어 <b>neither nor</b>도 마찬가지입니다.</div>'+
   '<div class="tip"><span class="h">이 단계에서 할 일</span>우리말 문장을 보고 <b>여섯 짝 가운데 어느 것인지</b> 가려냅니다. 영어 낱말은 눈에 익히기만 하면 됩니다.</div>';
 }
 
@@ -1193,7 +1187,7 @@ function learn2(){
   '<div class="block">'+
     '<span class="bh"><i class="dot d-v"></i>③ 알아 두면 편한 것</span>'+
     '<div class="swap"><span>not only A but also B</span><span class="ar">=</span><span class="good">not only A but B</span></div>'+
-    '<p><b>also는 빼도 됩니다.</b> 그리고 neither nor 안에는 이미 <b>부정어[아니라는 뜻을 가진 말]</b>가 들어 있어 not을 또 쓰지 않습니다.</p>'+
+    '<p><b>also는 빼도 됩니다.</b> 그리고 neither nor 안에는 이미 <b>부정어<span class=gl>(아니라는 뜻을 가진 말)</span></b>가 들어 있어 not을 또 쓰지 않습니다.</p>'+
   '</div>'+
   '<div class="tip"><span class="h">짝 외우기</span>both—and · either—or · neither—nor · not only—but also · not—but. 앞말만 보면 뒷말이 바로 나오도록 익혀 둡니다.</div>';
 }
@@ -1266,34 +1260,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_correl_v1", NKEY="kkumettang_name";
-var GAME_SLUG="correl";
-var AREA_NO=1, AREA_NAME="소리와 낱말", AREA_GAMES=["파닉스 뽀개기", "8품사 개념 한글로", "8품사 GAME", "[대]명사 뽀개기", "관사 Level Up", "명사의 수와 양 Level Up", "동사 뽀개기", "형용사 뽀개기", "부사 뽀개기", "전치사 뽀개기", "접속사 뽀개기", "상관접속사 Level Up", "감탄사 뽀개기", "구동사 Level Up"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1878,9 +1844,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -1996,101 +1962,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">06-12 · 접속사 AS Level Up · 중3</span></h1>
@@ -600,9 +594,9 @@ var L2 = [
    exp:"I was a child라는 문장이 왔으므로 <b>접속사</b>입니다. 앞 문제와 나란히 놓고 보세요."},
 
   {type:"v", tag:"함정", sent:"He is **as** tall **as** his brother.", q:"여기서 쓰인 as는 무엇일까요?", eng:true,
-   opts:["비교하는 as ~ as — 같은 정도","접속사 — ~때문에","접속사 — ~할 때","전치사 — ~로서","접속사 — ~하듯이"], a:0,
+   opts:["견주는 as ~ as — 같은 정도","접속사 — ~때문에","접속사 — ~할 때","전치사 — ~로서","접속사 — ~하듯이"], a:0,
    ko:"그는 형만큼 키가 크다.",
-   exp:"as와 as 사이에 형용사가 끼어 있으면 <b>비교하는 as ~ as</b>입니다. 뜻을 묻는 as와는 다릅니다."},
+   exp:"as와 as 사이에 형용사가 끼어 있으면 <b>견주는 as ~ as</b>입니다. 뜻을 묻는 as와는 다릅니다."},
 
   {type:"v", tag:"함정", sent:"**As soon as** he arrived, we started.", q:"as soon as의 뜻으로 알맞은 것은?", eng:true,
    opts:["~하자마자","~때문에","~하듯이","~로서","~함에 따라"], a:0,
@@ -740,18 +734,18 @@ var L4 = [
    exp:"셋 다 접속사입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"He treats me **as a friend**.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["전치사 — ~로서","접속사 — ~때문에","접속사 — ~할 때","비교하는 as ~ as","접속사 — ~함에 따라"], a:0,
+   opts:["전치사 — ~로서","접속사 — ~때문에","접속사 — ~할 때","견주는 as ~ as","접속사 — ~함에 따라"], a:0,
    ko:"그는 나를 친구로 대한다.",
    exp:"뒤에 명사만 왔으므로 <b>전치사</b>입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"**As** we talked, time flew.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["접속사 — ~할 때","전치사 — ~로서","비교하는 as ~ as","접속사 — ~이지만","전치사 — ~보다"], a:0,
+   opts:["접속사 — ~할 때","전치사 — ~로서","견주는 as ~ as","접속사 — ~이지만","전치사 — ~보다"], a:0,
    ko:"우리가 이야기할 때, 시간이 날아갔다.",
    exp:"뒤에 문장이 왔고 때를 말하므로 <b>접속사</b>입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"It is **not as cold as** yesterday.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["비교하는 as ~ as — 어제만큼 춥지 않다","접속사 — ~때문에","접속사 — ~하듯이","전치사 — ~로서","접속사 — ~함에 따라"], a:0,
-   exp:"as와 as 사이에 형용사가 끼었으므로 <b>비교하는 as ~ as</b>입니다."},
+   opts:["견주는 as ~ as — 어제만큼 춥지 않다","접속사 — ~때문에","접속사 — ~하듯이","전치사 — ~로서","접속사 — ~함에 따라"], a:0,
+   exp:"as와 as 사이에 형용사가 끼었으므로 <b>견주는 as ~ as</b>입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"He acts **as if** he knew everything.", q:"as if의 뜻으로 알맞은 것은?", eng:true,
    opts:["마치 ~인 것처럼","~때문에","~할 때","~로서","~함에 따라"], a:0,
@@ -915,7 +909,7 @@ var X2 = [
    exp:"나란히 바뀌므로 <b>~함에 따라</b>입니다."},
 
   {type:"n", tag:"뜻 가리기", sent:"He is famous **as a writer**.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["전치사 — ~로서","접속사 — ~할 때","접속사 — ~때문에","접속사 — ~하듯이","비교하는 as ~ as"], a:0,
+   opts:["전치사 — ~로서","접속사 — ~할 때","접속사 — ~때문에","접속사 — ~하듯이","견주는 as ~ as"], a:0,
    ko:"그는 작가로서 유명하다.",
    exp:"뒤에 명사만 왔으므로 <b>전치사</b>입니다."},
 
@@ -959,30 +953,29 @@ var X2 = [
    exp:"고른 셋은 전치사, 나머지 둘은 접속사입니다."},
 
   {type:"v", tag:"함정", sent:"**As** a student, you must study.", q:"여기서 as의 쓰임은?", eng:true,
-   opts:["전치사 — 학생으로서","접속사 — ~때문에","접속사 — ~할 때","비교하는 as ~ as","접속사 — ~하듯이"], a:0,
+   opts:["전치사 — 학생으로서","접속사 — ~때문에","접속사 — ~할 때","견주는 as ~ as","접속사 — ~하듯이"], a:0,
    ko:"학생으로서, 너는 공부해야 한다.",
    exp:"뒤에 명사만 왔으므로 전치사입니다. 뜻은 ‘<b>~로서</b>’입니다."},
 
   {type:"v", tag:"함정", sent:"**As** you are a student, you must study.", q:"여기서 as의 쓰임은?", eng:true,
-   opts:["접속사 — ~때문에","전치사 — ~로서","비교하는 as ~ as","접속사 — ~함에 따라","부사"], a:0,
+   opts:["접속사 — ~때문에","전치사 — ~로서","견주는 as ~ as","접속사 — ~함에 따라","부사"], a:0,
    exp:"뒤에 문장이 왔으므로 접속사입니다. 여기서는 까닭을 말합니다."},
 
   {type:"v", tag:"함정", sent:"She sings **as well as** she dances.", q:"as well as의 뜻으로 알맞은 것은?", eng:true,
    opts:["~만큼 잘","~때문에","~할 때","~로서","~함에 따라"], a:0,
-   exp:"as ~ as 사이에 well이 끼었으므로 <b>비교하는</b> 말입니다.", hard:true},
+   exp:"as ~ as 사이에 well이 끼었으므로 <b>견주는</b> 말입니다.", hard:true},
 
   {type:"v", tag:"함정", q:"다음 중 as가 들어갈 수 <b>없는</b> 자리는?",
    opts:["___ the heavy rain, we stayed in.","___ it rained, we stayed in.","___ I grew up, I learned.","___ he says, do it.","___ time passes, we change."], a:0,
    exp:"정답은 뒤에 명사만 있으므로 because of를 써야 합니다.", hard:true},
 
-  {type:"v", tag:"함정", sent:"**As** far as I know, he is kind.", q:"as far as의 뜻으로 알맞은 것은?", eng:true,
-   opts:["~하는 한 · 내가 아는 한","~때문에","~할 때","~로서","~함에 따라"], a:0,
-   exp:"as far as I know는 ‘<b>내가 아는 한</b>’으로 굳어진 말입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘내가 어렸을 때 나는 여기 살았다.’가 되도록 차례를 놓으세요.",
+   parts:["As I was young,", "I", "lived", "here."],
+   exp:"as는 ‘~할 때’로도 씁니다."},
 
-  {type:"v", tag:"함정", sent:"**As** the leaves fell, autumn deepened.", q:"as의 뜻으로 알맞은 것은?", eng:true,
-   opts:["~함에 따라","~로서","~이지만","~보다","~없이"], a:0,
-   ko:"잎이 떨어짐에 따라, 가을이 깊어 갔다.",
-   exp:"나란히 바뀌므로 <b>~함에 따라</b>입니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘추웠기 때문에 우리는 집에 있었다.’가 되도록 차례를 놓으세요.",
+   parts:["As it was cold,", "we", "stayed", "home."],
+   exp:"as는 ‘~때문에’로도 씁니다."}
 ];
 
 var X3 = [
@@ -1041,7 +1034,7 @@ var X3 = [
    exp:"나란히 바뀌므로 <b>~함에 따라</b>입니다."},
 
   {type:"a", tag:"뜻 고르기", sent:"He started **as an intern**.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["전치사 — ~로서","접속사 — ~때문에","접속사 — ~할 때","접속사 — ~하듯이","비교하는 as ~ as"], a:0,
+   opts:["전치사 — ~로서","접속사 — ~때문에","접속사 — ~할 때","접속사 — ~하듯이","견주는 as ~ as"], a:0,
    ko:"그는 인턴으로 시작했다.",
    exp:"뒤에 명사만 왔으므로 <b>전치사</b>입니다."},
 
@@ -1069,13 +1062,13 @@ var X3 = [
    opts:["Despite","Because","As","While","Since"], a:0,
    exp:"뒤에 명사만 왔으므로 전치사 <b>Despite</b>를 씁니다."},
 
-  {type:"v", tag:"고치기", sent:"He is known **as** he is a painter.", q:"as 뒤를 명사로 바꿔 바르게 고친 것은?", eng:true,
-   opts:["as a painter","as painter is","as of a painter","as he painter","as to painter"], a:0,
-   exp:"‘화가로 알려져 있다’는 전치사 as + 명사로 <b>as a painter</b>입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘내가 말한 대로 하세요.’가 되도록 차례를 놓으세요.",
+   parts:["Do", "as", "I", "told you."],
+   exp:"as는 ‘~하듯이’로도 씁니다."},
 
-  {type:"v", tag:"고치기", q:"접속사 자리에 전치사를 쓰면 무엇이 틀리게 될까요?",
-   opts:["뒤에 온 문장을 이어 줄 수 없다","뜻이 반대가 된다","시제가 바뀐다","주어가 사라진다","아무 문제가 없다"], a:0,
-   exp:"전치사는 명사만 데려옵니다. 뒤에 문장이 오면 <b>접속사</b>를 써야 합니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘시간이 흐름에 따라 그는 나아졌다.’가 되도록 차례를 놓으세요.",
+   parts:["As time", "went by,", "he", "got better."],
+   exp:"as는 ‘~함에 따라’로도 씁니다."}
 ];
 
 var X4 = [
@@ -1106,13 +1099,13 @@ var X4 = [
    exp:"as a rule은 ‘<b>보통</b>’으로 굳어진 말입니다. 뒤에 명사가 왔으니 전치사 쪽입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"**As** he spoke, the room went quiet.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["접속사 — ~할 때","전치사 — ~로서","비교하는 as ~ as","접속사 — ~이지만","부사"], a:0,
+   opts:["접속사 — ~할 때","전치사 — ~로서","견주는 as ~ as","접속사 — ~이지만","부사"], a:0,
    ko:"그가 말할 때, 방이 조용해졌다.",
    exp:"뒤에 문장이 왔고 때를 말하므로 접속사입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"This box is **twice as big as** that one.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["비교하는 as ~ as — 두 배만큼 큰","접속사 — ~때문에","전치사 — ~로서","접속사 — ~할 때","접속사 — ~하듯이"], a:0,
-   exp:"as와 as 사이에 형용사가 끼었으므로 <b>비교하는</b> 말입니다."},
+   opts:["견주는 as ~ as — 두 배만큼 큰","접속사 — ~때문에","전치사 — ~로서","접속사 — ~할 때","접속사 — ~하듯이"], a:0,
+   exp:"as와 as 사이에 형용사가 끼었으므로 <b>견주는</b> 말입니다."},
 
   {type:"a", tag:"as의 얼굴", sent:"**As** usual, he was late.", q:"as usual의 뜻으로 알맞은 것은?", eng:true,
    opts:["여느 때처럼","~때문에","~할 때","~함에 따라","~이지만"], a:0,
@@ -1140,7 +1133,7 @@ var X4 = [
    exp:"‘~의 위에’는 전치사 on이 나타냅니다."},
 
   {type:"v", tag:"종합", sent:"**As** the only child, she got much love.", q:"as의 쓰임으로 알맞은 것은?", eng:true,
-   opts:["전치사 — 외동으로서","접속사 — ~때문에","접속사 — ~할 때","비교하는 as ~ as","접속사 — ~함에 따라"], a:0,
+   opts:["전치사 — 외동으로서","접속사 — ~때문에","접속사 — ~할 때","견주는 as ~ as","접속사 — ~함에 따라"], a:0,
    ko:"외동으로서, 그녀는 많은 사랑을 받았다.",
    exp:"뒤에 명사만 왔으므로 전치사입니다.", hard:true},
 
@@ -1156,13 +1149,13 @@ var X4 = [
    q:"빈칸에 알맞은 접속사를 한 낱말로 써 보세요. (뒤에 문장이 옵니다)<br><span class=\"eng\">She listened to music ___ she studied. (공부하는 동안)</span>",
    exp:"뒤에 문장이 왔으므로 <b>while</b>(또는 as)입니다."},
 
-  {type:"v", tag:"종합", sent:"**As** you said, the movie was great.", q:"as의 뜻으로 알맞은 것은?", eng:true,
-   opts:["~하듯이 · 네 말대로","~때문에","~할 때","~로서","~함에 따라"], a:0,
-   exp:"모양을 말하므로 ‘<b>네가 말했듯이</b>’입니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 선생님으로 일한다.’가 되도록 차례를 놓으세요.",
+   parts:["He works", "as", "a teacher."],
+   exp:"뒤에 이름만 오면 전치사 as입니다."},
 
-  {type:"v", tag:"종합", q:"as의 쓰임을 가리는 차례로 알맞은 것은?",
-   opts:["뒤에 명사인가 문장인가 → 접속사라면 앞뒤 뜻으로 네 갈래","문장이 긴가 짧은가 → 시제","쉼표가 있는가 → 주어","as의 자리 → 글자 수","앞에 the가 있는가 → 동사"], a:0,
-   exp:"먼저 전치사인지 접속사인지 가르고, 접속사라면 때·까닭·모양·비례 가운데 하나를 고릅니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘어리기는 하지만 그는 지혜롭다.’가 되도록 차례를 놓으세요.",
+   parts:["Young", "as he is,", "he", "is wise."],
+   exp:"형용사 + as + 주어 + 동사는 양보입니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1273,7 +1266,7 @@ function learn2(){
     '<span class="bh"><i class="dot d-v"></i>나란히 놓고 보기</span>'+
     '<div class="ex">As a child, I loved books.<span class="k">명사 하나 — 전치사 · 어릴 때</span></div>'+
     '<div class="ex">As I was a child, I loved books.<span class="k">주어와 동사 — 접속사</span></div>'+
-    '<div class="ex">He is as tall as his brother.<span class="k">as와 as 사이에 형용사 — 비교하는 말</span></div>'+
+    '<div class="ex">He is as tall as his brother.<span class="k">as와 as 사이에 형용사 — 견주는 말</span></div>'+
   '</div>'+
   '<div class="tip"><span class="h">2단계에서 챙길 것</span>먼저 as 뒤를 보아 전치사인지 접속사인지 가르고, 접속사라면 앞뒤 뜻으로 네 갈래를 고릅니다.</div>';
 }
@@ -1316,7 +1309,7 @@ function learn4(){
     '<div class="ex">As it rained, …<span class="k">접속사 — ~때문에</span></div>'+
     '<div class="ex">Do as I do.<span class="k">접속사 — ~하듯이</span></div>'+
     '<div class="ex">As time goes by, …<span class="k">접속사 — ~함에 따라</span></div>'+
-    '<div class="ex">as tall as his brother<span class="k">비교하는 as ~ as — 사이에 형용사</span></div>'+
+    '<div class="ex">as tall as his brother<span class="k">견주는 as ~ as — 사이에 형용사</span></div>'+
     '<div class="ex">as if · as though<span class="k">마치 ~인 것처럼</span></div>'+
     '<div class="ex">as soon as · as far as · as usual<span class="k">덩어리째 외우는 말</span></div>'+
   '</div>'+
@@ -1349,34 +1342,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_asconj_v1", NKEY="kkumettang_name";
-var GAME_SLUG="asconj";
-var AREA_NO=6, AREA_NAME="절로 이어 붙이기", AREA_GAMES=["명사절 THAT 뽀개기", "간접의문문 뽀개기", "관계대명사 WHAT GAME", "관계대명사 GAME", "관계부사 뽀개기", "WHEN절 뽀개기", "접속사 AS 뽀개기", "SO~THAT GAME", "SO THAT 목적 GAME"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1961,9 +1926,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -2079,101 +2044,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

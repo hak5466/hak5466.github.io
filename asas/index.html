@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">07-03 · AS~AS Level Up · 중2</span></h1>
@@ -444,15 +438,15 @@ var L1 = [
 
   {type:"n", tag:"뜻 잡기", q:"<b>as ~ as</b>의 뜻으로 알맞은 것은?",
    opts:["~만큼 …한(하게)","~보다 더 …한","가장 …한","~보다 덜 …한","너무 …해서"], a:0,
-   exp:"as ~ as = ‘<b>~만큼 …한(하게)</b>’. 두 가지를 비교해 정도가 같다고 말할 때 씁니다."},
+   exp:"as ~ as = ‘<b>~만큼 …한(하게)</b>’. 두 가지를 견주어 정도가 같다고 말할 때 씁니다."},
 
   {type:"n", tag:"뜻 잡기", q:"as와 as 사이에 들어가는 형용사·부사의 모양은?",
    opts:["원래 모양(원급)","-er 모양(비교급)","-est 모양(최상급)","-ing 모양","과거 모양"], a:0,
    exp:"as와 as 사이에는 <b>원래 모양</b>(원급)만 들어갑니다. as tall as(○) · as taller as(✕)"},
 
-  {type:"n", tag:"뜻 잡기", q:"‘나는 너만큼 키가 크다’에서 서로 비교하는 두 대상은?",
+  {type:"n", tag:"뜻 잡기", q:"‘나는 너만큼 키가 크다’에서 서로 견주는 두 대상은?",
    opts:["나와 너","나와 키","너와 키","키와 크다","나와 크다"], a:0,
-   exp:"비교하는 것은 <b>나</b>와 <b>너</b>입니다. I am as tall as <b>you</b>. 뒤의 as 다음에 비교하는 대상이 옵니다."},
+   exp:"견주는 것은 <b>나</b>와 <b>너</b>입니다. I am as tall as <b>you</b>. 뒤의 as 다음에 견주는 대상이 옵니다."},
 
   {type:"n", tag:"저울 퀴즈", multi:true, q:"두 쪽의 정도가 <b>같다</b>는 뜻의 문장을 모두 고르세요. (여러 개)",
    opts:["민수는 지호**만큼** 빠르다.","이 가방은 저 가방**만큼** 무겁다.","내 방은 네 방**만큼** 넓다.","민수는 지호**보다** 빠르다.","이 가방이 **가장** 무겁다."], ans:[0,1,2],
@@ -471,8 +465,8 @@ var L1 = [
    exp:"둘이 같으니 <b>‘~만큼 무겁다’</b>입니다. The rabbit is as heavy as the turtle."},
 
   {type:"n", tag:"뜻 잡기", multi:true, q:"as ~ as에 대한 설명으로 <b>맞는</b> 것을 모두 고르세요. (여러 개)",
-   opts:["두 대상의 정도가 같음을 나타낸다","as와 as 사이에는 원급을 쓴다","뒤의 as 다음에 비교하는 대상이 온다","as와 as 사이에 비교급을 쓴다","셋 이상 중에서 가장 …함을 나타낸다"], ans:[0,1,2],
-   exp:"as + <b>원급</b> + as + <b>비교하는 대상</b>. 비교급은 than과, 최상급은 ‘가장’과 함께 씁니다."},
+   opts:["두 대상의 정도가 같음을 나타낸다","as와 as 사이에는 원급을 쓴다","뒤의 as 다음에 견주는 대상이 온다","as와 as 사이에 비교급을 쓴다","셋 이상 중에서 가장 …함을 나타낸다"], ans:[0,1,2],
+   exp:"as + <b>원급</b> + as + <b>견주는 대상</b>. 비교급은 than과, 최상급은 ‘가장’과 함께 씁니다."},
 
   {type:"n", tag:"자리 잡기", q:"‘내 가방은 <b>네 가방</b>만큼 크다’에서 뒤의 as 다음에 와야 할 말은?",
    opts:["네 가방(yours)","너(you)","나(me)","크다(big)","가방(bag)"], a:0,
@@ -647,7 +641,7 @@ var L3 = [
    exp:"지하철이 더 빠르다 = <b>버스는 지하철만큼 빠르지 않다</b>."},
 
   {type:"n", tag:"대결 판정", hard:true, q:"다음을 읽고, 나이가 <b>가장 많은</b> 사람을 고르세요.<br><span class=\"eng\">Amy is not as old as Ben. Ben is not as old as Chris.</span>",
-   opts:["Chris","Ben","Amy","모두 같다","둘씩만 비교할 수 있다"], a:0,
+   opts:["Chris","Ben","Amy","모두 같다","둘씩만 견줄 수 있다"], a:0,
    exp:"Ben이 Amy보다 많고, Chris가 Ben보다 많습니다. Amy < Ben < <b>Chris</b>"},
 
   {type:"n", tag:"키 재기", q:"미나 45kg, 지수 50kg입니다. 알맞은 문장은?",
@@ -743,7 +737,7 @@ var L4 = [
    exp:"‘어떤 학생도 민호만큼 크지 않다’ = 민호가 <b>가장</b> 크다. 원급으로 최상급의 뜻을 냅니다."},
 
   {type:"n", tag:"대결 판정", q:"다음을 읽고, <b>가장 느린</b> 사람을 고르세요.<br><span class=\"eng\">Tom is as fast as Ben. Ben is faster than Sam.</span>",
-   opts:["Sam","Tom","Ben","모두 같다","둘씩만 비교할 수 있다"], a:0,
+   opts:["Sam","Tom","Ben","모두 같다","둘씩만 견줄 수 있다"], a:0,
    exp:"Tom = Ben, Ben > Sam이니 <b>Sam</b>이 가장 느립니다."},
 
   {type:"a", tag:"쌍둥이 문장", multi:true, eng:true, q:"<span class=\"eng\">Jisu is not as tall as Mina.</span>와 뜻이 같은 문장을 모두 고르세요. (여러 개)",
@@ -818,7 +812,7 @@ var X1 = [
 
   {type:"n", tag:"자리 잡기", q:"‘그는 <b>아빠</b>만큼 키가 크다’에서 뒤의 as 다음에 오는 말은?",
    opts:["아빠(his dad)","키(height)","크다(tall)","그(he)","만큼(as)"], a:0,
-   exp:"뒤의 as 다음에는 비교하는 대상 <b>his dad</b>가 옵니다. He is as tall as his dad."},
+   exp:"뒤의 as 다음에는 견주는 대상 <b>his dad</b>가 옵니다. He is as tall as his dad."},
 
   {type:"n", tag:"저울 퀴즈", multi:true, q:"as ~ as로 말할 수 있는 짝을 모두 고르세요. (여러 개)",
    opts:["민지 40kg – 수아 40kg","연필 15cm – 볼펜 15cm","형 170cm – 아빠 170cm","가방 3kg – 상자 5kg","A팀 10점 – B팀 8점"], ans:[0,1,2],
@@ -828,7 +822,7 @@ var X1 = [
    opts:["같은 정도","더 많음","더 적음","가장 큼","반대"], a:0,
    exp:"동등(同等) = <b>같은 정도</b>. 저울이 수평인 비교입니다."},
 
-  {type:"n", tag:"자리 잡기", q:"‘내 필통은 네 필통만큼 크다’에서 비교하는 두 대상이 바르게 짝지어진 것은?",
+  {type:"n", tag:"자리 잡기", q:"‘내 필통은 네 필통만큼 크다’에서 견주는 두 대상이 바르게 짝지어진 것은?",
    opts:["내 필통 – 네 필통","내 필통 – 너","나 – 네 필통","내 필통 – 네 가방","내 키 – 네 필통"], a:0,
    exp:"필통은 <b>필통</b>과 견줍니다. My pencil case is as big as yours."},
 
@@ -840,8 +834,8 @@ var X1 = [
    opts:["사과는 배만큼 비싸다.","사과가 배보다 비싸다.","배가 사과보다 비싸다.","사과가 가장 싸다.","배는 사과보다 싸다."], a:0,
    exp:"값이 같으니 <b>‘~만큼 비싸다’</b>입니다. An apple is as expensive as a pear."},
 
-  {type:"n", tag:"뜻 잡기", q:"as ~ as 문장은 보통 몇 개를 비교할까요?",
-   opts:["두 개","한 개","셋 이상","네 개","비교하지 않는다"], a:0,
+  {type:"n", tag:"뜻 잡기", q:"as ~ as 문장은 보통 몇 개를 견줄까요?",
+   opts:["두 개","한 개","셋 이상","네 개","견주지 않는다"], a:0,
    exp:"as ~ as는 <b>두 대상</b>을 견줍니다. 셋 이상 중 ‘가장’은 최상급입니다."},
 
   {type:"n", tag:"자리 잡기", multi:true, q:"as와 as 사이에 <b>부사</b>를 쓰는 우리말을 모두 고르세요. (여러 개)",
@@ -971,14 +965,13 @@ var X2 = [
    opts:["I am not as hungrier as you.","I am not as hungry as you.","I am not so hungry as you.","I am as hungry as you.","I'm not as hungry as you."], a:0, eng:true,
    exp:"부정이어도 as와 as 사이는 원급 <b>hungry</b>입니다."},
 
-  {type:"v", tag:"보스 문제", hard:true, sent:"Her hair is as long as ___.", q:"빈칸에 알맞은 것을 고르세요.",
-   opts:["her mom's","her mom","she mom's","her moms","mom her"], a:0, eng:true,
-   ko:"그녀의 머리는 엄마의 머리만큼 길다.",
-   exp:"머리는 머리와 견줍니다. her mom's (hair) = <b>her mom's</b>"},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘톰은 진만큼 키가 크다.’가 되도록 차례를 놓으세요.",
+   parts:["Tom", "is", "as tall as", "Jim."],
+   exp:"as와 as 사이에는 <b>원급</b>이 옵니다."},
 
-  {type:"v", tag:"보스 문제", hard:true, q:"밑줄 친 부분이 어법상 <b>바른</b> 것은?",
-   opts:["He **doesn't run** as fast as me.","He **not runs** as fast as me.","He **don't run** as fast as me.","He **doesn't runs** as fast as me.","He **isn't run** as fast as me."], a:0, eng:true,
-   exp:"주어 He, 일반동사 부정 → <b>doesn't + 동사원형</b>"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘이 책은 저 책만큼 재미있지 않다.’가 되도록 차례를 놓으세요.",
+   parts:["This book", "is not", "as interesting as", "that one."],
+   exp:"not은 be동사 뒤입니다."}
 ];
 
 var X3 = [
@@ -1011,7 +1004,7 @@ var X3 = [
    exp:"내 가방이 더 가볍다 = <b>네 가방은 내 가방만큼 가볍지 않다</b>."},
 
   {type:"n", tag:"대결 판정", hard:true, q:"다음을 읽고, 키가 <b>가장 작은</b> 사람을 고르세요.<br><span class=\"eng\">Tom is not as tall as Jake. Jake is not as tall as Leo.</span>",
-   opts:["Tom","Jake","Leo","모두 같다","둘씩만 비교할 수 있다"], a:0,
+   opts:["Tom","Jake","Leo","모두 같다","둘씩만 견줄 수 있다"], a:0,
    exp:"Jake가 Tom보다 크고, Leo가 Jake보다 큽니다. <b>Tom</b> < Jake < Leo"},
 
   {type:"n", tag:"키 재기", q:"연필 A 12cm, 연필 B 18cm입니다. 알맞은 문장은?",
@@ -1062,15 +1055,13 @@ var X3 = [
    ko:"케이트의 영어가 앤의 영어보다 낫다.",
    exp:"good – <b>better</b> – best"},
 
-  {type:"v", tag:"서술형", write:true, ans:"as bright as", alt:["so bright as"], sent:"This room is not ___ that room.",
-   q:"우리말에 맞게 빈칸에 알맞은 말을 써 보세요. (bright)",
-   ko:"이 방은 저 방만큼 밝지 않다.",
-   exp:"not <b>as bright as</b>. 부정이라 not so bright as도 됩니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀는 나만큼 노래를 잘 부른다.’가 되도록 차례를 놓으세요.",
+   parts:["She sings", "as well as", "I", "do."],
+   exp:"동사를 꾸미므로 well입니다."},
 
-  {type:"v", tag:"보스 문제", hard:true, write:true, ans:"doesn't get up as early as", alt:["does not get up as early as","doesn't get up so early as","does not get up so early as"], sent:"My brother ___ me.",
-   q:"우리말에 맞게 빈칸에 알맞은 말을 써 보세요. (get up · early)",
-   ko:"남동생은 나만큼 일찍 일어나지 않는다.",
-   exp:"일반동사 부정 <b>doesn't get up</b> + as early as"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그는 나보다 책이 두 배 많다.’가 되도록 차례를 놓으세요.",
+   parts:["He has", "twice as many", "books", "as I do."],
+   exp:"배수는 as 앞에 놓습니다."}
 ];
 
 var X4 = [
@@ -1107,7 +1098,7 @@ var X4 = [
    exp:"‘어떤 산도 한라산만큼 높지 않다’ = 한라산이 <b>가장</b> 높다."},
 
   {type:"n", tag:"대결 판정", q:"다음을 읽고, <b>가장 빠른</b> 사람을 고르세요.<br><span class=\"eng\">Amy is as fast as Ben. Chris is faster than Amy.</span>",
-   opts:["Chris","Amy","Ben","모두 같다","둘씩만 비교할 수 있다"], a:0,
+   opts:["Chris","Amy","Ben","모두 같다","둘씩만 견줄 수 있다"], a:0,
    exp:"Amy = Ben, Chris > Amy이니 <b>Chris</b>가 가장 빠릅니다."},
 
   {type:"a", tag:"쌍둥이 문장", multi:true, eng:true, q:"<span class=\"eng\">Ben is not as heavy as Sam.</span>과 뜻이 같은 문장을 모두 고르세요. (여러 개)",
@@ -1154,15 +1145,13 @@ var X4 = [
    opts:["Apples are more expensive than tangerines.","Apples are as expensive as tangerines.","Pears are more expensive than apples.","Tangerines are less expensive than pears.","Apples are not as expensive as pears."], a:0, eng:true,
    exp:"사과와 귤은 값이 같으니 <b>as expensive as</b>입니다."},
 
-  {type:"v", tag:"종합", write:true, ans:"less heavy than", sent:"My bag is ___ yours.",
-   q:"우리말에 맞게 빈칸에 알맞은 말을 써 보세요. (heavy)",
-   ko:"내 가방은 네 가방보다 덜 무겁다.",
-   exp:"덜 ~한 = <b>less</b> + 원급 + <b>than</b>"},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘아무도 그녀만큼 친절하지 않다.’가 되도록 차례를 놓으세요.",
+   parts:["No one", "is", "as kind as", "she is."],
+   exp:"최상급의 뜻이 됩니다."},
 
-  {type:"v", tag:"보스 문제", hard:true, write:true, ans:"older than", sent:"Sam is ___ Ben.",
-   q:"<span class=\"eng\">Ben is not as old as Sam.</span>과 뜻이 같도록 빈칸에 알맞은 말을 써 보세요.",
-   ko:"샘은 벤보다 나이가 많다.",
-   exp:"뒤쪽 Sam을 앞으로 → <b>older than</b>"}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘가능한 한 빨리 와라.’가 되도록 차례를 놓으세요.",
+   parts:["Come", "as soon as", "possible."],
+   exp:"as ~ as possible은 ‘가능한 한 ~하게’입니다."}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
@@ -1170,7 +1159,7 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1 = mergeByType(L1, X1); L2 = mergeByType(L2, X2); L3 = mergeByType(L3, X3); L4 = mergeByType(L4, X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · as ~ as는 저울의 수평", desc:"한글로 이해 24 · 쉬운 영어 16 · ~만큼 …한 · 사이에는 원급 · 형용사와 부사 자리 · 비교하는 대상", qs:L1, typeLabels:{n:"한글로 이해",a:"쉬운 영어"}},
+  1:{name:"Level 1 · as ~ as는 저울의 수평", desc:"한글로 이해 24 · 쉬운 영어 16 · ~만큼 …한 · 사이에는 원급 · 형용사와 부사 자리 · 견주는 대상", qs:L1, typeLabels:{n:"한글로 이해",a:"쉬운 영어"}},
   2:{name:"Level 2 · 넓히기와 부정", desc:"여러 형용사·부사 · not as(so) ~ as · 누가 더할까 대결 판정 · 함정", qs:L2, typeLabels:{n:"빈칸과 뜻",a:"모두 고르기",v:"함정"}},
   3:{name:"Level 3 · 중2 학교 시험형", desc:"부정의 as ~ as를 비교급으로 · 쌍둥이 문장 찾기 · 비교급 고치기 · 서술형", qs:L3, typeLabels:{n:"빈칸",a:"고치기와 바꿔 쓰기",v:"서술형"}},
   4:{name:"Level 4 · 전 학년 아우르기", desc:"동등·우등·열등 비교 · less ~ than · 같은 뜻 찾기 · 배수 · as ~ as possible · 원급으로 최상급", qs:L4, typeLabels:{n:"쓰임 가리기",a:"바꿔 쓰기",v:"종합"}}
@@ -1217,7 +1206,7 @@ function learn1(){
   '<div class="block">'+
     '<span class="bh"><i class="dot d-v"></i>규칙 3. 같은 것끼리 견줍니다</span>'+
     '<div class="ex">My bag is as big as <u class="hl">yours</u>.<span class="k">가방 ↔ 가방(your bag = yours)</span></div>'+
-    '<p>뒤의 as 다음에는 <b>비교하는 대상</b>이 옵니다. 가방은 가방과, 사람은 사람과 견줍니다.</p>'+
+    '<p>뒤의 as 다음에는 <b>견주는 대상</b>이 옵니다. 가방은 가방과, 사람은 사람과 견줍니다.</p>'+
   '</div>'+
   '<div class="block" data-en="1"><span class="bh"><i class="dot d-a"></i>쉬운 영어로 해 보기</span><div class="ex">I am <u class="hl a">as tall as</u> my brother.<span class="k">나는 형만큼 키가 크다</span></div><div class="ex">Mina sings <u class="hl a">as well as</u> Jisu.<span class="k">미나는 지수만큼 노래를 잘한다</span></div></div>'+
   '<div class="tip"><span class="h">오늘의 미션</span>저울 퀴즈를 풀고, 마지막 <b>보스 문제</b>까지 물리치세요. 사이에는 원급, 동사를 꾸미면 부사, 같은 것끼리!</div>';
@@ -1309,34 +1298,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_asas_v1", NKEY="kkumettang_name";
-var GAME_SLUG="asas";
-var AREA_NO=7, AREA_NAME="비교와 가정", AREA_GAMES=["비교급 뽀개기", "비교급 강조 Level Up", "AS ~ AS 뽀개기", "THE 비교급 뽀개기", "최상급 Level Up", "가정법 뽀개기"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1921,9 +1882,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -2039,101 +2000,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */

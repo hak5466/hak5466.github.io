@@ -250,12 +250,6 @@ u.hl.v{background:var(--rv-soft);color:var(--rv);box-shadow:inset 0 -2px 0 var(-
 .tab{font-family:inherit;font-size:16.5px;font-weight:700;padding:8px 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 .tab:hover{border-color:var(--accent);color:var(--accent)}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.scopebar{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
-.scopenote{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.scopebar .sbtn{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;
-  border:1.5px solid var(--line-strong);background:var(--paper);color:var(--ink);
-  border-radius:99px;padding:7px 16px;line-height:1.2}
-.scopebar .sbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .minirank{margin-top:14px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
 .minirank .mh{display:flex;align-items:baseline;gap:9px;margin-bottom:8px}
 .minirank .mh b{font-size:17px;font-weight:800}
@@ -327,8 +321,8 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .writebox input:disabled{opacity:1}
 .writebox .btn{flex:0 0 auto}
 .opts.hide{display:none}
+.gl{font-size:.82em;color:#6B7A76;font-weight:400;letter-spacing:-.2px}
 </style>
-
 <div class="wrap">
   <header class="masthead">
     <h1><span class="pre">국어로 이해하고<br>영어로 푸는</span><span class="brand">꾸메땅</span> <span class="up">영문법 <em>Level Up</em></span><span class="subtitle">06-04 · 간접의문문 Level Up · 중2</span></h1>
@@ -438,11 +432,11 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 
 /* ---------- LEVEL 1 : 의문문 구별하기 (한글만) ---------- */
 var L1 = [
-  {type:"n", tag:"두 가지 문장", q:"<b>평서문[평소에 사용하는 말]</b>이란 무엇일까요?",
+  {type:"n", tag:"두 가지 문장", q:"<b>평서문<span class=gl>(그냥 말하는 문장)</span></b>이란 무엇일까요?",
    opts:["그냥 알려 주는 문장 — 끝이 마침표","묻는 문장 — 끝이 물음표","시키는 문장","느낌을 말하는 문장","낱말 하나"], a:0,
    exp:"‘나는 사과를 좋아한다.’처럼 그냥 알려 주면 평서문입니다."},
 
-  {type:"n", tag:"두 가지 문장", q:"<b>의문문[묻는 문장]</b>이란 무엇일까요?",
+  {type:"n", tag:"두 가지 문장", q:"<b>의문문<span class=gl>(묻는 문장)</span></b>이란 무엇일까요?",
    opts:["묻는 문장 — 끝이 물음표","그냥 알려 주는 문장","시키는 문장","느낌을 말하는 문장","이어 주는 말"], a:0,
    exp:"‘너는 무엇을 좋아하니?’처럼 물으면 의문문입니다."},
 
@@ -455,14 +449,14 @@ var L1 = [
    exp:"묻는 말이 다른 문장 <b>속에 들어간 것</b>이 간접의문문입니다."},
 
   {type:"n", tag:"두 가지 문장", q:"‘네가 무엇을 좋아하는지’ 덩어리는 문장에서 어떤 노릇을 할까요?",
-   opts:["명사[사람이나 사물의 이름]역할 — 주어·목적어·보어 자리에 들어간다","동사[움직임]역할","형용사[꾸미는]역할","부사[때·곳]역할","아무 노릇도 안 한다"], a:0,
-   exp:"통째로 <b>이름처럼</b> 쓰이므로 명사[사람이나 사물의 이름]역할입니다. 그래서 명사절이라고 부릅니다."},
+   opts:["명사<span class=gl>(이름)</span>역할 — 주어·목적어·보어 자리에 들어간다","동사<span class=gl>(움직임)</span>역할","형용사<span class=gl>(꾸미는)</span>역할","부사<span class=gl>(때·곳)</span>역할","아무 노릇도 안 한다"], a:0,
+   exp:"통째로 <b>이름처럼</b> 쓰이므로 명사<span class=gl>(이름)</span>역할입니다. 그래서 명사절이라고 부릅니다."},
 
   {type:"n", tag:"두 가지 문장", q:"간접의문문 덩어리가 들어갈 수 있는 자리를 바르게 말한 것은?",
-   opts:["주어[~가] · 목적어[~을] · 보어[보충해 주는 말] 자리","동사 자리","꾸미는 자리","때를 말하는 자리","어느 자리에도 못 간다"], a:0,
-   exp:"명사[사람이나 사물의 이름]역할이므로 이름이 들어가는 세 자리에 모두 들어갑니다."},
+   opts:["주어<span class=gl>(~가)</span> · 목적어<span class=gl>(~을)</span> · 보어<span class=gl>(설명하는 말)</span> 자리","동사 자리","꾸미는 자리","때를 말하는 자리","어느 자리에도 못 간다"], a:0,
+   exp:"명사<span class=gl>(이름)</span>역할이므로 이름이 들어가는 세 자리에 모두 들어갑니다."},
 
-  {type:"n", tag:"묻는 말", q:"<b>의문사[묻는 말]</b>를 바르게 묶은 것은?",
+  {type:"n", tag:"묻는 말", q:"<b>의문사<span class=gl>(묻는 말)</span></b>를 바르게 묶은 것은?",
    opts:["무엇 · 누가 · 언제 · 어디서 · 어떻게 · 왜","그리고 · 그러나 · 그래서","나 · 너 · 그 · 우리","매우 · 아주 · 너무","이다 · 있다 · 하다"], a:0,
    exp:"무엇(what) · 누가(who) · 언제(when) · 어디서(where) · 어떻게(how) · 왜(why) 여섯입니다."},
 
@@ -479,7 +473,7 @@ var L1 = [
    exp:"‘사는지 · 좋아하는지 · 오는지’처럼 <b>~는지</b>가 붙습니다."},
 
   {type:"n", tag:"차례 바꾸기", q:"영어에서 간접의문문의 차례로 바른 것은?",
-   opts:["의문사 + 주어[~가] + 동사","의문사 + 동사 + 주어","동사 + 의문사 + 주어","주어 + 의문사 + 동사","의문사만"], a:0,
+   opts:["의문사 + 주어<span class=gl>(~가)</span> + 동사","의문사 + 동사 + 주어","동사 + 의문사 + 주어","주어 + 의문사 + 동사","의문사만"], a:0,
    exp:"<b>의문사 + 주어 + 동사</b>입니다. 이 한 줄이 이 게임의 뼈대입니다."},
 
   {type:"n", tag:"차례 바꾸기", hard:true, q:"간접의문문이 들어간 문장에 물음표를 붙이는 때는?",
@@ -533,15 +527,15 @@ var X1 = [
    exp:"자리에 따라 뜻이 달라집니다. 이것이 중2의 큰 함정입니다."},
 
   {type:"n", tag:"if의 두 뜻", q:"‘나는 그가 바쁜지 아닌지 궁금하다’에서 if의 뜻은?",
-   opts:["~인지 아닌지 — 명사[사람이나 사물의 이름]역할","만약 ~라면 — 조건","~때문에 — 까닭","~할 때 — 때","~하려고 — 목적"], a:0,
-   exp:"‘궁금하다’의 목적어[~을] 자리에 들어갔으므로 <b>~인지 아닌지</b>입니다."},
+   opts:["~인지 아닌지 — 명사<span class=gl>(이름)</span>역할","만약 ~라면 — 조건","~때문에 — 까닭","~할 때 — 때","~하려고 — 목적"], a:0,
+   exp:"‘궁금하다’의 목적어<span class=gl>(~을)</span> 자리에 들어갔으므로 <b>~인지 아닌지</b>입니다."},
 
   {type:"n", tag:"if의 두 뜻", q:"‘만약 그가 바쁘면, 나는 혼자 가겠다’에서 if의 뜻은?",
-   opts:["만약 ~라면 — 조건","~인지 아닌지 — 명사[사람이나 사물의 이름]역할","~때문에 — 까닭","~보다 — 견줌","~하면서 — 함께"], a:0,
-   exp:"조건을 말하므로 <b>만약 ~라면</b>입니다. 이때는 부사[때·곳]역할입니다."},
+   opts:["만약 ~라면 — 조건","~인지 아닌지 — 명사<span class=gl>(이름)</span>역할","~때문에 — 까닭","~보다 — 견줌","~하면서 — 함께"], a:0,
+   exp:"조건을 말하므로 <b>만약 ~라면</b>입니다. 이때는 부사<span class=gl>(때·곳)</span>역할입니다."},
 
   {type:"n", tag:"if의 두 뜻", hard:true, q:"if의 두 뜻을 <b>가르는 열쇠</b>로 알맞은 것은?",
-   opts:["덩어리가 목적어[~을] 자리면 ~인지 아닌지, 조건을 말하면 만약 ~라면","낱말의 길이로 가른다","if가 문장 앞에 있으면 언제나 ~인지 아닌지","뒤에 물음표가 있으면 조건이다","가를 수 없다"], a:0,
+   opts:["덩어리가 목적어<span class=gl>(~을)</span> 자리면 ~인지 아닌지, 조건을 말하면 만약 ~라면","낱말의 길이로 가른다","if가 문장 앞에 있으면 언제나 ~인지 아닌지","뒤에 물음표가 있으면 조건이다","가를 수 없다"], a:0,
    exp:"know · wonder · ask 같은 동사의 목적어 자리면 <b>~인지 아닌지</b>입니다."},
 
   {type:"n", tag:"앞에 붙는 덩어리", q:"‘너는 ~ 아니?’에 해당하는 영어 덩어리는?",
@@ -578,7 +572,7 @@ var X1 = [
 
   {type:"a", tag:"구별하기", multi:true, q:"if가 <b>~인지 아닌지</b>로 쓰인 것을 모두 고르세요. (여러 개)",
    opts:["나는 그가 올지 모른다","그가 바쁜지 물어봐 줘","그녀가 집에 있는지 궁금하다","만약 네가 바쁘면 내가 가겠다","만약 비가 오면 경기는 없다"], ans:[0,1,2],
-   exp:"앞의 셋은 모두 동사의 목적어[~을] 자리입니다."},
+   exp:"앞의 셋은 모두 동사의 목적어<span class=gl>(~을)</span> 자리입니다."},
 
   {type:"a", tag:"구별하기", multi:true, q:"간접의문문 앞에 붙는 덩어리를 모두 고르세요. (여러 개)",
    opts:["Do you know","I wonder","Can you tell me","and so","very much"], ans:[0,1,2],
@@ -590,7 +584,7 @@ var X1 = [
 
   {type:"a", tag:"구별하기", q:"‘나는 그가 바쁜지 안 바쁜지 모른다’에서 간접의문문 덩어리는?",
    opts:["그가 바쁜지 안 바쁜지","나는 모른다","바쁜지","나는 그가","모른다"], a:0,
-   exp:"‘그가 바쁜지 안 바쁜지’가 통째로 ‘모른다’의 목적어[~을]입니다."},
+   exp:"‘그가 바쁜지 안 바쁜지’가 통째로 ‘모른다’의 목적어<span class=gl>(~을)</span>입니다."},
 
   {type:"a", tag:"구별하기", hard:true, multi:true, q:"끝에 <b>물음표</b>를 붙여야 하는 문장을 모두 고르세요. (여러 개)",
    opts:["너는 그가 누구인지 아니","그가 어디 사는지 말해 줄래","그녀가 몇 살인지 아니","나는 그가 누구인지 안다","나는 그녀가 올지 궁금하다"], ans:[0,1,2],
@@ -598,7 +592,7 @@ var X1 = [
 
   {type:"a", tag:"구별하기", hard:true, q:"‘<b>누가</b> 창문을 깼니?’를 넣어 물을 때 차례는 어떻게 될까요?",
    opts:["그대로 — 누가 창문을 깼는지","거꾸로 — 창문을 누가 깼는지","누가를 맨 뒤로 보낸다","깼는지를 맨 앞으로 보낸다","바꿀 수 없다"], a:0,
-   exp:"묻는 말이 <b>주어[~가]</b>이면 차례를 바꿀 것이 없습니다. 3단계의 큰 함정입니다."}
+   exp:"묻는 말이 <b>주어<span class=gl>(~가)</span></b>이면 차례를 바꿀 것이 없습니다. 3단계의 큰 함정입니다."}
 ];
 
 /* ---------- LEVEL 2 : 쉬운 영어로 만들기 ---------- */
@@ -647,7 +641,7 @@ var L2 = [
    opts:["I know what you want.","Do you know where he is?","I wonder if she is busy.","I know what do you want.","Do you know where is he?"], ans:[0,1,2],
    exp:"넣어 물을 때는 의문사 뒤에 <b>주어 + 동사</b>가 옵니다."},
 
-  {type:"a", tag:"모두 고르기", multi:true, q:"의문사[묻는 말]가 들어갈 자리를 모두 고르세요. (여러 개)",
+  {type:"a", tag:"모두 고르기", multi:true, q:"의문사<span class=gl>(묻는 말)</span>가 들어갈 자리를 모두 고르세요. (여러 개)",
    opts:["I know ___ he is.","Tell me ___ you live.","I wonder ___ old he is.","I wonder ___ he is busy.","I don’t know ___ or not."], ans:[0,1,2],
    exp:"앞의 셋은 who · where · how가 들어갑니다. 뒤의 둘은 if·whether 자리입니다."},
 
@@ -757,13 +751,13 @@ var X2 = [
    opts:["if 바로 뒤에는 or not을 쓰지 못하기 때문","wonder가 틀렸기 때문","busy가 틀렸기 때문","틀리지 않은 바른 문장이다","he가 틀렸기 때문"], a:0,
    exp:"<b>whether</b> or not he is busy로 쓰거나 if he is busy <b>or not</b>으로 씁니다."},
 
-  {type:"v", tag:"함정", hard:true, q:"<b>I know who did break the window.</b> 는 왜 어색할까요?",
-   opts:["묻는 말이 주어라 did 없이 who broke로 쓰기 때문","who가 틀렸기 때문","window가 틀렸기 때문","틀리지 않은 바른 문장이다","know가 틀렸기 때문"], a:0,
-   exp:"I know <b>who broke</b> the window.가 바릅니다."},
+  {type:"v", tag:"차례 놓기", order:true, q:"‘나는 그가 어디 사는지 안다.’가 되도록 차례를 놓으세요.",
+   parts:["I know", "where", "he lives."],
+   exp:"의문사 + <b>주어 + 동사</b> 차례입니다."},
 
-  {type:"v", tag:"함정", hard:true, q:"<b>Tell me what do you want.</b> 는 왜 틀렸을까요?",
-   opts:["넣어 물을 때는 do가 사라지기 때문","Tell이 틀렸기 때문","want가 틀렸기 때문","틀리지 않은 바른 문장이다","me가 틀렸기 때문"], a:0,
-   exp:"Tell me <b>what you want</b>.가 바릅니다."}
+  {type:"v", tag:"차례 놓기", order:true, q:"‘그녀가 올지 모르겠다.’가 되도록 차례를 놓으세요.",
+   parts:["I don’t know", "if", "she will come."],
+   exp:"의문사가 없으면 if·whether를 씁니다."}
 ];
 
 /* ---------- LEVEL 3 : 중2 학교 기출형 ---------- */
@@ -786,7 +780,7 @@ var L3 = [
 
   {type:"n", tag:"빈칸(기출)", q:"빈칸에 알맞은 것을 고르세요.", sent:"Can you tell me how I ___ get there?", ko:"거기에 어떻게 가는지 말해 줄래?",
    opts:["can","can’t","do can","am","to"], a:0,
-   exp:"how + 주어 + 조동사[동사를 도와주는 말] + 동사원형입니다."},
+   exp:"how + 주어 + 조동사<span class=gl>(동사를 도와주는 말)</span> + 동사원형입니다."},
 
   {type:"n", tag:"빈칸(기출)", q:"빈칸에 알맞은 것을 고르세요.", sent:"___ he comes is important.", ko:"그가 오는지 안 오는지가 중요하다.",
    opts:["Whether","If","That is","What","Because"], a:0,
@@ -983,18 +977,18 @@ var L4 = [
 
   {type:"a", tag:"넓혀 보기", q:"밑줄 친 if의 뜻으로 알맞은 것은?<br><span class=\"eng\">I don’t know **if** he is at home.</span>",
    opts:["~인지 아닌지","만약 ~라면","~때문에","~한 뒤에","~하는 동안"], a:0,
-   exp:"know의 목적어[~을] 자리이므로 ~인지 아닌지입니다."},
+   exp:"know의 목적어<span class=gl>(~을)</span> 자리이므로 ~인지 아닌지입니다."},
 
   {type:"a", tag:"넓혀 보기", q:"밑줄 친 if의 뜻으로 알맞은 것은?<br><span class=\"eng\">**If** he is at home, I will visit him.</span>",
    opts:["만약 ~라면","~인지 아닌지","~때문에","~보다","~처럼"], a:0,
    exp:"조건을 말하므로 만약 ~라면입니다."},
 
   {type:"a", tag:"넓혀 보기", hard:true, q:"밑줄 친 덩어리가 앉은 자리는?<br><span class=\"eng\">I know **what he wants**.</span>",
-   opts:["목적어[~을]","주어[~가]","보어[보충해 주는 말]","꾸미는 자리","때를 말하는 자리"], a:0,
+   opts:["목적어<span class=gl>(~을)</span>","주어<span class=gl>(~가)</span>","보어<span class=gl>(설명하는 말)</span>","꾸미는 자리","때를 말하는 자리"], a:0,
    exp:"know 뒤에서 무엇을 아는지 말하므로 목적어 자리입니다."},
 
   {type:"a", tag:"넓혀 보기", hard:true, q:"밑줄 친 덩어리가 앉은 자리는?<br><span class=\"eng\">**What he wants** is a new bag.</span>",
-   opts:["주어[~가]","목적어[~을]","보어[보충해 주는 말]","꾸미는 자리","부사 자리"], a:0,
+   opts:["주어<span class=gl>(~가)</span>","목적어<span class=gl>(~을)</span>","보어<span class=gl>(설명하는 말)</span>","꾸미는 자리","부사 자리"], a:0,
    exp:"문장 맨 앞에서 ‘무엇이’에 답하므로 주어 자리입니다."},
 
   {type:"v", tag:"종합", hard:true, q:"빈칸에 알맞은 것을 고르세요.", sent:"___ do you guess the answer is?", ko:"너는 답이 무엇이라고 짐작하니?",
@@ -1100,7 +1094,7 @@ function mergeByType(a,b){ return ["n","a","v"].reduce(function(o,t){ return o.c
 L1=mergeByType(L1,X1); L2=mergeByType(L2,X2); L3=mergeByType(L3,X3); L4=mergeByType(L4,X4);
 
 var LEVELS = {
-  1:{name:"Level 1 · 의문문 구별하기", desc:"한글로만 · 개념 24 · 구별하기 16 · 평서문[평소에 사용하는 말]과 의문문[묻는 문장] · 직접의문문과 간접의문문 · 의문사가 있는 물음과 없는 물음 · ~는지 · if의 두 뜻 · 앞에 붙는 덩어리 · 함정 6", qs:L1, typeLabels:{n:"개념",a:"구별하기"}},
+  1:{name:"Level 1 · 의문문 구별하기", desc:"한글로만 · 개념 24 · 구별하기 16 · 평서문<span class=gl>(그냥 말하는 문장)</span>과 의문문<span class=gl>(묻는 문장)</span> · 직접의문문과 간접의문문 · 의문사가 있는 물음과 없는 물음 · ~는지 · if의 두 뜻 · 앞에 붙는 덩어리 · 함정 6", qs:L1, typeLabels:{n:"개념",a:"구별하기"}},
   2:{name:"Level 2 · 쉬운 영어로 만들기", desc:"의문사 + 주어 + 동사 · if·whether + 주어 + 동사 · do·does·did는 사라진다 · Do you know · I wonder · Tell me · Can you tell me · I want to know · 함정 8", qs:L2, typeLabels:{n:"차례 만들기",a:"모두 고르기",v:"함정"}},
   3:{name:"Level 3 · 중2 학교 기출형", desc:"빈칸 채우기 · 두 문장 합치기 · 틀린 곳 고치기와 차례 놓기 · 시제와 인칭 맞추기 · 의문사가 주어일 때 · 마침표냐 물음표냐 · 함정 8", qs:L3, typeLabels:{n:"빈칸(기출)",a:"고치기와 차례 놓기",v:"바꿔 쓰기"}},
   4:{name:"Level 4 · 기출 심화", desc:"생각동사 think·believe·guess·suppose는 의문사를 맨 앞으로 · if와 whether 가려 쓰기 · if의 두 뜻 · 의문사 + to부정사로 줄여 쓰기 · 종합", qs:L4, typeLabels:{n:"생각동사와 if",a:"넓혀 보기",v:"종합"}}
@@ -1126,7 +1120,7 @@ function figTwo(){
     '<text x="24" y="22" font-size="15" fill="var(--muted)">묻는 말이 있나 없나로 갈립니다</text>'+
     box(14,262,'의문사 + 주어 + 동사','what · who · when · where · how · why','rn')+
     box(288,258,'if(whether) + 주어 + 동사','네 · 아니오로 답하는 물음','ra')+
-    '<text x="280" y="136" text-anchor="middle" font-size="15" fill="var(--muted)">둘 다 통째로 명사[사람이나 사물의 이름]역할을 합니다</text>'+
+    '<text x="280" y="136" text-anchor="middle" font-size="15" fill="var(--muted)">둘 다 통째로 명사<span class=gl>(이름)</span>역할을 합니다</text>'+
   '</svg>';
 }
 function figIf(){
@@ -1137,7 +1131,7 @@ function figIf(){
     '<rect x="290" y="16" width="256" height="58" rx="12" fill="var(--rv-soft)" stroke="var(--rv)" stroke-width="1.6"/>'+
     '<text x="418" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="var(--rv)">만약 ~라면</text>'+
     '<text x="418" y="60" text-anchor="middle" font-size="14" fill="var(--rv)" font-family="Newsreader, serif">If he is busy, I will go.</text>'+
-    '<text x="280" y="100" text-anchor="middle" font-size="15" fill="var(--ink)">목적어[~을] 자리면 ~인지 아닌지</text>'+
+    '<text x="280" y="100" text-anchor="middle" font-size="15" fill="var(--ink)">목적어<span class=gl>(~을)</span> 자리면 ~인지 아닌지</text>'+
     '<text x="280" y="124" text-anchor="middle" font-size="15" fill="var(--muted)">조건을 말하면 만약 ~라면</text>'+
   '</svg>';
 }
@@ -1148,14 +1142,14 @@ function learn1(){
   '<p class="lead">1단계는 <b>우리말로만</b> 합니다. 영어는 한 글자도 나오지 않습니다. 네 가지를 가르는 일만 합니다.</p>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-a"></i>① 평서문과 의문문</span>'+
-    '<div class="ex">평서문[평소에 사용하는 말]<span class="k">나는 사과를 좋아한다.</span></div>'+
-    '<div class="ex">의문문[묻는 문장]<span class="k">너는 무엇을 좋아하니?</span></div>'+
+    '<div class="ex">평서문<span class=gl>(그냥 말하는 문장)</span><span class="k">나는 사과를 좋아한다.</span></div>'+
+    '<div class="ex">의문문<span class=gl>(묻는 문장)</span><span class="k">너는 무엇을 좋아하니?</span></div>'+
   '</div>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-n"></i>② 직접의문문과 간접의문문</span>'+
     '<div class="ex">직접의문문<span class="k">너는 무엇을 좋아하니?</span></div>'+
     '<div class="ex">간접의문문<span class="k">나는 네가 무엇을 좋아하는지 안다.</span></div>'+
-    '<p>의문문이 다른 문장 안에 들어가 <b>명사[사람이나 사물의 이름]역할</b>을 하면 간접의문문입니다. 주어[~가] · 목적어[~을] · 보어 자리에 들어갑니다.</p>'+
+    '<p>의문문이 다른 문장 안에 들어가 <b>명사<span class=gl>(이름)</span>역할</b>을 하면 간접의문문입니다. 주어<span class=gl>(~가)</span> · 목적어<span class=gl>(~을)</span> · 보어 자리에 들어갑니다.</p>'+
   '</div>'+
   figTwo()+
   '<div class="block">'+
@@ -1218,7 +1212,7 @@ function learn3(){
   '<div class="block">'+
     '<span class="bh"><i class="dot d-n"></i>② 의문사가 주어일 때</span>'+
     '<div class="swap"><span>Who broke it?</span><span class="ar">→</span><span class="good">I know who broke it. (○)</span></div>'+
-    '<p>묻는 말이 <b>주어[~가]</b>이면 바꿀 차례가 없습니다. who did break(✕)</p>'+
+    '<p>묻는 말이 <b>주어<span class=gl>(~가)</span></b>이면 바꿀 차례가 없습니다. who did break(✕)</p>'+
   '</div>'+
   '<div class="block">'+
     '<span class="bh"><i class="dot d-v"></i>③ 마침표냐 물음표냐</span>'+
@@ -1266,34 +1260,6 @@ function renderLearn(){
 
 /* ===================== 상태 ===================== */
 var RKEY="kkumettang_indirectq_v1", NKEY="kkumettang_name";
-var GAME_SLUG="indirectq";
-var AREA_NO=6, AREA_NAME="절로 이어 붙이기", AREA_GAMES=["명사절 THAT 뽀개기", "간접의문문 뽀개기", "관계대명사 WHAT GAME", "관계대명사 GAME", "관계부사 뽀개기", "WHEN절 뽀개기", "접속사 AS 뽀개기", "SO~THAT GAME", "SO THAT 목적 GAME"];
-/* 선생님 구글 시트에서 학원 전체 순위를 불러옵니다. 닿지 않으면 이 기기 순위만 보여 줍니다. */
-var SHARE_URL="https://script.google.com/macros/s/AKfycbzYfIkE34V5EYemZ7zPwBPcmrVZT6s25ANMtehe7Q6wPoaMjLXQa_gtRyhZ0po8s60ECQ/exec";
-var SHARE={rows:null, key:"", at:0};
-function shareFetch(lv, scope, cb){
-  var key=String(scope||"game")+"|"+String(lv);
-  if(!SHARE_URL||!GAME_SLUG){ cb(null); return; }
-  if(SHARE.rows && SHARE.key===key && Date.now()-SHARE.at<60000){ cb(SHARE.rows); return; }
-  var fn="__kktRank"+(Date.now()%1000000), done=false, sc;
-  function finish(rows){
-    if(done) return; done=true;
-    try{ delete window[fn]; }catch(e){ window[fn]=null; }
-    if(sc && sc.parentNode) sc.parentNode.removeChild(sc);
-    if(rows){ SHARE.rows=rows; SHARE.key=key; SHARE.at=Date.now(); }
-    cb(rows);
-  }
-  window[fn]=function(d){ finish((d&&d.rows)||[]); };
-  var q="?mode=rank&level="+encodeURIComponent(String(lv))+"&callback="+fn;
-  if(scope==="area") q+="&gnames="+encodeURIComponent(AREA_GAMES.join("|"));
-  else q+="&gname="+encodeURIComponent(window.KKT_GAME||"");
-  sc=document.createElement("script");
-  sc.src=SHARE_URL+q;
-  sc.onerror=function(){ finish(null); };
-  document.head.appendChild(sc);
-  setTimeout(function(){ finish(null); }, 7000);
-}
-
 var S={name:"",level:0,list:[],i:0,picked:-1,answered:false,
        correct:0,wrong:[],byType:{n:[0,0],a:[0,0],v:[0,0]},
        round:1,retryWrong:[],score:0,rankTab:"all",rankNote:"",
@@ -1878,9 +1844,9 @@ function renderResult(){
   var r=loadR(), hadScore=null, at=-1;
   for(var i=0;i<r.length;i++) if(r[i].name===S.name&&r[i].level===S.level){ at=i; hadScore=r[i].score; }
   if(!isAdmin){
-    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate(), ts=d.getTime();
-    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt,ts:ts});
-    else { r[at].score=S.score; r[at].date=dt; r[at].ts=ts; }
+    var d=new Date(), dt=(d.getMonth()+1)+"/"+d.getDate();
+    if(at<0) r.push({name:S.name,level:S.level,score:S.score,date:dt});
+    else { r[at].score=S.score; r[at].date=dt; }
     saveR(r);
   }
   S.rankNote = hadScore===null ? "" : "순위 점수가 "+hadScore+"점에서 "+S.score+"점으로 고쳐졌습니다.";
@@ -1996,101 +1962,69 @@ function renderRetryResult(){
 }
 
 /* ===================== 순위 ===================== */
-function rankRows(t){
-  var r=loadR(), rows=[];
-  if(t==="all"){
-    /* 종합은 네 단계를 더한 400점 만점입니다 */
-    var by={};
-    r.forEach(function(x){
-      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date,ts:0};
-      by[x.name].sum+=(+x.score||0); by[x.name].cnt++;
-      if((+x.ts||0) >= by[x.name].ts){ by[x.name].ts=+x.ts||0; by[x.name].date=x.date; }
-    });
-    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,
-                                cnt:by[k].cnt,extra:by[k].cnt+"단계",date:by[k].date,ts:by[k].ts});
-  }else{
-    var lv=+t;
-    r.forEach(function(x){ if(+x.level===lv) rows.push({name:x.name,score:+x.score||0,extra:"",date:x.date,ts:+x.ts||0}); });
-  }
-  /* 점수가 같으면 나중에 한 사람이 위로 */
-  rows.sort(function(a,b){ return (b.score-a.score) || ((b.ts||0)-(a.ts||0)); });
-  return rows;
-}
-/* 같은 점수는 공동 순위(공동 1위, 공동 2위 …)로 매깁니다 */
-function withPos(rows){
-  var pos=0, prev=null;
-  rows.forEach(function(x,i){
-    if(prev===null || x.score!==prev){ pos=i+1; prev=x.score; }
-    x.pos=pos;
-  });
-  return rows;
-}
-function rankTableHTML(rows, lv, title, note){
-  withPos(rows);
+function miniRank(lv){
+  var box=$("rrank"); if(!box) return;
+  var rows=rankRows(String(lv));
+  if(!rows.length){ box.innerHTML=""; return; }
   var at=-1;
   for(var i=0;i<rows.length;i++) if(rows[i].name===S.name){ at=i; break; }
   var top=rows.slice(0,5);
   if(at>=5) top.push(rows[at]);
-  var h='<div class="minirank"><div class="mh"><b>'+esc(title)+'</b><i>'+(lv==="all"?"종합":lv+"단계")+'</i></div>'+
+  var h='<div class="minirank"><div class="mh"><b>'+lv+'단계 순위</b><i>모두 '+rows.length+'명</i></div>'+
     '<div class="tablewrap"><table class="rank"><thead><tr>'+
     '<th class="pos">위</th><th>이름</th><th class="num">점수</th><th class="num">날짜</th>'+
     '</tr></thead><tbody>';
-  top.forEach(function(x){
-    h+='<tr class="'+(x.pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
-       '<td class="pos">'+x.pos+'</td><td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date||"")+'</td></tr>';
+  top.forEach(function(x,i){
+    var pos = (at>=5 && i===top.length-1) ? at+1 : i+1;
+    h+='<tr class="'+(pos===1?"top ":"")+(x.name===S.name?"me":"")+'">'+
+       '<td class="pos">'+pos+'</td><td class="who">'+esc(x.name)+'</td>'+
+       '<td class="num pt">'+x.score+'</td><td class="num when">'+esc(x.date)+'</td></tr>';
   });
   h+='</tbody></table></div>';
-  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 <b>'+rows[at].pos+'위</b>입니다.</p>';
-  if(note) h+='<p class="mine">'+note+'</p>';
+  if(at>=0) h+='<p class="mine"><b>'+esc(S.name)+'</b> 님은 '+rows.length+'명 가운데 <b>'+(at+1)+'위</b>입니다.</p>';
   h+='</div>';
-  return h;
+  box.innerHTML=h;
 }
-function miniRank(lv){
-  var box=$("rrank"); if(!box) return;
-  var mine=rankRows(String(lv));
-  box.innerHTML = mine.length ? rankTableHTML(mine, lv, "이 기기 순위", "학원 순위를 불러오는 중입니다…") : "";
-  shareFetch(lv, "game", function(rows){
-    if(rows && rows.length) box.innerHTML = rankTableHTML(rows, lv, "이 어법 "+lv+"단계 순위", "");
-    else if(mine.length) box.innerHTML = rankTableHTML(mine, lv, "이 기기 순위", "학원 순위는 지금 불러올 수 없습니다.");
-  });
+
+function rankRows(t){
+  var r=loadR(), rows=[];
+  if(t==="all"){
+    var by={};
+    r.forEach(function(x){
+      if(!by[x.name]) by[x.name]={name:x.name,sum:0,cnt:0,date:x.date};
+      by[x.name].sum+=x.score; by[x.name].cnt++; by[x.name].date=x.date;
+    });
+    for(var k in by) rows.push({name:by[k].name,score:by[k].sum,extra:by[k].cnt+"단계",date:by[k].date});
+  }else{
+    var lv=+t;
+    r.forEach(function(x){ if(x.level===lv) rows.push({name:x.name,score:x.score,extra:"",date:x.date}); });
+  }
+  rows.sort(function(a,b){ return b.score-a.score; });
+  return rows;
 }
-function rankScopeHTML(){
-  return '<p class="scopenote">'+(S.rankTab==="all"
-    ? '네 단계 점수를 모두 더한 순위입니다. 400점 만점이고, 안 푼 단계는 0점입니다.'
-    : S.rankTab+'단계 순위입니다. 100점 만점이고, 점수가 같으면 공동 순위입니다.')+'</p>';
-}
-function rankListHTML(rows, isAll){
-  withPos(rows);
-  var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
-    '<th class="pos">위</th><th>이름</th><th class="num">점수</th>'+(isAll?'<th class="num">푼 것</th>':'')+
-    '<th class="num">날짜</th></tr></thead><tbody>';
-  rows.slice(0,20).forEach(function(x){
-    var me = x.name===S.name ? " me":"";
-    h+='<tr class="'+(x.pos===1?"top":"")+me+'"><td class="pos">'+x.pos+'</td>'+
-       '<td class="who">'+esc(x.name)+'</td>'+
-       '<td class="num pt">'+x.score+'</td>'+
-       (isAll?'<td class="num when">'+esc(x.extra||"")+'</td>':'')+
-       '<td class="num when">'+esc(x.date||"")+'</td></tr>';
-  });
-  return h+'</tbody></table></div>';
-}
-function paintRank(html){ $("rankBody").innerHTML = rankScopeHTML()+html; }
 function renderRank(){
   Array.prototype.forEach.call($("rankTabs").querySelectorAll(".tab"),function(b){
     b.classList.toggle("on", b.dataset.t===S.rankTab);
   });
-  var isAll = S.rankTab==="all";
-  paintRank('<div class="empty">학원 순위를 불러오는 중입니다…</div>');
+  var rows=rankRows(S.rankTab);
+  if(!rows.length){
+    $("rankBody").innerHTML='<div class="empty">아직 기록이 없습니다.<br>단계를 끝내면 점수가 순위에 올라갑니다.</div>';
+  }else{
+    var h='<div class="tablewrap"><table class="rank"><thead><tr>'+
+      '<th class="pos">위</th><th>이름</th>'+(S.rankTab==="all"?'<th class="num">합계</th><th class="num">완료</th>':'<th class="num">점수</th>')+
+      '<th class="num">날짜</th></tr></thead><tbody>';
+    rows.slice(0,20).forEach(function(x,i){
+      var me = x.name===S.name ? " me":"";
+      h+='<tr class="'+(i===0?"top":"")+me+'"><td class="pos">'+(i+1)+'</td>'+
+         '<td class="who">'+esc(x.name)+'</td>'+
+         '<td class="num pt">'+x.score+'</td>'+
+         (S.rankTab==="all"?'<td class="num when">'+esc(x.extra)+'</td>':'')+
+         '<td class="num when">'+esc(x.date)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    $("rankBody").innerHTML=h;
+  }
   show("rank");
-  var tab=S.rankTab;
-  shareFetch(tab, "game", function(rows){
-    if(S.rankTab!==tab) return;
-    if(rows && rows.length){ paintRank(rankListHTML(rows,isAll)); return; }
-    var mine=rankRows(tab);
-    paintRank('<div class="empty">학원 순위를 지금 불러올 수 없습니다.<br>이 기기 기록을 보여 드립니다.</div>'+
-      (mine.length ? rankListHTML(mine,isAll) : ''));
-  });
 }
 
 /* ===================== 시작 배선 ===================== */
