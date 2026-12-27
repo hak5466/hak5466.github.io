@@ -294,16 +294,26 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .resumebar .row .btn{flex:1 1 130px}
 
 /* 조각을 차례대로 눌러 문장 만들기 */
-.orderbox{display:flex;flex-direction:column;gap:12px}
-.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper)}
+.orderbox{display:flex;flex-direction:column;gap:12px;min-width:0}
+.orderbox .multibar .btn{flex:0 0 auto}
+/* 좁은 화면에서 조각이 넘쳐 글자가 세로로 쌓이지 않게 합니다 */
+@media (max-width:420px){
+ .chip-w,.slotline .slot{font-size:18px;padding:9px 12px}
+ .chips{gap:7px}
+}
+@media (max-width:360px){
+ .chip-w,.slotline .slot{font-size:16px;padding:8px 10px}
+ .orderbox .multibar{gap:8px}
+}
+.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper);min-width:0;max-width:100%}
 .slotline.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
 .slotline.no{border-style:solid;border-color:var(--no);background:var(--no-soft)}
-.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.35;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink);max-width:100%;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 .slotline .slot.empty{font-family:inherit;font-size:15.5px;color:var(--muted);background:none;border:0;padding:0 2px}
-.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;min-width:0;max-width:100%}
 .orderbox .multibar{justify-content:flex-end}
 .orderbox .multihint{flex:1 1 100%;margin-bottom:-4px}
-.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s}
+.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.35;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s;max-width:100%;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;text-align:left}
 .chip-w:hover:not(:disabled){background:var(--paper);transform:translateY(-1px)}
 .chip-w:active:not(:disabled){transform:translateY(0)}
 .chip-w.used{opacity:.28;border-style:dashed;cursor:default}
@@ -1115,8 +1125,8 @@ var X4 = [
    exp:"than 뒤에도 소유대명사 mine을 씁니다."},
 
   {type:"v", tag:"차례 놓기", order:true, q:"‘그들은 그에게 그것을 주었다.’가 되도록 차례를 놓으세요.",
-   parts:["They", "gave", "him", "it."],
-   exp:"주는 사람 → 받는 사람 → 주는 것 차례입니다."}
+   parts:["They", "gave", "it", "to him."],
+   exp:"주는 것이 <b>대명사</b>(it)일 때는 ‘동사 + it + to + 사람’으로 씁니다. gave him it ✕"}
 ];
 
 /* 기본 문제와 늘린 문제를 종류(n·a·v) 차례로 합칩니다 */
