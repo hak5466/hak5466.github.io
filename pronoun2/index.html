@@ -294,16 +294,26 @@ h1 .subtitle{display:block;margin-top:6px;font-family:"IBM Plex Sans KR",sans-se
 .resumebar .row .btn{flex:1 1 130px}
 
 /* 조각을 차례대로 눌러 문장 만들기 */
-.orderbox{display:flex;flex-direction:column;gap:12px}
-.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper)}
+.orderbox{display:flex;flex-direction:column;gap:12px;min-width:0}
+.orderbox .multibar .btn{flex:0 0 auto}
+/* 좁은 화면에서 조각이 넘쳐 글자가 세로로 쌓이지 않게 합니다 */
+@media (max-width:420px){
+ .chip-w,.slotline .slot{font-size:18px;padding:9px 12px}
+ .chips{gap:7px}
+}
+@media (max-width:360px){
+ .chip-w,.slotline .slot{font-size:16px;padding:8px 10px}
+ .orderbox .multibar{gap:8px}
+}
+.slotline{display:flex;flex-wrap:wrap;gap:7px;min-height:58px;align-items:center;padding:12px;border:1.5px dashed var(--line-strong);border-radius:13px;background:var(--paper);min-width:0;max-width:100%}
 .slotline.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
 .slotline.no{border-style:solid;border-color:var(--no);background:var(--no-soft)}
-.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.slotline .slot{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.35;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink);max-width:100%;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
 .slotline .slot.empty{font-family:inherit;font-size:15.5px;color:var(--muted);background:none;border:0;padding:0 2px}
-.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;min-width:0;max-width:100%}
 .orderbox .multibar{justify-content:flex-end}
 .orderbox .multihint{flex:1 1 100%;margin-bottom:-4px}
-.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.3;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s}
+.chip-w{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.35;padding:11px 15px;border-radius:11px;border:1.5px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,background .12s;max-width:100%;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;text-align:left}
 .chip-w:hover:not(:disabled){background:var(--paper);transform:translateY(-1px)}
 .chip-w:active:not(:disabled){transform:translateY(0)}
 .chip-w.used{opacity:.28;border-style:dashed;cursor:default}
@@ -991,8 +1001,8 @@ var L4 = [
    exp:"뒤의 둘은 셋 이상입니다."},
 
   {type:"v", tag:"종합과 고난도", q:"다음 중 바른 문장은?",
-   opts:["It is important to help each other.","It is important to help themselves each other.","It is important helping each other it.","That is important to help each other.","It is important help each other."], a:0,
-   exp:"가주어 it과 each other가 바르게 쓰였습니다."},
+   opts:["It is important to help each other.","Each other is important to help.","It is important helping each other it.","That is important to help each other.","It is important help each other."], a:0,
+   exp:"가주어 <b>It</b>과 목적어 자리의 <b>each other</b>가 바르게 쓰였습니다."},
 
   {type:"v", tag:"종합과 고난도", q:"‘It takes two hours to get there.’에서 It은?",
    opts:["뜻 없는 주어 — 시간","가주어","앞에 나온 것","가목적어","강조"], a:0,
@@ -1086,8 +1096,8 @@ var X4 = [
    exp:"진짜 목적어는 to read books입니다."},
 
   {type:"v", tag:"종합과 고난도", q:"다음 중 <b>틀린</b> 문장은?",
-   opts:["They looked at each other in the mirror themselves each.","They looked at each other.","They looked at themselves in the mirror.","Each of them looked at himself.","Both of them looked at each other."], a:0,
-   exp:"한 문장에 겹쳐 쓸 수 없습니다."},
+   opts:["Each other looked at them in the mirror.","They looked at each other.","They looked at themselves in the mirror.","Each of them looked at himself.","Both of them looked at each other."], a:0,
+   exp:"<b>each other</b>는 주어 자리에 올 수 없습니다. 서로를 가리키는 <b>목적어</b> 자리에만 씁니다."},
 
   {type:"v", tag:"종합과 고난도", order:true, q:"‘내가 그를 만난 것은 바로 어제였다.’가 되도록 차례를 놓으세요.",
    parts:["It was yesterday","that I","met him."],
